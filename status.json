@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-11-28 14:56:57",
+  "timestamp": "2026-11-28 15:04:27",
   "corriendo": {
     "nombre": "WEB_1120_fembot7_frag_53_53_vaquera2_amateur_pov_boobphysics06",
     "hora": "14:55",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 69,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 9,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 10529,
+    "eslabones_hechos": 10530,
     "eslabones_totales": 10608,
-    "horas_hechas": 1364.8816666667067,
-    "horas_restantes": 10.006666666666666,
+    "horas_hechas": 1365.0083333333735,
+    "horas_restantes": 9.88,
     "fecha_fin_estimada": "Dom 29/11 00:57"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Sáb 28/11 15:04",
       "es_activa": true,
