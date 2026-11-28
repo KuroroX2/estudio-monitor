@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-11-28 18:27:09",
+  "timestamp": "2026-11-28 18:34:37",
   "corriendo": {
     "nombre": "WEB_1128_instaa_finger7_notas3_frag_29_31_cabeza_sin_lora_dedos",
-    "hora": "18:07",
+    "hora": "18:06",
     "eslabon_actual": 3,
     "eslabon_total": 3,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 3,
       "tot_esl": 3,
-      "elapsed": 157,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 29,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 10550,
+    "eslabones_hechos": 10551,
     "eslabones_totales": 10608,
-    "horas_hechas": 1367.541666666707,
-    "horas_restantes": 7.346666666666667,
+    "horas_hechas": 1367.6683333333738,
+    "horas_restantes": 7.22,
     "fecha_fin_estimada": "Dom 29/11 01:47"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 3,
-      "generados": 2,
+      "generados": 3,
       "horas": 0.37999999999999995,
       "eta_txt": "Termina: Sáb 28/11 18:34",
       "es_activa": true,
