@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-11-29 13:42:13",
+  "timestamp": "2026-11-29 13:49:53",
   "corriendo": {
     "nombre": "WEB_1129_121721_i2v_i2vstripteas",
     "hora": "12:19",
     "eslabon_actual": 10,
     "eslabon_total": 10,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 10,
       "tot_esl": 10,
-      "elapsed": 100,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 9,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 10669,
+    "eslabones_hechos": 10670,
     "eslabones_totales": 10821,
-    "horas_hechas": 1382.6150000000443,
-    "horas_restantes": 18.493333333333332,
+    "horas_hechas": 1382.741666666711,
+    "horas_restantes": 18.366666666666667,
     "fecha_fin_estimada": "Lun 30/11 08:11"
   },
   "items": [
@@ -32,7 +32,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 10,
-      "generados": 9,
+      "generados": 10,
       "horas": 1.2666666666666666,
       "eta_txt": "Termina: Dom 29/11 13:49",
       "es_activa": true,
