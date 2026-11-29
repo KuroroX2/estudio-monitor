@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-11-28 23:42:40",
+  "timestamp": "2026-11-28 23:50:21",
   "corriendo": {
     "nombre": "WEB_1128_contrato_v2_p4_a_front",
-    "hora": "23:42",
+    "hora": "23:41",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 38,
-      "paso_num": 1,
-      "paso_str": "Cargando modelos en VRAM (~40s)",
-      "pct": 0.1,
+      "elapsed": 8,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 10583,
+    "eslabones_hechos": 10584,
     "eslabones_totales": 10708,
-    "horas_hechas": 1371.7216666667077,
-    "horas_restantes": 15.833333333333334,
+    "horas_hechas": 1371.8483333333745,
+    "horas_restantes": 15.706666666666667,
     "fecha_fin_estimada": "Dom 29/11 15:32"
   },
   "items": [
@@ -102,7 +102,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Dom 29/11 01:06",
+      "eta_txt": "Termina: Dom 29/11 01:13",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2550,7 +2550,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Sáb 28/11 23:50",
       "es_activa": true,
