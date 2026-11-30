@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-11-30 02:59:34",
+  "timestamp": "2026-11-30 03:07:09",
   "corriendo": {
     "nombre": "WEB_1129_171427_i2v_i2vgargantap",
     "hora": "02:59",
-    "eslabon_actual": 1,
+    "eslabon_actual": 2,
     "eslabon_total": 2,
-    "horas_rest": 0.2533333333333333,
+    "horas_rest": 0.12666666666666665,
     "suelto": true,
     "clip_info": {
-      "num_esl": 1,
+      "num_esl": 2,
       "tot_esl": 2,
-      "elapsed": 5,
+      "elapsed": 4,
       "paso_num": 1,
       "paso_str": "Cargando modelos en VRAM (~40s)",
       "pct": 0.1,
@@ -18,10 +18,10 @@
     }
   },
   "global": {
-    "eslabones_hechos": 10739,
+    "eslabones_hechos": 10740,
     "eslabones_totales": 10871,
-    "horas_hechas": 1391.4816666667132,
-    "horas_restantes": 16.72,
+    "horas_hechas": 1391.60833333338,
+    "horas_restantes": 16.593333333333334,
     "fecha_fin_estimada": "Lun 30/11 19:42"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 2,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.2533333333333333,
       "eta_txt": "Termina: Lun 30/11 03:14",
       "es_activa": true,
