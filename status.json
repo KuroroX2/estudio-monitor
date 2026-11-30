@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-11-29 21:24:28",
+  "timestamp": "2026-11-29 21:32:09",
   "corriendo": {
     "nombre": "WEB_1120_fembot7_frag_53_53_vaquera2_mpov",
-    "hora": "21:23",
+    "hora": "21:22",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 61,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 22,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 10704,
+    "eslabones_hechos": 10705,
     "eslabones_totales": 10871,
-    "horas_hechas": 1387.0483333333782,
-    "horas_restantes": 21.153333333333332,
+    "horas_hechas": 1387.175000000045,
+    "horas_restantes": 21.026666666666667,
     "fecha_fin_estimada": "Lun 30/11 18:33"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Dom 29/11 21:32",
       "es_activa": true,
