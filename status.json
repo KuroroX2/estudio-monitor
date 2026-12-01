@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-01 13:50:06",
+  "timestamp": "2026-12-01 13:57:42",
   "corriendo": {
     "nombre": "WEB_1128_chasquido_metro6_notas_frag_61_61_tres_parejas_montadas",
-    "hora": "13:49",
+    "hora": "13:48",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 28,
-      "paso_num": 1,
-      "paso_str": "Cargando modelos en VRAM (~40s)",
-      "pct": 0.1,
+      "elapsed": 2,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 10941,
+    "eslabones_hechos": 10942,
     "eslabones_totales": 11138,
-    "horas_hechas": 1417.1683333333826,
-    "horas_restantes": 24.953333333333333,
+    "horas_hechas": 1417.2950000000492,
+    "horas_restantes": 24.826666666666668,
     "fecha_fin_estimada": "Mié 02/12 14:47"
   },
   "items": [
@@ -368,7 +368,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Mar 01/12 13:57",
       "es_activa": true,
