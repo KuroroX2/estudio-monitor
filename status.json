@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-01 02:59:28",
+  "timestamp": "2026-12-01 03:07:03",
   "corriendo": {
     "nombre": "WEB_1128_chasquido_metro6_notas_frag_84_84_salida_por_la_escalera",
-    "hora": "02:58",
+    "hora": "02:57",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 49,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 23,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 10883,
+    "eslabones_hechos": 10884,
     "eslabones_totales": 11127,
-    "horas_hechas": 1409.8216666667145,
-    "horas_restantes": 30.906666666666666,
+    "horas_hechas": 1409.9483333333812,
+    "horas_restantes": 30.78,
     "fecha_fin_estimada": "Mié 02/12 09:53"
   },
   "items": [
@@ -112,7 +112,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Mar 01/12 03:07",
       "es_activa": true,
