@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-01 20:26:55",
+  "timestamp": "2026-12-01 20:34:32",
   "corriendo": {
     "nombre": "WEB_1201_contrato_v2c_p2_entra_sun",
     "hora": "20:26",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
+    "horas_rest": 0.0,
     "suelto": true,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 40,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 0,
+      "paso_num": 6,
+      "paso_str": "Terminando: montaje y entrega",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 10974,
+    "eslabones_hechos": 10975,
     "eslabones_totales": 11189,
-    "horas_hechas": 1421.3483333333845,
-    "horas_restantes": 27.233333333333334,
+    "horas_hechas": 1421.4750000000513,
+    "horas_restantes": 27.106666666666666,
     "fecha_fin_estimada": "Mié 02/12 23:40"
   },
   "items": [
@@ -2568,7 +2568,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Mar 01/12 20:34",
       "es_activa": true,
