@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-01 18:13:33",
+  "timestamp": "2026-12-01 18:21:05",
   "corriendo": {
     "nombre": "WEB_1130_mago14_frag_25_25_platano_liso",
     "hora": "18:13",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 22,
-      "paso_num": 1,
-      "paso_str": "Cargando modelos en VRAM (~40s)",
-      "pct": 0.1,
+      "elapsed": 2,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 10969,
+    "eslabones_hechos": 10970,
     "eslabones_totales": 11138,
-    "horas_hechas": 1420.7150000000508,
-    "horas_restantes": 21.406666666666666,
+    "horas_hechas": 1420.8416666667176,
+    "horas_restantes": 21.28,
     "fecha_fin_estimada": "Mié 02/12 15:37"
   },
   "items": [
@@ -560,7 +560,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Mar 01/12 18:21",
       "es_activa": true,
