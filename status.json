@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-02 02:03:33",
+  "timestamp": "2026-12-02 02:11:05",
   "corriendo": {
     "nombre": "WEB_1202_cena_jin_sun_v7_frag_10_11_darky_bajo_la_mesa",
     "hora": "02:02",
-    "eslabon_actual": 1,
+    "eslabon_actual": 2,
     "eslabon_total": 2,
-    "horas_rest": 0.2533333333333333,
+    "horas_rest": 0.12666666666666665,
     "suelto": true,
     "clip_info": {
-      "num_esl": 1,
+      "num_esl": 2,
       "tot_esl": 2,
-      "elapsed": 38,
-      "paso_num": 1,
-      "paso_str": "Cargando modelos en VRAM (~40s)",
-      "pct": 0.1,
+      "elapsed": 3,
+      "paso_num": 6,
+      "paso_str": "Terminando: montaje y entrega",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 11010,
+    "eslabones_hechos": 11011,
     "eslabones_totales": 11238,
-    "horas_hechas": 1425.9083333333858,
-    "horas_restantes": 28.88,
+    "horas_hechas": 1426.0350000000526,
+    "horas_restantes": 28.753333333333334,
     "fecha_fin_estimada": "Jue 03/12 06:56"
   },
   "items": [
@@ -2568,7 +2568,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 2,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.2533333333333333,
       "eta_txt": "Termina: Mié 02/12 02:18",
       "es_activa": true,
