@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-02 08:19:45",
+  "timestamp": "2026-12-02 08:22:09",
   "corriendo": {
-    "nombre": "WEB_1202_congelame_autor_frag_1_3_receta_autor",
-    "hora": "07:53",
-    "eslabon_actual": 3,
-    "eslabon_total": 3,
-    "horas_rest": 0.0,
-    "suelto": false,
+    "nombre": "WEB_1202_lo_lockstab_con",
+    "hora": "08:22",
+    "eslabon_actual": 1,
+    "eslabon_total": 1,
+    "horas_rest": 0.12666666666666665,
+    "suelto": true,
     "clip_info": {
-      "num_esl": 3,
-      "tot_esl": 3,
-      "elapsed": 23,
-      "paso_num": 6,
-      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
-      "pct": 1.0,
+      "num_esl": 1,
+      "tot_esl": 1,
+      "elapsed": 5,
+      "paso_num": 1,
+      "paso_str": "Cargando modelos en VRAM (~40s)",
+      "pct": 0.1,
       "trozos": null
     }
   },
@@ -22,7 +22,7 @@
     "eslabones_totales": 11354,
     "horas_hechas": 1431.6083333333868,
     "horas_restantes": 37.873333333333335,
-    "fecha_fin_estimada": "Jue 03/12 22:12"
+    "fecha_fin_estimada": "Jue 03/12 22:14"
   },
   "items": [
     {
@@ -2434,8 +2434,8 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 08:27",
-      "es_activa": false,
+      "eta_txt": "Termina: Mié 02/12 08:29",
+      "es_activa": true,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
@@ -2451,7 +2451,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 08:34",
+      "eta_txt": "Termina: Mié 02/12 08:37",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2468,7 +2468,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 08:42",
+      "eta_txt": "Termina: Mié 02/12 08:44",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2485,7 +2485,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 08:50",
+      "eta_txt": "Termina: Mié 02/12 08:52",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2502,7 +2502,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 08:57",
+      "eta_txt": "Termina: Mié 02/12 09:00",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2519,7 +2519,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 09:05",
+      "eta_txt": "Termina: Mié 02/12 09:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2536,7 +2536,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 09:12",
+      "eta_txt": "Termina: Mié 02/12 09:15",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2553,7 +2553,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 09:20",
+      "eta_txt": "Termina: Mié 02/12 09:22",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2570,7 +2570,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 09:28",
+      "eta_txt": "Termina: Mié 02/12 09:30",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2587,7 +2587,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 09:35",
+      "eta_txt": "Termina: Mié 02/12 09:38",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2604,7 +2604,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 09:43",
+      "eta_txt": "Termina: Mié 02/12 09:45",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2621,7 +2621,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 09:50",
+      "eta_txt": "Termina: Mié 02/12 09:53",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2638,7 +2638,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 09:58",
+      "eta_txt": "Termina: Mié 02/12 10:00",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2655,7 +2655,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 10:06",
+      "eta_txt": "Termina: Mié 02/12 10:08",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2672,7 +2672,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 10:13",
+      "eta_txt": "Termina: Mié 02/12 10:16",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2689,7 +2689,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 10:21",
+      "eta_txt": "Termina: Mié 02/12 10:23",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2706,7 +2706,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 10:28",
+      "eta_txt": "Termina: Mié 02/12 10:31",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2723,7 +2723,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 10:36",
+      "eta_txt": "Termina: Mié 02/12 10:38",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2740,7 +2740,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 10:44",
+      "eta_txt": "Termina: Mié 02/12 10:46",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2757,7 +2757,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 10:51",
+      "eta_txt": "Termina: Mié 02/12 10:54",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2774,7 +2774,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 10:59",
+      "eta_txt": "Termina: Mié 02/12 11:01",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2791,7 +2791,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 11:06",
+      "eta_txt": "Termina: Mié 02/12 11:09",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2808,7 +2808,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 11:14",
+      "eta_txt": "Termina: Mié 02/12 11:16",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2825,7 +2825,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 11:22",
+      "eta_txt": "Termina: Mié 02/12 11:24",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2842,7 +2842,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 11:29",
+      "eta_txt": "Termina: Mié 02/12 11:32",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2859,7 +2859,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 11:37",
+      "eta_txt": "Termina: Mié 02/12 11:39",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2876,7 +2876,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 11:44",
+      "eta_txt": "Termina: Mié 02/12 11:47",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2893,7 +2893,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 11:52",
+      "eta_txt": "Termina: Mié 02/12 11:54",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2910,7 +2910,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 12:00",
+      "eta_txt": "Termina: Mié 02/12 12:02",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2927,7 +2927,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 12:07",
+      "eta_txt": "Termina: Mié 02/12 12:10",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2944,7 +2944,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 12:15",
+      "eta_txt": "Termina: Mié 02/12 12:17",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2961,7 +2961,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 12:22",
+      "eta_txt": "Termina: Mié 02/12 12:25",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2978,7 +2978,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 12:30",
+      "eta_txt": "Termina: Mié 02/12 12:32",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -2995,7 +2995,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 12:38",
+      "eta_txt": "Termina: Mié 02/12 12:40",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3012,7 +3012,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 12:45",
+      "eta_txt": "Termina: Mié 02/12 12:48",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3029,7 +3029,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 12:53",
+      "eta_txt": "Termina: Mié 02/12 12:55",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3046,7 +3046,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 13:00",
+      "eta_txt": "Termina: Mié 02/12 13:03",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3063,7 +3063,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 13:08",
+      "eta_txt": "Termina: Mié 02/12 13:10",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3080,7 +3080,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 13:16",
+      "eta_txt": "Termina: Mié 02/12 13:18",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3097,7 +3097,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 13:23",
+      "eta_txt": "Termina: Mié 02/12 13:26",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3114,7 +3114,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 13:31",
+      "eta_txt": "Termina: Mié 02/12 13:33",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3131,7 +3131,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 13:38",
+      "eta_txt": "Termina: Mié 02/12 13:41",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3148,7 +3148,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 13:46",
+      "eta_txt": "Termina: Mié 02/12 13:48",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3165,7 +3165,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 13:54",
+      "eta_txt": "Termina: Mié 02/12 13:56",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3182,7 +3182,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 14:01",
+      "eta_txt": "Termina: Mié 02/12 14:04",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3199,7 +3199,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 14:09",
+      "eta_txt": "Termina: Mié 02/12 14:11",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3216,7 +3216,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 14:16",
+      "eta_txt": "Termina: Mié 02/12 14:19",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3233,7 +3233,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 14:24",
+      "eta_txt": "Termina: Mié 02/12 14:26",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3250,7 +3250,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 14:32",
+      "eta_txt": "Termina: Mié 02/12 14:34",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3267,7 +3267,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 14:39",
+      "eta_txt": "Termina: Mié 02/12 14:42",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3284,7 +3284,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 14:47",
+      "eta_txt": "Termina: Mié 02/12 14:49",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3301,7 +3301,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 14:54",
+      "eta_txt": "Termina: Mié 02/12 14:57",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3318,7 +3318,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 15:02",
+      "eta_txt": "Termina: Mié 02/12 15:04",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3335,7 +3335,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 15:10",
+      "eta_txt": "Termina: Mié 02/12 15:12",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3352,7 +3352,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 15:17",
+      "eta_txt": "Termina: Mié 02/12 15:20",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3369,7 +3369,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 15:25",
+      "eta_txt": "Termina: Mié 02/12 15:27",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3386,7 +3386,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 15:32",
+      "eta_txt": "Termina: Mié 02/12 15:35",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3403,7 +3403,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 15:40",
+      "eta_txt": "Termina: Mié 02/12 15:42",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3420,7 +3420,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 15:48",
+      "eta_txt": "Termina: Mié 02/12 15:50",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3437,7 +3437,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 15:55",
+      "eta_txt": "Termina: Mié 02/12 15:58",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3454,7 +3454,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 16:03",
+      "eta_txt": "Termina: Mié 02/12 16:05",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3471,7 +3471,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 16:10",
+      "eta_txt": "Termina: Mié 02/12 16:13",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3488,7 +3488,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 16:18",
+      "eta_txt": "Termina: Mié 02/12 16:20",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3505,7 +3505,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 16:26",
+      "eta_txt": "Termina: Mié 02/12 16:28",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3522,7 +3522,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 16:33",
+      "eta_txt": "Termina: Mié 02/12 16:36",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3539,7 +3539,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 16:41",
+      "eta_txt": "Termina: Mié 02/12 16:43",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3556,7 +3556,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 16:48",
+      "eta_txt": "Termina: Mié 02/12 16:51",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3573,7 +3573,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 16:56",
+      "eta_txt": "Termina: Mié 02/12 16:58",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3590,7 +3590,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 17:04",
+      "eta_txt": "Termina: Mié 02/12 17:06",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3607,7 +3607,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 17:11",
+      "eta_txt": "Termina: Mié 02/12 17:14",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3624,7 +3624,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 17:19",
+      "eta_txt": "Termina: Mié 02/12 17:21",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3641,7 +3641,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 17:26",
+      "eta_txt": "Termina: Mié 02/12 17:29",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3658,7 +3658,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 17:34",
+      "eta_txt": "Termina: Mié 02/12 17:36",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3675,7 +3675,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 17:42",
+      "eta_txt": "Termina: Mié 02/12 17:44",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3692,30 +3692,13 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 17:49",
+      "eta_txt": "Termina: Mié 02/12 17:52",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
       "orden_real": 75
-    },
-    {
-      "num": 3677,
-      "nombre": "WEB_1202_congelame_autor_frag_1_3_receta_autor",
-      "tipo": "Miniprueba",
-      "serie": "",
-      "episodio": null,
-      "n_esl": 3,
-      "generados": 3,
-      "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mié 02/12 17:49",
-      "es_activa": true,
-      "es_hecha": false,
-      "es_fallo": false,
-      "es_reintento": null,
-      "no_arranca": false,
-      "orden_real": 76
     },
     {
       "num": 3678,
@@ -3726,13 +3709,13 @@
       "n_esl": 5,
       "generados": 0,
       "horas": 0.6333333333333333,
-      "eta_txt": "Termina: Mié 02/12 18:27",
+      "eta_txt": "Termina: Mié 02/12 18:30",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 77
+      "orden_real": 76
     },
     {
       "num": 3679,
@@ -3743,13 +3726,13 @@
       "n_esl": 6,
       "generados": 0,
       "horas": 0.7599999999999999,
-      "eta_txt": "Termina: Mié 02/12 19:13",
+      "eta_txt": "Termina: Mié 02/12 19:15",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 78
+      "orden_real": 77
     },
     {
       "num": 3680,
@@ -3760,13 +3743,13 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mié 02/12 19:36",
+      "eta_txt": "Termina: Mié 02/12 19:38",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 79
+      "orden_real": 78
     },
     {
       "num": 3683,
@@ -3777,13 +3760,13 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mié 02/12 19:58",
+      "eta_txt": "Termina: Mié 02/12 20:01",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 80
+      "orden_real": 79
     },
     {
       "num": 3684,
@@ -3794,13 +3777,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Mié 02/12 20:14",
+      "eta_txt": "Termina: Mié 02/12 20:16",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 81
+      "orden_real": 80
     },
     {
       "num": 3685,
@@ -3811,13 +3794,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Mié 02/12 20:29",
+      "eta_txt": "Termina: Mié 02/12 20:31",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 82
+      "orden_real": 81
     },
     {
       "num": 3686,
@@ -3828,13 +3811,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Mié 02/12 20:44",
+      "eta_txt": "Termina: Mié 02/12 20:46",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 83
+      "orden_real": 82
     },
     {
       "num": 3687,
@@ -3845,13 +3828,13 @@
       "n_esl": 5,
       "generados": 0,
       "horas": 0.6333333333333333,
-      "eta_txt": "Termina: Mié 02/12 21:22",
+      "eta_txt": "Termina: Mié 02/12 21:24",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 84
+      "orden_real": 83
     },
     {
       "num": 3688,
@@ -3862,13 +3845,13 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 02/12 21:30",
+      "eta_txt": "Termina: Mié 02/12 21:32",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 85
+      "orden_real": 84
     },
     {
       "num": 3689,
@@ -3879,13 +3862,13 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Mié 02/12 22:00",
+      "eta_txt": "Termina: Mié 02/12 22:02",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 86
+      "orden_real": 85
     },
     {
       "num": 3696,
@@ -3896,13 +3879,13 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mié 02/12 22:23",
+      "eta_txt": "Termina: Mié 02/12 22:25",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 87
+      "orden_real": 86
     },
     {
       "num": 3697,
@@ -3913,13 +3896,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Mié 02/12 22:38",
+      "eta_txt": "Termina: Mié 02/12 22:40",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 88
+      "orden_real": 87
     },
     {
       "num": 3698,
@@ -3930,13 +3913,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Mié 02/12 22:53",
+      "eta_txt": "Termina: Mié 02/12 22:56",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 89
+      "orden_real": 88
     },
     {
       "num": 3699,
@@ -3947,13 +3930,13 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mié 02/12 23:16",
+      "eta_txt": "Termina: Mié 02/12 23:18",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 90
+      "orden_real": 89
     },
     {
       "num": 3700,
@@ -3964,13 +3947,13 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Mié 02/12 23:46",
+      "eta_txt": "Termina: Mié 02/12 23:49",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 91
+      "orden_real": 90
     },
     {
       "num": 3701,
@@ -3981,13 +3964,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 00:02",
+      "eta_txt": "Termina: Jue 03/12 00:04",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 92
+      "orden_real": 91
     },
     {
       "num": 3702,
@@ -3998,13 +3981,13 @@
       "n_esl": 6,
       "generados": 0,
       "horas": 0.7599999999999999,
-      "eta_txt": "Termina: Jue 03/12 00:47",
+      "eta_txt": "Termina: Jue 03/12 00:50",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 93
+      "orden_real": 92
     },
     {
       "num": 3703,
@@ -4015,13 +3998,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 01:02",
+      "eta_txt": "Termina: Jue 03/12 01:05",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 94
+      "orden_real": 93
     },
     {
       "num": 3704,
@@ -4032,13 +4015,13 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 03/12 01:25",
+      "eta_txt": "Termina: Jue 03/12 01:28",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 95
+      "orden_real": 94
     },
     {
       "num": 3705,
@@ -4049,13 +4032,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 01:40",
+      "eta_txt": "Termina: Jue 03/12 01:43",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": true,
       "no_arranca": false,
-      "orden_real": 96
+      "orden_real": 95
     },
     {
       "num": 3706,
@@ -4066,13 +4049,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 01:56",
+      "eta_txt": "Termina: Jue 03/12 01:58",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": true,
       "no_arranca": false,
-      "orden_real": 97
+      "orden_real": 96
     },
     {
       "num": 3707,
@@ -4083,13 +4066,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 02:11",
+      "eta_txt": "Termina: Jue 03/12 02:13",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 98
+      "orden_real": 97
     },
     {
       "num": 3708,
@@ -4100,13 +4083,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 02:26",
+      "eta_txt": "Termina: Jue 03/12 02:28",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 99
+      "orden_real": 98
     },
     {
       "num": 3709,
@@ -4117,13 +4100,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 02:41",
+      "eta_txt": "Termina: Jue 03/12 02:44",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 100
+      "orden_real": 99
     },
     {
       "num": 3710,
@@ -4134,13 +4117,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 02:56",
+      "eta_txt": "Termina: Jue 03/12 02:59",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 101
+      "orden_real": 100
     },
     {
       "num": 3711,
@@ -4151,13 +4134,13 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 03/12 03:19",
+      "eta_txt": "Termina: Jue 03/12 03:22",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 102
+      "orden_real": 101
     },
     {
       "num": 3712,
@@ -4168,13 +4151,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 03:34",
+      "eta_txt": "Termina: Jue 03/12 03:37",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 103
+      "orden_real": 102
     },
     {
       "num": 3713,
@@ -4185,13 +4168,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 03:50",
+      "eta_txt": "Termina: Jue 03/12 03:52",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 104
+      "orden_real": 103
     },
     {
       "num": 3714,
@@ -4202,13 +4185,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 04:05",
+      "eta_txt": "Termina: Jue 03/12 04:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 105
+      "orden_real": 104
     },
     {
       "num": 3715,
@@ -4219,13 +4202,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 04:20",
+      "eta_txt": "Termina: Jue 03/12 04:22",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 106
+      "orden_real": 105
     },
     {
       "num": 3716,
@@ -4236,13 +4219,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 04:35",
+      "eta_txt": "Termina: Jue 03/12 04:38",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 107
+      "orden_real": 106
     },
     {
       "num": 3717,
@@ -4253,13 +4236,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 04:50",
+      "eta_txt": "Termina: Jue 03/12 04:53",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 108
+      "orden_real": 107
     },
     {
       "num": 3718,
@@ -4270,13 +4253,13 @@
       "n_esl": 8,
       "generados": 0,
       "horas": 1.0133333333333332,
-      "eta_txt": "Termina: Jue 03/12 05:51",
+      "eta_txt": "Termina: Jue 03/12 05:54",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 109
+      "orden_real": 108
     },
     {
       "num": 3719,
@@ -4287,13 +4270,13 @@
       "n_esl": 10,
       "generados": 0,
       "horas": 1.2666666666666666,
-      "eta_txt": "Termina: Jue 03/12 07:07",
+      "eta_txt": "Termina: Jue 03/12 07:10",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 110
+      "orden_real": 109
     },
     {
       "num": 3720,
@@ -4304,13 +4287,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 07:22",
+      "eta_txt": "Termina: Jue 03/12 07:25",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 111
+      "orden_real": 110
     },
     {
       "num": 3721,
@@ -4321,13 +4304,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 07:38",
+      "eta_txt": "Termina: Jue 03/12 07:40",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 112
+      "orden_real": 111
     },
     {
       "num": 3722,
@@ -4338,13 +4321,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 07:53",
+      "eta_txt": "Termina: Jue 03/12 07:55",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 113
+      "orden_real": 112
     },
     {
       "num": 3723,
@@ -4355,13 +4338,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 08:08",
+      "eta_txt": "Termina: Jue 03/12 08:10",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 114
+      "orden_real": 113
     },
     {
       "num": 3724,
@@ -4372,13 +4355,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 08:23",
+      "eta_txt": "Termina: Jue 03/12 08:26",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 115
+      "orden_real": 114
     },
     {
       "num": 3725,
@@ -4389,13 +4372,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 08:38",
+      "eta_txt": "Termina: Jue 03/12 08:41",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 116
+      "orden_real": 115
     },
     {
       "num": 3726,
@@ -4406,13 +4389,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 08:54",
+      "eta_txt": "Termina: Jue 03/12 08:56",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 117
+      "orden_real": 116
     },
     {
       "num": 3727,
@@ -4423,13 +4406,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 09:09",
+      "eta_txt": "Termina: Jue 03/12 09:11",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 118
+      "orden_real": 117
     },
     {
       "num": 3728,
@@ -4440,13 +4423,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 09:24",
+      "eta_txt": "Termina: Jue 03/12 09:26",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 119
+      "orden_real": 118
     },
     {
       "num": 3729,
@@ -4457,13 +4440,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 09:39",
+      "eta_txt": "Termina: Jue 03/12 09:42",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 120
+      "orden_real": 119
     },
     {
       "num": 3730,
@@ -4474,13 +4457,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 09:54",
+      "eta_txt": "Termina: Jue 03/12 09:57",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 121
+      "orden_real": 120
     },
     {
       "num": 3731,
@@ -4491,13 +4474,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 10:10",
+      "eta_txt": "Termina: Jue 03/12 10:12",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 122
+      "orden_real": 121
     },
     {
       "num": 3732,
@@ -4508,13 +4491,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 10:25",
+      "eta_txt": "Termina: Jue 03/12 10:27",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 123
+      "orden_real": 122
     },
     {
       "num": 3733,
@@ -4525,13 +4508,13 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 03/12 10:48",
+      "eta_txt": "Termina: Jue 03/12 10:50",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 124
+      "orden_real": 123
     },
     {
       "num": 3734,
@@ -4542,13 +4525,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 11:03",
+      "eta_txt": "Termina: Jue 03/12 11:05",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 125
+      "orden_real": 124
     },
     {
       "num": 3735,
@@ -4559,13 +4542,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 11:18",
+      "eta_txt": "Termina: Jue 03/12 11:20",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 126
+      "orden_real": 125
     },
     {
       "num": 3736,
@@ -4576,13 +4559,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 11:33",
+      "eta_txt": "Termina: Jue 03/12 11:36",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 127
+      "orden_real": 126
     },
     {
       "num": 3737,
@@ -4593,13 +4576,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 11:48",
+      "eta_txt": "Termina: Jue 03/12 11:51",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 128
+      "orden_real": 127
     },
     {
       "num": 3738,
@@ -4610,13 +4593,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 12:04",
+      "eta_txt": "Termina: Jue 03/12 12:06",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 129
+      "orden_real": 128
     },
     {
       "num": 3739,
@@ -4627,13 +4610,13 @@
       "n_esl": 10,
       "generados": 0,
       "horas": 1.2666666666666666,
-      "eta_txt": "Termina: Jue 03/12 13:20",
+      "eta_txt": "Termina: Jue 03/12 13:22",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 130
+      "orden_real": 129
     },
     {
       "num": 3740,
@@ -4644,13 +4627,13 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Jue 03/12 22:12",
+      "eta_txt": "Termina: Jue 03/12 22:14",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 161
+      "orden_real": 160
     },
     {
       "num": 3741,
@@ -4661,13 +4644,13 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 03/12 13:42",
+      "eta_txt": "Termina: Jue 03/12 13:45",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 131
+      "orden_real": 130
     },
     {
       "num": 3742,
@@ -4678,13 +4661,13 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 03/12 14:05",
+      "eta_txt": "Termina: Jue 03/12 14:08",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 132
+      "orden_real": 131
     },
     {
       "num": 3743,
@@ -4695,13 +4678,13 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 03/12 14:28",
+      "eta_txt": "Termina: Jue 03/12 14:30",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 133
+      "orden_real": 132
     },
     {
       "num": 3744,
@@ -4712,13 +4695,13 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 03/12 14:51",
+      "eta_txt": "Termina: Jue 03/12 14:53",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 134
+      "orden_real": 133
     },
     {
       "num": 3745,
@@ -4729,13 +4712,13 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 03/12 14:58",
+      "eta_txt": "Termina: Jue 03/12 15:01",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 135
+      "orden_real": 134
     },
     {
       "num": 3746,
@@ -4746,13 +4729,13 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 03/12 15:06",
+      "eta_txt": "Termina: Jue 03/12 15:08",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 136
+      "orden_real": 135
     },
     {
       "num": 3747,
@@ -4763,13 +4746,13 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 03/12 15:06",
+      "eta_txt": "Termina: Jue 03/12 15:08",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 137
+      "orden_real": 136
     },
     {
       "num": 3748,
@@ -4780,13 +4763,13 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 03/12 15:14",
+      "eta_txt": "Termina: Jue 03/12 15:16",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 138
+      "orden_real": 137
     },
     {
       "num": 3749,
@@ -4797,13 +4780,13 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 03/12 15:21",
+      "eta_txt": "Termina: Jue 03/12 15:24",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 139
+      "orden_real": 138
     },
     {
       "num": 3750,
@@ -4814,13 +4797,13 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 03/12 15:29",
+      "eta_txt": "Termina: Jue 03/12 15:31",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 140
+      "orden_real": 139
     },
     {
       "num": 3751,
@@ -4831,13 +4814,13 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 03/12 15:36",
+      "eta_txt": "Termina: Jue 03/12 15:39",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 141
+      "orden_real": 140
     },
     {
       "num": 3752,
@@ -4848,13 +4831,13 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 03/12 15:36",
+      "eta_txt": "Termina: Jue 03/12 15:39",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 142
+      "orden_real": 141
     },
     {
       "num": 3753,
@@ -4865,13 +4848,13 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 03/12 15:52",
+      "eta_txt": "Termina: Jue 03/12 15:54",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 143
+      "orden_real": 142
     },
     {
       "num": 3754,
@@ -4882,13 +4865,13 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 03/12 15:59",
+      "eta_txt": "Termina: Jue 03/12 16:02",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 144
+      "orden_real": 143
     },
     {
       "num": 3755,
@@ -4899,13 +4882,13 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 03/12 16:07",
+      "eta_txt": "Termina: Jue 03/12 16:09",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 145
+      "orden_real": 144
     },
     {
       "num": 3756,
@@ -4916,13 +4899,13 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 03/12 16:14",
+      "eta_txt": "Termina: Jue 03/12 16:17",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 146
+      "orden_real": 145
     },
     {
       "num": 3757,
@@ -4933,13 +4916,13 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 03/12 16:22",
+      "eta_txt": "Termina: Jue 03/12 16:24",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 147
+      "orden_real": 146
     },
     {
       "num": 3758,
@@ -4950,13 +4933,13 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 03/12 16:30",
+      "eta_txt": "Termina: Jue 03/12 16:32",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 148
+      "orden_real": 147
     },
     {
       "num": 3759,
@@ -4967,13 +4950,13 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 03/12 16:37",
+      "eta_txt": "Termina: Jue 03/12 16:40",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 149
+      "orden_real": 148
     },
     {
       "num": 3760,
@@ -4984,13 +4967,13 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 03/12 16:45",
+      "eta_txt": "Termina: Jue 03/12 16:47",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 150
+      "orden_real": 149
     },
     {
       "num": 3761,
@@ -5001,13 +4984,13 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 03/12 16:52",
+      "eta_txt": "Termina: Jue 03/12 16:55",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 151
+      "orden_real": 150
     },
     {
       "num": 3762,
@@ -5018,13 +5001,13 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 03/12 17:00",
+      "eta_txt": "Termina: Jue 03/12 17:02",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 152
+      "orden_real": 151
     },
     {
       "num": 3763,
@@ -5035,13 +5018,13 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 03/12 17:08",
+      "eta_txt": "Termina: Jue 03/12 17:10",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 153
+      "orden_real": 152
     },
     {
       "num": 3764,
@@ -5052,13 +5035,13 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 03/12 17:15",
+      "eta_txt": "Termina: Jue 03/12 17:18",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 154
+      "orden_real": 153
     },
     {
       "num": 3765,
@@ -5069,13 +5052,13 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 03/12 17:23",
+      "eta_txt": "Termina: Jue 03/12 17:25",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 155
+      "orden_real": 154
     },
     {
       "num": 3766,
@@ -5086,13 +5069,13 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 03/12 17:30",
+      "eta_txt": "Termina: Jue 03/12 17:33",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 156
+      "orden_real": 155
     },
     {
       "num": 3767,
@@ -5103,13 +5086,13 @@
       "n_esl": 10,
       "generados": 0,
       "horas": 1.2666666666666666,
-      "eta_txt": "Termina: Jue 03/12 18:46",
+      "eta_txt": "Termina: Jue 03/12 18:49",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 157
+      "orden_real": 156
     },
     {
       "num": 3768,
@@ -5120,13 +5103,13 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 03/12 19:09",
+      "eta_txt": "Termina: Jue 03/12 19:12",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 158
+      "orden_real": 157
     },
     {
       "num": 3769,
@@ -5137,13 +5120,13 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 03/12 19:32",
+      "eta_txt": "Termina: Jue 03/12 19:34",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 159
+      "orden_real": 158
     },
     {
       "num": 3770,
@@ -5154,13 +5137,13 @@
       "n_esl": 6,
       "generados": 0,
       "horas": 0.7599999999999999,
-      "eta_txt": "Termina: Jue 03/12 20:18",
+      "eta_txt": "Termina: Jue 03/12 20:20",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "no_arranca": false,
-      "orden_real": 160
+      "orden_real": 159
     }
   ],
   "espera": [],
