@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-02 17:45:23",
+  "timestamp": "2026-12-02 17:52:50",
   "corriendo": {
     "nombre": "WEB_1202_lo_rimjob_con",
     "hora": "17:44",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 35,
-      "paso_num": 1,
-      "paso_str": "Cargando modelos en VRAM (~40s)",
-      "pct": 0.1,
+      "elapsed": 3,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 11111,
+    "eslabones_hechos": 11112,
     "eslabones_totales": 11429,
-    "horas_hechas": 1439.7016666667234,
-    "horas_restantes": 40.28,
+    "horas_hechas": 1439.8283333333902,
+    "horas_restantes": 40.153333333333336,
     "fecha_fin_estimada": "Vie 04/12 10:02"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Mié 02/12 17:52",
       "es_activa": true,
