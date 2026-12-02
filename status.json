@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-02 16:39:51",
+  "timestamp": "2026-12-02 16:47:31",
   "corriendo": {
     "nombre": "WEB_1202_lo_implicito_sin",
     "hora": "16:39",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 32,
-      "paso_num": 1,
-      "paso_str": "Cargando modelos en VRAM (~40s)",
-      "pct": 0.1,
+      "elapsed": 31,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 11104,
+    "eslabones_hechos": 11105,
     "eslabones_totales": 11429,
-    "horas_hechas": 1438.815000000057,
-    "horas_restantes": 41.166666666666664,
+    "horas_hechas": 1438.9416666667234,
+    "horas_restantes": 41.04,
     "fecha_fin_estimada": "Vie 04/12 09:49"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Mié 02/12 16:47",
       "es_activa": true,
