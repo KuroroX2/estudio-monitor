@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-02 03:54:17",
+  "timestamp": "2026-12-02 04:01:53",
   "corriendo": {
     "nombre": "WEB_1202_mago15_frag_25_25_vulva_platano",
-    "hora": "03:53",
+    "hora": "03:52",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 44,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 8,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 11022,
+    "eslabones_hechos": 11023,
     "eslabones_totales": 11238,
-    "horas_hechas": 1427.428333333386,
-    "horas_restantes": 27.36,
+    "horas_hechas": 1427.5550000000528,
+    "horas_restantes": 27.233333333333334,
     "fecha_fin_estimada": "Jue 03/12 07:15"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Mié 02/12 04:01",
       "es_activa": true,
