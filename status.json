@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-01 21:49:45",
+  "timestamp": "2026-12-01 21:57:21",
   "corriendo": {
     "nombre": "WEB_1128_chasquido_metro6_notas_frag_86_86_escote_en_la_mamada",
     "hora": "21:48",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 47,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 13,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 10983,
+    "eslabones_hechos": 10984,
     "eslabones_totales": 11193,
-    "horas_hechas": 1422.488333333385,
-    "horas_restantes": 26.6,
+    "horas_hechas": 1422.6150000000519,
+    "horas_restantes": 26.473333333333333,
     "fecha_fin_estimada": "Jue 03/12 00:25"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Mar 01/12 21:57",
       "es_activa": true,
