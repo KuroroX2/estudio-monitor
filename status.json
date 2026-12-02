@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-02 00:44:47",
+  "timestamp": "2026-12-02 00:52:18",
   "corriendo": {
     "nombre": "WEB_1128_chasquido_metro6_notas_frag_59_64_escote_y_dos_manos",
     "hora": "00:44",
-    "eslabon_actual": 1,
+    "eslabon_actual": 2,
     "eslabon_total": 6,
-    "horas_rest": 0.7599999999999999,
+    "horas_rest": 0.6333333333333333,
     "suelto": true,
     "clip_info": {
-      "num_esl": 1,
+      "num_esl": 2,
       "tot_esl": 6,
-      "elapsed": 29,
+      "elapsed": 4,
       "paso_num": 1,
       "paso_str": "Cargando modelos en VRAM (~40s)",
       "pct": 0.1,
@@ -18,10 +18,10 @@
     }
   },
   "global": {
-    "eslabones_hechos": 11002,
+    "eslabones_hechos": 11003,
     "eslabones_totales": 11199,
-    "horas_hechas": 1424.8950000000523,
-    "horas_restantes": 24.953333333333333,
+    "horas_hechas": 1425.021666666719,
+    "horas_restantes": 24.826666666666668,
     "fecha_fin_estimada": "Jue 03/12 01:41"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 6,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.7599999999999999,
       "eta_txt": "Termina: Mié 02/12 01:30",
       "es_activa": true,
