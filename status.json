@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-02 02:50:45",
+  "timestamp": "2026-12-02 02:58:23",
   "corriendo": {
     "nombre": "WEB_1202_mago15_frag_56_58_bola_cae_y_telefono",
     "hora": "02:50",
-    "eslabon_actual": 1,
+    "eslabon_actual": 2,
     "eslabon_total": 3,
-    "horas_rest": 0.37999999999999995,
+    "horas_rest": 0.2533333333333333,
     "suelto": true,
     "clip_info": {
-      "num_esl": 1,
+      "num_esl": 2,
       "tot_esl": 3,
-      "elapsed": 31,
+      "elapsed": 2,
       "paso_num": 1,
-      "paso_str": "Cargando modelos en VRAM (~40s)",
-      "pct": 0.1,
+      "paso_str": "Esperando hueco de GPU",
+      "pct": 0.05,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 11015,
+    "eslabones_hechos": 11016,
     "eslabones_totales": 11238,
-    "horas_hechas": 1426.5416666667193,
-    "horas_restantes": 28.246666666666666,
+    "horas_hechas": 1426.668333333386,
+    "horas_restantes": 28.12,
     "fecha_fin_estimada": "Jue 03/12 07:05"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 3,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.37999999999999995,
       "eta_txt": "Termina: Mié 02/12 03:13",
       "es_activa": true,
