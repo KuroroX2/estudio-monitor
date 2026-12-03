@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-03 02:57:56",
+  "timestamp": "2026-12-03 03:05:32",
   "corriendo": {
     "nombre": "WEB_1203_cena_jin_sun_v10_frag_6_6_se_toca_bien",
-    "hora": "02:57",
+    "hora": "02:56",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 55,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 21,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 11163,
+    "eslabones_hechos": 11164,
     "eslabones_totales": 11611,
-    "horas_hechas": 1447.2883333333903,
-    "horas_restantes": 56.74666666666667,
+    "horas_hechas": 1447.415000000057,
+    "horas_restantes": 56.62,
     "fecha_fin_estimada": "Sáb 05/12 11:42"
   },
   "items": [
@@ -2466,7 +2466,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Jue 03/12 03:05",
       "es_activa": true,
