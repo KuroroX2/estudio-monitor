@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-03 00:34:38",
+  "timestamp": "2026-12-03 00:42:19",
   "corriendo": {
     "nombre": "WEB_1202_secretaria12_frag_18_21_chorro_y_sin_primer_plano",
     "hora": "00:23",
-    "eslabon_actual": 2,
+    "eslabon_actual": 3,
     "eslabon_total": 4,
-    "horas_rest": 0.37999999999999995,
+    "horas_rest": 0.2533333333333333,
     "suelto": true,
     "clip_info": {
-      "num_esl": 2,
+      "num_esl": 3,
       "tot_esl": 4,
-      "elapsed": 141,
+      "elapsed": 75,
       "paso_num": 1,
       "paso_str": "Generando (ComfyUI aun no reporta el paso)",
       "pct": 0.15,
@@ -18,10 +18,10 @@
     }
   },
   "global": {
-    "eslabones_hechos": 11148,
+    "eslabones_hechos": 11149,
     "eslabones_totales": 11548,
-    "horas_hechas": 1445.3883333333904,
-    "horas_restantes": 50.666666666666664,
+    "horas_hechas": 1445.515000000057,
+    "horas_restantes": 50.54,
     "fecha_fin_estimada": "Sáb 05/12 03:14"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 4,
-      "generados": 1,
+      "generados": 2,
       "horas": 0.5066666666666666,
       "eta_txt": "Termina: Jue 03/12 00:57",
       "es_activa": true,
