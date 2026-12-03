@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-03 06:35:01",
+  "timestamp": "2026-12-03 06:42:44",
   "corriendo": {
     "nombre": "WEB_1203_darky_servicio_matutino_pov2_frag_5_8_bjv3_lengua_y_cama",
     "hora": "06:10",
     "eslabon_actual": 4,
     "eslabon_total": 4,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 4,
       "tot_esl": 4,
-      "elapsed": 5,
-      "paso_num": 1,
-      "paso_str": "Cargando modelos en VRAM (~40s)",
-      "pct": 0.1,
+      "elapsed": 12,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 11188,
+    "eslabones_hechos": 11189,
     "eslabones_totales": 11611,
-    "horas_hechas": 1450.455000000057,
-    "horas_restantes": 53.58,
+    "horas_hechas": 1450.5816666667235,
+    "horas_restantes": 53.45333333333333,
     "fecha_fin_estimada": "Sáb 05/12 12:09"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 4,
-      "generados": 3,
+      "generados": 4,
       "horas": 0.5066666666666666,
       "eta_txt": "Termina: Jue 03/12 06:42",
       "es_activa": true,
