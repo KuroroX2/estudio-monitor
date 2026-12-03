@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-03 00:42:19",
+  "timestamp": "2026-12-03 00:49:57",
   "corriendo": {
     "nombre": "WEB_1202_secretaria12_frag_18_21_chorro_y_sin_primer_plano",
     "hora": "00:23",
-    "eslabon_actual": 3,
+    "eslabon_actual": 4,
     "eslabon_total": 4,
-    "horas_rest": 0.2533333333333333,
+    "horas_rest": 0.12666666666666665,
     "suelto": true,
     "clip_info": {
-      "num_esl": 3,
+      "num_esl": 4,
       "tot_esl": 4,
-      "elapsed": 75,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 4,
+      "paso_num": 6,
+      "paso_str": "Terminando: montaje y entrega",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 11149,
+    "eslabones_hechos": 11150,
     "eslabones_totales": 11548,
-    "horas_hechas": 1445.515000000057,
-    "horas_restantes": 50.54,
+    "horas_hechas": 1445.6416666667237,
+    "horas_restantes": 50.413333333333334,
     "fecha_fin_estimada": "Sáb 05/12 03:14"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 4,
-      "generados": 2,
+      "generados": 3,
       "horas": 0.5066666666666666,
       "eta_txt": "Termina: Jue 03/12 00:57",
       "es_activa": true,
