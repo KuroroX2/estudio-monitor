@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-04 15:25:37",
+  "timestamp": "2026-12-04 15:33:22",
   "corriendo": {
     "nombre": "WEB_1204_cris_darky_manoseo3_frag_5_8",
     "hora": "15:10",
-    "eslabon_actual": 3,
+    "eslabon_actual": 4,
     "eslabon_total": 4,
-    "horas_rest": 0.2533333333333333,
+    "horas_rest": 0.12666666666666665,
     "suelto": true,
     "clip_info": {
-      "num_esl": 3,
+      "num_esl": 4,
       "tot_esl": 4,
-      "elapsed": 3,
+      "elapsed": 4,
       "paso_num": 1,
-      "paso_str": "Esperando hueco de GPU",
-      "pct": 0.05,
+      "paso_str": "Cargando modelos en VRAM (~40s)",
+      "pct": 0.1,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 11386,
+    "eslabones_hechos": 11387,
     "eslabones_totales": 11679,
-    "horas_hechas": 1476.2683333333953,
-    "horas_restantes": 37.14666666666667,
+    "horas_hechas": 1476.395000000062,
+    "horas_restantes": 37.02,
     "fecha_fin_estimada": "Dom 06/12 04:34"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 4,
-      "generados": 2,
+      "generados": 3,
       "horas": 0.5066666666666666,
       "eta_txt": "Termina: Vie 04/12 15:40",
       "es_activa": true,
