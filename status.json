@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-04 18:50:55",
+  "timestamp": "2026-12-04 18:58:31",
   "corriendo": {
     "nombre": "WEB_1204_darky_redes6_03_combini_fideos",
-    "hora": "18:24",
+    "hora": "18:23",
     "eslabon_actual": 4,
     "eslabon_total": 4,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 4,
       "tot_esl": 4,
-      "elapsed": 72,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 12,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 11408,
+    "eslabones_hechos": 11409,
     "eslabones_totales": 11691,
-    "horas_hechas": 1479.055000000063,
-    "horas_restantes": 35.88,
+    "horas_hechas": 1479.1816666667296,
+    "horas_restantes": 35.75333333333333,
     "fecha_fin_estimada": "Dom 06/12 06:43"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 4,
-      "generados": 3,
+      "generados": 4,
       "horas": 0.5066666666666666,
       "eta_txt": "Termina: Vie 04/12 18:58",
       "es_activa": true,
