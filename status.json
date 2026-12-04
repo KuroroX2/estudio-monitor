@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-04 16:03:35",
+  "timestamp": "2026-12-04 16:11:05",
   "corriendo": {
     "nombre": "WEB_1204_ranma_ficha_haposai",
     "hora": "16:03",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 28,
-      "paso_num": 1,
-      "paso_str": "Cargando modelos en VRAM (~40s)",
-      "pct": 0.1,
+      "elapsed": 9,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 11390,
+    "eslabones_hechos": 11391,
     "eslabones_totales": 11684,
-    "horas_hechas": 1476.7750000000622,
-    "horas_restantes": 37.27333333333333,
+    "horas_hechas": 1476.901666666729,
+    "horas_restantes": 37.14666666666667,
     "fecha_fin_estimada": "Dom 06/12 05:19"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Vie 04/12 16:11",
       "es_activa": true,
