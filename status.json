@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-03 23:34:57",
+  "timestamp": "2026-12-03 23:42:34",
   "corriendo": {
     "nombre": "WEB_1203_ranma_akane_mazo",
-    "hora": "23:33",
+    "hora": "23:32",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 61,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 29,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 11285,
+    "eslabones_hechos": 11286,
     "eslabones_totales": 11611,
-    "horas_hechas": 1463.4750000000593,
-    "horas_restantes": 39.9,
+    "horas_hechas": 1463.601666666726,
+    "horas_restantes": 39.77333333333333,
     "fecha_fin_estimada": "Sáb 05/12 15:28"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Jue 03/12 23:42",
       "es_activa": true,
