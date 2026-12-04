@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-04 00:30:09",
+  "timestamp": "2026-12-04 00:37:44",
   "corriendo": {
     "nombre": "WEB_1204_darky_redes5_11_jeans_probador",
     "hora": "00:12",
     "eslabon_actual": 3,
     "eslabon_total": 3,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 3,
       "tot_esl": 3,
-      "elapsed": 75,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 4,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 11291,
+    "eslabones_hechos": 11292,
     "eslabones_totales": 11625,
-    "horas_hechas": 1464.2350000000597,
-    "horas_restantes": 40.913333333333334,
+    "horas_hechas": 1464.3616666667265,
+    "horas_restantes": 40.78666666666667,
     "fecha_fin_estimada": "Sáb 05/12 17:24"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 3,
-      "generados": 2,
+      "generados": 3,
       "horas": 0.37999999999999995,
       "eta_txt": "Termina: Vie 04/12 00:37",
       "es_activa": true,
