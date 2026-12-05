@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-05 04:01:08",
+  "timestamp": "2026-12-05 04:08:43",
   "corriendo": {
     "nombre": "WEB_1205_ranma_concurso_prueba_cara_b",
     "hora": "04:00",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 40,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 7,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 11463,
+    "eslabones_hechos": 11464,
     "eslabones_totales": 11773,
-    "horas_hechas": 1486.021666666731,
-    "horas_restantes": 39.3,
+    "horas_hechas": 1486.1483333333979,
+    "horas_restantes": 39.17333333333333,
     "fecha_fin_estimada": "Dom 06/12 19:19"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Sáb 05/12 04:08",
       "es_activa": true,
