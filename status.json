@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-05 07:55:18",
+  "timestamp": "2026-12-05 08:02:55",
   "corriendo": {
     "nombre": "WEB_1204_jin_fantasma_prueba_salida_ghost_autor",
     "hora": "07:55",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 13,
-      "paso_num": 1,
-      "paso_str": "Cargando modelos en VRAM (~40s)",
-      "pct": 0.1,
+      "elapsed": 10,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 11489,
+    "eslabones_hechos": 11490,
     "eslabones_totales": 11773,
-    "horas_hechas": 1489.3150000000658,
-    "horas_restantes": 36.00666666666667,
+    "horas_hechas": 1489.4416666667325,
+    "horas_restantes": 35.88,
     "fecha_fin_estimada": "Dom 06/12 19:55"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Sáb 05/12 08:02",
       "es_activa": true,
