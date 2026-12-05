@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-05 03:41:22",
+  "timestamp": "2026-12-05 03:48:55",
   "corriendo": {
     "nombre": "WEB_1205_ranma_callejon_prueba_tenta",
     "hora": "03:40",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 49,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 3,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 11461,
+    "eslabones_hechos": 11462,
     "eslabones_totales": 11773,
-    "horas_hechas": 1485.7683333333975,
-    "horas_restantes": 39.553333333333335,
+    "horas_hechas": 1485.8950000000643,
+    "horas_restantes": 39.42666666666667,
     "fecha_fin_estimada": "Dom 06/12 19:14"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Sáb 05/12 03:48",
       "es_activa": true,
