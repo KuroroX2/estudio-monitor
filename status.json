@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-04 22:00:28",
+  "timestamp": "2026-12-04 22:08:11",
   "corriendo": {
     "nombre": "WEB_1204_darky_redes6b_36_auto_restaurante",
     "hora": "21:59",
-    "eslabon_actual": 1,
+    "eslabon_actual": 2,
     "eslabon_total": 3,
-    "horas_rest": 0.37999999999999995,
+    "horas_rest": 0.2533333333333333,
     "suelto": true,
     "clip_info": {
-      "num_esl": 1,
+      "num_esl": 2,
       "tot_esl": 3,
-      "elapsed": 72,
+      "elapsed": 78,
       "paso_num": 1,
       "paso_str": "Generando (ComfyUI aun no reporta el paso)",
       "pct": 0.15,
@@ -18,10 +18,10 @@
     }
   },
   "global": {
-    "eslabones_hechos": 11428,
+    "eslabones_hechos": 11429,
     "eslabones_totales": 11717,
-    "horas_hechas": 1481.5883333333966,
-    "horas_restantes": 36.64,
+    "horas_hechas": 1481.7150000000634,
+    "horas_restantes": 36.513333333333335,
     "fecha_fin_estimada": "Dom 06/12 10:38"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 3,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.37999999999999995,
       "eta_txt": "Termina: Vie 04/12 22:23",
       "es_activa": true,
