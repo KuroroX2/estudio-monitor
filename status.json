@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-05 10:33:48",
+  "timestamp": "2026-12-05 10:41:25",
   "corriendo": {
     "nombre": "WEB_1205_ranma_cap11_concurso_playero",
-    "hora": "08:29",
+    "hora": "08:28",
     "eslabon_actual": 16,
     "eslabon_total": 16,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 16,
       "tot_esl": 16,
-      "elapsed": 4,
-      "paso_num": 1,
-      "paso_str": "Cargando modelos en VRAM (~40s)",
-      "pct": 0.1,
+      "elapsed": 16,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 11508,
+    "eslabones_hechos": 11509,
     "eslabones_totales": 11965,
-    "horas_hechas": 1491.7216666667327,
-    "horas_restantes": 57.92,
+    "horas_hechas": 1491.8483333333993,
+    "horas_restantes": 57.79333333333334,
     "fecha_fin_estimada": "Lun 07/12 20:29"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 16,
-      "generados": 15,
+      "generados": 16,
       "horas": 2.0266666666666664,
       "eta_txt": "Termina: Sáb 05/12 10:41",
       "es_activa": true,
