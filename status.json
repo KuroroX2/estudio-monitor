@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-06 05:30:53",
+  "timestamp": "2026-12-06 05:38:32",
   "corriendo": {
     "nombre": "WEB_1206_darky_navidad_39_pies_al_fuego",
     "hora": "05:21",
     "eslabon_actual": 2,
     "eslabon_total": 2,
-    "horas_rest": 0.12666666666666665,
+    "horas_rest": 0.0,
     "suelto": true,
     "clip_info": {
       "num_esl": 2,
       "tot_esl": 2,
-      "elapsed": 77,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 0,
+      "paso_num": 6,
+      "paso_str": "Terminando: montaje y entrega",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 11636,
+    "eslabones_hechos": 11637,
     "eslabones_totales": 12347,
-    "horas_hechas": 1508.1683333334001,
-    "horas_restantes": 90.26,
+    "horas_hechas": 1508.2950000000667,
+    "horas_restantes": 90.13333333333334,
     "fecha_fin_estimada": "Mié 09/12 23:46"
   },
   "items": [
@@ -2432,7 +2432,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 2,
-      "generados": 1,
+      "generados": 2,
       "horas": 0.2533333333333333,
       "eta_txt": "Termina: Dom 06/12 05:38",
       "es_activa": true,
