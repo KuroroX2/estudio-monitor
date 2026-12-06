@@ -530,6 +530,20 @@
     .tipo-videoclip { background: #b45309; } .tipo-serie { background: #c2410c; } .tipo-pelicula { background: #7c3aed; } .tipo-minipelicula { background: #2563eb; }
     .tipo-miniprueba { background: #0d9488; } .tipo-prueba { background: #475569; } .tipo-puntual { background: #db2777; }
     .tipo-foto { background: #65a30d; } .tipo-montaje { background: #374151; }
+    /* 06/12: secciones de la lista y nombre legible */
+    .seccion-titulo { display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+      margin: 22px 4px 10px; padding-bottom: 6px; border-bottom: 1px solid var(--border-card);
+      font-size: 14px; font-weight: 700; letter-spacing: .4px; text-transform: uppercase; color: var(--text-muted); }
+    .seccion-titulo .sec-meta { font-weight: 400; text-transform: none; letter-spacing: 0; font-size: 13px; color: var(--text-dim); }
+    .seccion-titulo .sec-desc { display: block; font-weight: 400; text-transform: none; letter-spacing: 0; font-size: 12px;
+      color: var(--text-dim); margin-top: 2px; }
+    .seccion-titulo.sec-hechos { color: #34d399; }
+    .dia-titulo { margin: 14px 6px 6px; font-size: 13px; font-weight: 600; color: var(--text-muted); }
+    .job-sub { display: block; font-family: var(--font-mono); font-size: 11px; color: var(--text-dim); margin-top: 3px;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .job-card.is-done { opacity: .78; }
+    .mas-btn { display: block; margin: 8px auto 0; background: var(--bg-card); color: var(--text-muted);
+      border: 1px solid var(--border-card); border-radius: 999px; padding: 6px 16px; font: inherit; font-size: 13px; cursor: pointer; }
     .job-name {
       font-weight: 600;
       font-size: 14px;
@@ -652,7 +666,7 @@
 
       <div class="hero-progress-block">
         <div class="progress-header">
-          <span>Progreso de la Película</span>
+          <span>Avance de este trabajo</span>
           <strong id="hero-progress-numbers">0 / 0 eslabones (0.0%)</strong>
         </div>
         <div class="progress-bar-bg">
@@ -682,22 +696,22 @@
     <!-- STATS GRID -->
     <div class="stats-grid">
       <div class="stat-card">
-        <div class="stat-label">Eslabones Totales</div>
-        <div class="stat-value" id="stat-eslabones">-- / --</div>
-        <div class="stat-sub" id="stat-eslabones-sub">--% de la cola completado</div>
+        <div class="stat-label">Falta por hacer</div>
+        <div class="stat-value" id="stat-eslabones" style="color: #fbbf24;">--</div>
+        <div class="stat-sub" id="stat-eslabones-sub">-- clips</div>
       </div>
       <div class="stat-card">
-        <div class="stat-label">Horas GPU Hechas</div>
-        <div class="stat-value" id="stat-horas-hechas" style="color: #34d399;">-- h</div>
-        <div class="stat-sub">Generación acumulada</div>
+        <div class="stat-label">Hecho en 7 días</div>
+        <div class="stat-value" id="stat-horas-hechas" style="color: #34d399;">--</div>
+        <div class="stat-sub" id="stat-hechos-sub">-- clips</div>
       </div>
       <div class="stat-card">
-        <div class="stat-label">Horas GPU Restantes</div>
+        <div class="stat-label">Horas de máquina que faltan</div>
         <div class="stat-value" id="stat-horas-restantes" style="color: #fbbf24;">-- h</div>
-        <div class="stat-sub">Estimado a ~8m por clip</div>
+        <div class="stat-sub" id="stat-dias-sub">--</div>
       </div>
       <div class="stat-card">
-        <div class="stat-label">Finalización Estimada</div>
+        <div class="stat-label">Termina toda la cola</div>
         <div class="stat-value" id="stat-finalizacion" style="font-size: 19px; color: var(--accent-cyan);">-- --/-- --:--</div>
         <div class="stat-sub" id="stat-finalizacion-sub">Tiempo total de cola</div>
       </div>
@@ -707,15 +721,14 @@
     <section class="queue-section">
       <div class="queue-header">
         <div class="queue-title">
-          <h3>Cola de Películas (<span id="queue-count">0</span>)</h3>
+          <h3>La cola (<span id="queue-count">0</span>)</h3>
         </div>
         <div style="display: flex; gap: 12px; flex-wrap: wrap;">
-          <input type="text" class="search-input" id="queue-search" placeholder="Buscar película...">
+          <input type="text" class="search-input" id="queue-search" placeholder="Buscar...">
           <div class="filter-tabs">
-            <button class="tab-btn active" data-filter="all">Todos</button>
-            <button class="tab-btn" data-filter="active">En curso</button>
-            <button class="tab-btn" data-filter="pending">Pendientes</button>
-            <button class="tab-btn" data-filter="done">Completadas</button>
+            <button class="tab-btn active" data-filter="all">Todo</button>
+            <button class="tab-btn" data-filter="pending">Lo que falta</button>
+            <button class="tab-btn" data-filter="done">Terminados (7 días)</button>
           </div>
         </div>
       </div>
@@ -766,7 +779,7 @@
 
       // 1. HERO ACTIVE JOB
       if (data.corriendo) {
-        document.getElementById('hero-job-name').textContent = data.corriendo.nombre;
+        document.getElementById('hero-job-name').textContent = bonito(data.corriendo.nombre);
         document.getElementById('hero-started-at').textContent = 'Iniciado: ' + (data.corriendo.hora || '--:--');
         
         const actEsl = data.corriendo.eslabon_actual || 0;
@@ -777,8 +790,8 @@
         const pct = hayTot ? (actEsl / totEsl * 100) : 0;
         
         document.getElementById('hero-progress-numbers').textContent =
-          hayTot ? `${actEsl} / ${totEsl} eslabones (${pct.toFixed(1)}%)`
-                 : `${actEsl} eslabones (no se cuantos tiene en total)`;
+          hayTot ? `${actEsl} / ${totEsl} clips (${pct.toFixed(0)}%)`
+                 : `${actEsl} clips (no se sabe cuántos tiene en total)`;
         document.getElementById('hero-progress-fill').style.width =
           hayTot ? Math.min(100, pct) + '%' : '0%';
         // El `|| 0` decia "Resta: ~0.0h" cuando lo que pasaba es que no
@@ -822,13 +835,16 @@
 
       // 2. STATS
       if (data.global) {
-        document.getElementById('stat-eslabones').textContent = `${data.global.eslabones_hechos} / ${data.global.eslabones_totales}`;
-        const pctGlobal = data.global.eslabones_totales > 0 ? (data.global.eslabones_hechos / data.global.eslabones_totales * 100).toFixed(1) : '0.0';
-        document.getElementById('stat-eslabones-sub').textContent = `${pctGlobal}% de la cola completado`;
-        document.getElementById('stat-horas-hechas').textContent = `${data.global.horas_hechas.toFixed(1)} h`;
-        document.getElementById('stat-horas-restantes').textContent = `${data.global.horas_restantes.toFixed(1)} h`;
-        document.getElementById('stat-finalizacion').textContent = data.global.fecha_fin_estimada || '--';
-        document.getElementById('stat-finalizacion-sub').textContent = `~${data.global.horas_restantes.toFixed(1)} horas de GPU`;
+        const g = data.global;
+        const n = (v) => (v || 0).toLocaleString('es-CL');
+        document.getElementById('stat-eslabones').textContent = `${n(g.pendientes_trabajos)} trabajos`;
+        document.getElementById('stat-eslabones-sub').textContent = `${n(g.pendientes_clips)} clips`;
+        document.getElementById('stat-horas-hechas').textContent = `${n(g.hechos7_trabajos)} trabajos`;
+        document.getElementById('stat-hechos-sub').textContent = `${n(g.hechos7_clips)} clips · ${(g.hechos7_horas || 0).toFixed(0)} h de máquina`;
+        document.getElementById('stat-horas-restantes').textContent = `${g.horas_restantes.toFixed(0)} h`;
+        document.getElementById('stat-dias-sub').textContent = `unos ${(g.horas_restantes / 24).toFixed(1)} días sin parar`;
+        document.getElementById('stat-finalizacion').textContent = g.fecha_fin_estimada || '--';
+        document.getElementById('stat-finalizacion-sub').textContent = 'si no entra nada nuevo';
       }
 
       // 3. QUEUE LIST
@@ -847,71 +863,125 @@
         </div>`).join("") : `<div style="opacity:.6;padding:12px 16px">${vacio}</div>`;
     }
 
+    // 06/12: nombres legibles (sin WEB_ ni la fecha de delante), secciones en el orden real de la cola y
+    // los terminados de los ultimos 7 dias, agrupados por dia y del mas nuevo al mas viejo
+    function bonito(n) {
+      let pre = '';
+      if (n.startsWith('MONTAR_')) { n = n.slice(7); pre = 'Montaje: '; } else if (n.startsWith('WEB_')) { n = n.slice(4); }
+      n = n.replace(/^\d{4}_/, '').replace(/_p(\d+)$/, ' (parte $1)').replace(/_frag_/g, ' · trozo ').replace(/_/g, ' ').trim();
+      return pre + n.charAt(0).toUpperCase() + n.slice(1);
+    }
+    const SECCIONES = [
+      ['activa', '▶ Generándose ahora', ''],
+      ['prioridad', 'Prioridad', 'Va antes que todo lo demás'],
+      ['prueba', 'Pruebas', 'Trabajos cortos: van antes que las películas largas'],
+      ['pelicula', 'Películas largas', 'Van después de las pruebas'],
+      ['final', 'Al final', 'Montajes que esperan a que todo lo demás esté hecho'],
+      ['noarranca', 'No arrancan', 'Al guion le falta algo: no se generan hasta arreglarlo'],
+    ];
+    const DIAS = ['Dom', 'Lun', 'Mar', 'Mié', 'Jue', 'Vie', 'Sáb'];
+    let verTodo = {};
+    const TOPE = 60;
+
+    function etiquetaDia(ts) {
+      const d = new Date(ts.replace(' ', 'T'));
+      const hoy = new Date(); hoy.setHours(0, 0, 0, 0);
+      const dd = new Date(d); dd.setHours(0, 0, 0, 0);
+      const dif = Math.round((hoy - dd) / 86400000);
+      const fecha = `${DIAS[d.getDay()]} ${String(d.getDate()).padStart(2, '0')}/${String(d.getMonth() + 1).padStart(2, '0')}`;
+      return dif === 0 ? `Hoy · ${fecha}` : dif === 1 ? `Ayer · ${fecha}` : fecha;
+    }
+
+    function tarjeta(it) {
+      const card = document.createElement('div');
+      card.className = 'job-card' + (it.es_activa ? ' is-active' : '') + (it.es_hecha ? ' is-done' : '');
+      let badgeClass = 'badge-espera', badgeText = 'EN COLA';
+      if (it.es_hecha) { badgeClass = 'badge-hecho'; badgeText = '✔ HECHO'; }
+      else if (it.es_activa) { badgeClass = 'badge-corriendo'; badgeText = '▶ AHORA'; }
+      else if (it.no_arranca) { badgeClass = 'badge-fallo'; badgeText = 'NO ARRANCA'; }
+      else if (it.es_reintento) { badgeClass = 'badge-reintento'; badgeText = 'REINTENTO'; }
+      const pct = it.es_hecha ? 100 : (it.n_esl > 0 ? (it.generados / it.n_esl * 100) : 0);
+      const eslTxt = it.n_esl > 0 ? (it.es_hecha ? `${it.n_esl} clip${it.n_esl === 1 ? '' : 's'}` : `${it.generados}/${it.n_esl} clips`)
+                                  : (it.es_hecha ? 'montaje' : 'montaje');
+      const tipo = `${it.tipo || ''}${it.tipo === 'Serie' ? ((it.serie ? ' · ' + it.serie : '') + (it.episodio ? ' · Ep ' + it.episodio : '')) : ''}`;
+      card.innerHTML = `
+        <div class="job-num">${it.es_hecha ? '✔' : (it.orden_real || '·')}</div>
+        <div class="badge-status ${badgeClass}">${badgeText}</div>
+        <div class="job-name" title="${it.nombre}"><span class="tipo tipo-${(it.tipo || 'Prueba').toLowerCase()}">${tipo}</span> ${it.nombre_bonito || bonito(it.nombre)}
+          <span class="job-sub">${it.nombre}</span></div>
+        <div class="job-progress-col">
+          <div class="job-progress-text"><span>${eslTxt}</span><span>${pct.toFixed(0)}%</span></div>
+          <div class="job-progress-bar"><div class="job-progress-fill" style="width: ${pct}%;"></div></div>
+        </div>
+        <div class="job-eta ${it.es_activa ? 'active-eta' : ''}">${it.eta_txt || '--'}</div>`;
+      return card;
+    }
+
+    function titulo(cont, texto, meta, desc, extra) {
+      const h = document.createElement('div');
+      h.className = 'seccion-titulo' + (extra ? ' ' + extra : '');
+      h.innerHTML = `<span>${texto}${desc ? `<span class="sec-desc">${desc}</span>` : ''}</span><span class="sec-meta">${meta}</span>`;
+      cont.appendChild(h);
+    }
+
+    function lista(cont, clave, arr) {
+      const todo = verTodo[clave];
+      (todo ? arr : arr.slice(0, TOPE)).forEach(it => cont.appendChild(tarjeta(it)));
+      if (arr.length > TOPE) {
+        const b = document.createElement('button');
+        b.className = 'mas-btn';
+        b.textContent = todo ? 'Ver menos' : `Ver los ${arr.length - TOPE} que faltan`;
+        b.onclick = () => { verTodo[clave] = !todo; renderQueueList(rawData.items || []); };
+        cont.appendChild(b);
+      }
+    }
+
     function renderQueueList(items) {
       const container = document.getElementById('queue-list-container');
       container.innerHTML = '';
+      const q = currentSearch.toLowerCase();
+      const visibles = items.filter(it => !q || it.nombre.toLowerCase().includes(q)
+                                          || (it.nombre_bonito || '').toLowerCase().includes(q));
+      const pend = visibles.filter(it => !it.es_hecha);
+      const hech = visibles.filter(it => it.es_hecha);
+      document.getElementById('queue-count').textContent =
+        `${pend.length} por hacer · ${hech.length} terminados en ${rawData.dias_hechas || 7} días`;
 
-      const filtered = items.filter(it => {
-        const matchesSearch = it.nombre.toLowerCase().includes(currentSearch.toLowerCase());
-        if (!matchesSearch) return false;
-
-        if (currentFilter === 'active') return it.es_activa;
-        if (currentFilter === 'done') return it.es_hecha;
-        if (currentFilter === 'pending') return !it.es_hecha && !it.es_activa;
-        return true;
-      });
-      // Pendientes en el ORDEN REAL de la cola (19/11); los que no arrancan, al fondo
-      if (currentFilter === 'pending') {
-        filtered.sort((a, b) => (a.no_arranca - b.no_arranca) || ((a.orden_real || 1e9) - (b.orden_real || 1e9)));
+      if (currentFilter !== 'done') {
+        const grupos = {};
+        pend.forEach(it => {
+          const k = it.es_activa ? 'activa' : it.no_arranca ? 'noarranca' : (it.seccion || 'prueba');
+          (grupos[k] = grupos[k] || []).push(it);
+        });
+        SECCIONES.forEach(([k, nom, desc]) => {
+          const arr = (grupos[k] || []).sort((a, b) => (a.orden_real || 1e9) - (b.orden_real || 1e9));
+          if (!arr.length) return;
+          const clips = arr.reduce((s, it) => s + Math.max(0, (it.n_esl || 0) - (it.generados || 0)), 0);
+          const ult = arr[arr.length - 1].eta_txt || '';
+          titulo(container, nom, `${arr.length} trabajo${arr.length === 1 ? '' : 's'} · ${clips} clips${k !== 'noarranca' && ult ? ' · ' + ult.toLowerCase() : ''}`, desc);
+          lista(container, k, arr);
+        });
+        if (!pend.length) titulo(container, 'Nada por hacer', '', 'La cola está vacía');
       }
-
-      document.getElementById('queue-count').textContent = items.length;
-
-      filtered.forEach((it, idx) => {
-        const card = document.createElement('div');
-        card.className = 'job-card' + (it.es_activa ? ' is-active' : '');
-
-        let badgeClass = 'badge-espera';
-        let badgeText = it.orden_real ? ('PENDIENTE #' + it.orden_real) : 'PENDIENTE';
-
-        if (it.es_hecha) {
-          badgeClass = 'badge-hecho';
-          badgeText = '✔ HECHO';
-        } else if (it.es_activa) {
-          badgeClass = 'badge-corriendo';
-          badgeText = '▶ ACTIVO';
-        } else if (it.no_arranca) {
-          badgeClass = 'badge-fallo';
-          badgeText = 'NO ARRANCA';
-        } else if (it.es_reintento) {
-          badgeClass = 'badge-reintento';
-          badgeText = 'REINTENTO';
-        } else if (it.es_fallo) {
-          badgeClass = 'badge-fallo';
-          badgeText = 'FALLÓ';
-        }
-
-        const pct = it.es_hecha ? 100 : (it.n_esl > 0 ? (it.generados / it.n_esl * 100) : 0);
-        const eslTxt = it.n_esl > 0 ? `${it.generados}/${it.n_esl} esl` : (it.es_hecha ? 'foto/montaje' : '--');
-
-        card.innerHTML = `
-          <div class="job-num">${it.num}</div>
-          <div class="badge-status ${badgeClass}">${badgeText}</div>
-          <div class="job-name" title="${it.nombre}"><span class="tipo tipo-${(it.tipo || 'Prueba').toLowerCase()}">${it.tipo || ''}${it.tipo === 'Serie' ? ((it.serie ? ' · ' + it.serie : '') + (it.episodio ? ' · Ep ' + it.episodio : '')) : ''}</span> ${it.nombre}</div>
-          <div class="job-progress-col">
-            <div class="job-progress-text">
-              <span>${eslTxt}</span>
-              <span>${pct.toFixed(0)}%</span>
-            </div>
-            <div class="job-progress-bar">
-              <div class="job-progress-fill" style="width: ${pct}%;"></div>
-            </div>
-          </div>
-          <div class="job-eta ${it.es_activa ? 'active-eta' : ''}">${it.eta_txt || '--'}</div>
-        `;
-
-        container.appendChild(card);
-      });
+      if (currentFilter !== 'pending') {
+        hech.sort((a, b) => (b.fin_ts || '').localeCompare(a.fin_ts || ''));
+        const clips = hech.reduce((s, it) => s + (it.n_esl || 0), 0);
+        titulo(container, `✔ Terminados en los últimos ${rawData.dias_hechas || 7} días`,
+               `${hech.length} trabajos · ${clips} clips`, 'Del más nuevo al más viejo', 'sec-hechos');
+        let dia = null, grupo = [];
+        const volcar = () => { if (grupo.length) { lista(container, 'h_' + dia, grupo); grupo = []; } };
+        hech.forEach(it => {
+          const d = it.fin_ts ? etiquetaDia(it.fin_ts) : 'Sin fecha';
+          if (d !== dia) {
+            volcar(); dia = d;
+            const n = hech.filter(x => (x.fin_ts ? etiquetaDia(x.fin_ts) : 'Sin fecha') === d).length;
+            const h = document.createElement('div'); h.className = 'dia-titulo'; h.textContent = `${d} · ${n} terminado${n === 1 ? '' : 's'}`;
+            container.appendChild(h);
+          }
+          grupo.push(it);
+        });
+        volcar();
+      }
     }
 
     // Eventos UI
