@@ -1,27 +1,27 @@
 {
-  "timestamp": "2026-12-06 12:13:10",
+  "timestamp": "2026-12-06 12:20:47",
   "corriendo": {
     "nombre": "WEB_1206_darky_navidad_18_luces",
-    "hora": "12:03",
+    "hora": "12:02",
     "eslabon_actual": 2,
     "eslabon_total": 2,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 2,
       "tot_esl": 2,
-      "elapsed": 81,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 9,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "global": {
-    "eslabones_hechos": 11678,
+    "eslabones_hechos": 11679,
     "eslabones_totales": 12641,
-    "horas_hechas": 1513.4883333334,
-    "horas_restantes": 122.51333333333334,
+    "horas_hechas": 1513.6150000000666,
+    "horas_restantes": 122.38666666666667,
     "fecha_fin_estimada": "Vie 11/12 14:43"
   },
   "items": [
@@ -2772,7 +2772,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 2,
-      "generados": 1,
+      "generados": 2,
       "horas": 0.2533333333333333,
       "eta_txt": "Termina: Dom 06/12 12:20",
       "es_activa": true,
