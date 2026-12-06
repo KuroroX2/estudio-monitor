@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-06 18:03:57",
+  "timestamp": "2026-12-06 18:11:28",
   "corriendo": {
     "nombre": "WEB_1202_lo_leche_con",
     "hora": "18:03",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 48,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 20,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 487,
-    "pendientes_clips": 1495,
+    "pendientes_clips": 1494,
     "hechos7_trabajos": 485,
     "hechos7_clips": 1026,
     "hechos7_horas": 133.02666666666664,
-    "eslabones_hechos": 11714,
+    "eslabones_hechos": 11715,
     "eslabones_totales": 13209,
-    "horas_hechas": 1518.0483333334018,
-    "horas_restantes": 190.06666666666666,
+    "horas_hechas": 1518.1750000000686,
+    "horas_restantes": 189.94,
     "fecha_fin_estimada": "Lun 14/12 16:07"
   },
   "items": [
@@ -10272,7 +10272,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Dom 06/12 18:11",
       "es_activa": true,
