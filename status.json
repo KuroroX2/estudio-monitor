@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-07 20:32:54",
+  "timestamp": "2026-12-07 20:40:32",
   "corriendo": {
     "nombre": "WEB_1202_lo_b_caderas_con",
     "hora": "20:32",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 35,
-      "paso_num": 1,
-      "paso_str": "Cargando modelos en VRAM (~40s)",
-      "pct": 0.1,
+      "elapsed": 13,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 301,
-    "pendientes_clips": 1399,
+    "pendientes_clips": 1398,
     "hechos7_trabajos": 612,
     "hechos7_clips": 1033,
     "hechos7_horas": 133.88,
-    "eslabones_hechos": 11875,
+    "eslabones_hechos": 11876,
     "eslabones_totales": 13274,
-    "horas_hechas": 1538.5083333334157,
-    "horas_restantes": 177.94,
+    "horas_hechas": 1538.6350000000825,
+    "horas_restantes": 177.81333333333333,
     "fecha_fin_estimada": "Mar 15/12 06:29"
   },
   "items": [
@@ -12631,7 +12631,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Lun 07/12 20:40",
       "es_activa": true,
