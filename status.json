@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-11 20:16:46",
+  "timestamp": "2026-12-11 20:24:14",
   "corriendo": {
     "nombre": "WEB_1209_pechos_masaje_suave",
     "hora": "20:15",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 50,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 28,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 356,
-    "pendientes_clips": 1221,
+    "pendientes_clips": 1220,
     "hechos7_trabajos": 545,
     "hechos7_clips": 1046,
     "hechos7_horas": 133.94333333333333,
-    "eslabones_hechos": 12456,
+    "eslabones_hechos": 12457,
     "eslabones_totales": 13677,
-    "horas_hechas": 1613.251666666753,
-    "horas_restantes": 155.77666666666667,
+    "horas_hechas": 1613.3783333334197,
+    "horas_restantes": 155.65,
     "fecha_fin_estimada": "Vie 18/12 08:03"
   },
   "items": [
@@ -3170,7 +3170,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Vie 11/12 20:24",
       "es_activa": true,
