@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-11 07:22:35",
+  "timestamp": "2026-12-11 07:30:03",
   "corriendo": {
     "nombre": "WEB_1210_jin_fantasma_prueba_ducha_espectro3",
     "hora": "07:21",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 55,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 11,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 415,
-    "pendientes_clips": 1298,
+    "pendientes_clips": 1297,
     "hechos7_trabajos": 514,
     "hechos7_clips": 1046,
     "hechos7_horas": 133.69333333333333,
-    "eslabones_hechos": 12379,
+    "eslabones_hechos": 12380,
     "eslabones_totales": 13677,
-    "horas_hechas": 1603.248333333419,
-    "horas_restantes": 165.78,
+    "horas_hechas": 1603.3750000000857,
+    "horas_restantes": 165.65333333333334,
     "fecha_fin_estimada": "Vie 18/12 05:09"
   },
   "items": [
@@ -2108,7 +2108,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Vie 11/12 07:30",
       "es_activa": true,
