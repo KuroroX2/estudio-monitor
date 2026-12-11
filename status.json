@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-10 22:30:05",
+  "timestamp": "2026-12-10 22:37:47",
   "corriendo": {
     "nombre": "WEB_1210_lo_tentaculos2_con",
     "hora": "22:29",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 49,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 31,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 418,
-    "pendientes_clips": 1279,
+    "pendientes_clips": 1278,
     "hechos7_trabajos": 504,
     "hechos7_clips": 1045,
     "hechos7_horas": 133.45,
-    "eslabones_hechos": 12323,
+    "eslabones_hechos": 12324,
     "eslabones_totales": 13602,
-    "horas_hechas": 1596.0383333334187,
-    "horas_restantes": 163.25666666666666,
+    "horas_hechas": 1596.1650000000852,
+    "horas_restantes": 163.13,
     "fecha_fin_estimada": "Jue 17/12 17:45"
   },
   "items": [
@@ -1532,7 +1532,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Jue 10/12 22:37",
       "es_activa": true,
