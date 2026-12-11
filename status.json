@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-11 13:23:40",
+  "timestamp": "2026-12-11 13:31:13",
   "corriendo": {
     "nombre": "WEB_1210_lo_e_temblor2_sin",
     "hora": "13:23",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 34,
-      "paso_num": 1,
-      "paso_str": "Cargando modelos en VRAM (~40s)",
-      "pct": 0.1,
+      "elapsed": 16,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 401,
-    "pendientes_clips": 1262,
+    "pendientes_clips": 1261,
     "hechos7_trabajos": 514,
     "hechos7_clips": 1043,
     "hechos7_horas": 133.42999999999998,
-    "eslabones_hechos": 12415,
+    "eslabones_hechos": 12416,
     "eslabones_totales": 13677,
-    "horas_hechas": 1607.925000000086,
-    "horas_restantes": 161.10333333333332,
+    "horas_hechas": 1608.0516666667527,
+    "horas_restantes": 160.97666666666666,
     "fecha_fin_estimada": "Vie 18/12 06:29"
   },
   "items": [
@@ -2360,7 +2360,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Vie 11/12 13:31",
       "es_activa": true,
