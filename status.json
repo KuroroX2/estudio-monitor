@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-11 06:54:07",
+  "timestamp": "2026-12-11 07:01:43",
   "corriendo": {
     "nombre": "WEB_1210_lo_b_coreo2_con",
     "hora": "06:53",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 51,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 36,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 406,
-    "pendientes_clips": 1267,
+    "pendientes_clips": 1266,
     "hechos7_trabajos": 512,
     "hechos7_clips": 1046,
     "hechos7_horas": 133.69333333333333,
-    "eslabones_hechos": 12376,
+    "eslabones_hechos": 12377,
     "eslabones_totales": 13643,
-    "horas_hechas": 1602.868333333419,
-    "horas_restantes": 161.73666666666668,
+    "horas_hechas": 1602.9950000000856,
+    "horas_restantes": 161.61,
     "fecha_fin_estimada": "Vie 18/12 00:38"
   },
   "items": [
@@ -2054,7 +2054,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Vie 11/12 07:01",
       "es_activa": true,
