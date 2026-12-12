@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-12 00:35:22",
+  "timestamp": "2026-12-12 00:42:52",
   "corriendo": {
     "nombre": "WEB_1211_bjid_sin_manos_mitad1",
     "hora": "00:34",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 50,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 9,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 375,
-    "pendientes_clips": 1233,
+    "pendientes_clips": 1232,
     "hechos7_trabajos": 562,
     "hechos7_clips": 1036,
     "hechos7_horas": 133.60999999999999,
-    "eslabones_hechos": 12477,
+    "eslabones_hechos": 12478,
     "eslabones_totales": 13710,
-    "horas_hechas": 1616.8450000000867,
-    "horas_restantes": 157.41333333333333,
+    "horas_hechas": 1616.9716666667534,
+    "horas_restantes": 157.28666666666666,
     "fecha_fin_estimada": "Vie 18/12 14:00"
   },
   "items": [
@@ -128,7 +128,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Sáb 12/12 00:42",
       "es_activa": true,
