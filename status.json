@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-11 21:13:33",
+  "timestamp": "2026-12-11 21:21:07",
   "corriendo": {
     "nombre": "WEB_1211_darky_navidad_62_muerdago_sun_v7",
     "hora": "21:12",
-    "eslabon_actual": 1,
+    "eslabon_actual": 2,
     "eslabon_total": 3,
-    "horas_rest": 0.37999999999999995,
+    "horas_rest": 0.2533333333333333,
     "suelto": true,
     "clip_info": {
-      "num_esl": 1,
+      "num_esl": 2,
       "tot_esl": 3,
-      "elapsed": 43,
+      "elapsed": 0,
       "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "paso_str": "Esperando hueco de GPU",
+      "pct": 0.05,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 374,
-    "pendientes_clips": 1240,
+    "pendientes_clips": 1239,
     "hechos7_trabajos": 550,
     "hechos7_clips": 1041,
     "hechos7_horas": 133.3433333333333,
-    "eslabones_hechos": 12462,
+    "eslabones_hechos": 12463,
     "eslabones_totales": 13702,
-    "horas_hechas": 1614.0450000000862,
-    "horas_restantes": 158.26666666666668,
+    "horas_hechas": 1614.171666666753,
+    "horas_restantes": 158.14,
     "fecha_fin_estimada": "Vie 18/12 11:29"
   },
   "items": [
@@ -38,7 +38,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 3,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.37999999999999995,
       "eta_txt": "Termina: Vie 11/12 21:36",
       "es_activa": true,
