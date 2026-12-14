@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-14 00:15:08",
+  "timestamp": "2026-12-14 00:25:49",
   "corriendo": {
     "nombre": "WEB_1213_faceswap_bj_pechos_v2",
     "hora": "00:14",
     "eslabon_actual": 0,
     "eslabon_total": null,
-    "horas_rest": 0.2808081505555556,
+    "horas_rest": 0.10231651138888888,
     "suelto": false,
     "clip_info": {
       "num_esl": null,
       "tot_esl": null,
-      "elapsed": 23,
+      "elapsed": 665,
       "paso_num": 1,
-      "paso_str": "Cargando modelos en VRAM (~40s)",
-      "pct": 0.1,
+      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
+      "pct": 0.15,
       "trozos": null
     }
   },
@@ -21,13 +21,13 @@
   "global": {
     "pendientes_trabajos": 292,
     "pendientes_clips": 1189,
-    "hechos7_trabajos": 576,
-    "hechos7_clips": 936,
-    "hechos7_horas": 123.19333333333331,
+    "hechos7_trabajos": 574,
+    "hechos7_clips": 935,
+    "hechos7_horas": 123.06666666666665,
     "eslabones_hechos": 12687,
     "eslabones_totales": 13876,
     "horas_hechas": 1645.9283333334279,
-    "horas_restantes": 151.62080815055558,
+    "horas_restantes": 151.4423165113889,
     "fecha_fin_estimada": "Dom 20/12 07:52"
   },
   "items": [
@@ -7326,42 +7326,6 @@
       "no_arranca": false,
       "seccion": "prioridad",
       "orden_real": 42
-    },
-    {
-      "num": 4383,
-      "nombre": "WEB_1202_lo_censura_sin",
-      "tipo": "Prueba",
-      "serie": "",
-      "episodio": null,
-      "n_esl": 1,
-      "generados": 1,
-      "horas": 0.12666666666666665,
-      "eta_txt": "Terminó: Lun 07/12 00:15",
-      "es_activa": false,
-      "es_hecha": true,
-      "es_fallo": false,
-      "es_reintento": false,
-      "nombre_bonito": "Lo censura sin",
-      "fin_ts": "2026-12-07 00:15",
-      "no_arranca": false
-    },
-    {
-      "num": 4384,
-      "nombre": "MONTAR_1202_lo_censura_sin",
-      "tipo": "Prueba",
-      "serie": "",
-      "episodio": null,
-      "n_esl": 0,
-      "generados": 0,
-      "horas": 0.0,
-      "eta_txt": "Terminó: Lun 07/12 00:15",
-      "es_activa": false,
-      "es_hecha": true,
-      "es_fallo": false,
-      "es_reintento": false,
-      "nombre_bonito": "Montaje: Lo censura sin",
-      "fin_ts": "2026-12-07 00:15",
-      "no_arranca": false
     },
     {
       "num": 4385,
