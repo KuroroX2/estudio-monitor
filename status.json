@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-14 13:10:43",
+  "timestamp": "2026-12-14 13:20:51",
   "corriendo": {
     "nombre": "BORRAR_1214_zigma_fuera_camina",
     "hora": "12:46",
     "eslabon_actual": 0,
     "eslabon_total": null,
-    "horas_rest": 0.5877154852777778,
+    "horas_rest": 0.41870048527777776,
     "suelto": false,
     "clip_info": {
       "num_esl": null,
       "tot_esl": null,
-      "elapsed": 21,
+      "elapsed": 629,
       "paso_num": 1,
       "paso_str": "Esperando hueco de GPU",
       "pct": 0.05,
@@ -21,13 +21,13 @@
   "global": {
     "pendientes_trabajos": 275,
     "pendientes_clips": 1191,
-    "hechos7_trabajos": 510,
-    "hechos7_clips": 902,
-    "hechos7_horas": 120.08666666666666,
+    "hechos7_trabajos": 509,
+    "hechos7_clips": 901,
+    "hechos7_horas": 119.96,
     "eslabones_hechos": 12732,
     "eslabones_totales": 13923,
     "horas_hechas": 1652.861666666763,
-    "horas_restantes": 155.0310488186111,
+    "horas_restantes": 154.8620338186111,
     "fecha_fin_estimada": "Lun 21/12 00:12"
   },
   "items": [
@@ -310,7 +310,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.2,
-      "eta_txt": "Termina: Lun 14/12 13:22",
+      "eta_txt": "Termina: Lun 14/12 13:32",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8332,24 +8332,6 @@
       "no_arranca": false,
       "seccion": "prioridad",
       "orden_real": 56
-    },
-    {
-      "num": 4544,
-      "nombre": "WEB_1202_lo_e_lamelabios_con",
-      "tipo": "Prueba",
-      "serie": "",
-      "episodio": null,
-      "n_esl": 1,
-      "generados": 1,
-      "horas": 0.12666666666666665,
-      "eta_txt": "Terminó: Lun 07/12 13:18",
-      "es_activa": false,
-      "es_hecha": true,
-      "es_fallo": false,
-      "es_reintento": false,
-      "nombre_bonito": "Lo e lamelabios con",
-      "fin_ts": "2026-12-07 13:18",
-      "no_arranca": false
     },
     {
       "num": 4545,
