@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-15 01:19:18",
+  "timestamp": "2026-12-15 01:29:53",
   "corriendo": {
     "nombre": "BORRAR_1213_zigma_fuera_camina_minimax2",
     "hora": "01:18",
     "eslabon_actual": 0,
     "eslabon_total": null,
-    "horas_rest": 0.6445905766666667,
+    "horas_rest": 0.4683159002777778,
     "suelto": false,
     "clip_info": {
       "num_esl": null,
       "tot_esl": null,
-      "elapsed": 4,
+      "elapsed": 0,
       "paso_num": 1,
       "paso_str": "Esperando hueco de GPU",
       "pct": 0.05,
@@ -21,13 +21,13 @@
   "global": {
     "pendientes_trabajos": 269,
     "pendientes_clips": 1178,
-    "hechos7_trabajos": 475,
-    "hechos7_clips": 871,
-    "hechos7_horas": 120.67666666666665,
+    "hechos7_trabajos": 474,
+    "hechos7_clips": 869,
+    "hechos7_horas": 120.42333333333332,
     "eslabones_hechos": 12773,
     "eslabones_totales": 13951,
     "horas_hechas": 1662.771666666766,
-    "horas_restantes": 153.3912572433333,
+    "horas_restantes": 153.21498256694446,
     "fecha_fin_estimada": "Lun 21/12 10:42"
   },
   "items": [
@@ -10551,24 +10551,6 @@
       "no_arranca": false,
       "seccion": "pelicula",
       "orden_real": 268
-    },
-    {
-      "num": 4739,
-      "nombre": "WEB_1206_darky_navidad_05_carta_santa",
-      "tipo": "Prueba",
-      "serie": "",
-      "episodio": null,
-      "n_esl": 2,
-      "generados": 2,
-      "horas": 0.2533333333333333,
-      "eta_txt": "Terminó: Mar 08/12 01:25",
-      "es_activa": false,
-      "es_hecha": true,
-      "es_fallo": false,
-      "es_reintento": false,
-      "nombre_bonito": "Darky navidad 05 carta santa",
-      "fin_ts": "2026-12-08 01:25",
-      "no_arranca": false
     },
     {
       "num": 4740,
