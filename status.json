@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-15 02:01:09",
+  "timestamp": "2026-12-15 02:11:48",
   "corriendo": {
     "nombre": "BORRAR_1213_zigma_fuera_camina_v3",
     "hora": "01:57",
     "eslabon_actual": 0,
     "eslabon_total": null,
-    "horas_rest": 0.8471014527777778,
+    "horas_rest": 0.6696641880555556,
     "suelto": false,
     "clip_info": {
       "num_esl": null,
       "tot_esl": null,
-      "elapsed": 34,
+      "elapsed": 0,
       "paso_num": 1,
       "paso_str": "Esperando hueco de GPU",
       "pct": 0.05,
@@ -21,13 +21,13 @@
   "global": {
     "pendientes_trabajos": 268,
     "pendientes_clips": 1178,
-    "hechos7_trabajos": 476,
-    "hechos7_clips": 867,
-    "hechos7_horas": 121.66999999999999,
+    "hechos7_trabajos": 475,
+    "hechos7_clips": 865,
+    "hechos7_horas": 121.41666666666666,
     "eslabones_hechos": 12773,
     "eslabones_totales": 13951,
     "horas_hechas": 1664.2716666667661,
-    "horas_restantes": 152.89376811944442,
+    "horas_restantes": 152.7163308547222,
     "fecha_fin_estimada": "Lun 21/12 10:54"
   },
   "items": [
@@ -10586,24 +10586,6 @@
       "no_arranca": false,
       "seccion": "pelicula",
       "orden_real": 267
-    },
-    {
-      "num": 4743,
-      "nombre": "WEB_1206_darky_navidad_03_pijama_familia",
-      "tipo": "Prueba",
-      "serie": "",
-      "episodio": null,
-      "n_esl": 2,
-      "generados": 2,
-      "horas": 0.2533333333333333,
-      "eta_txt": "Terminó: Mar 08/12 02:05",
-      "es_activa": false,
-      "es_hecha": true,
-      "es_fallo": false,
-      "es_reintento": false,
-      "nombre_bonito": "Darky navidad 03 pijama familia",
-      "fin_ts": "2026-12-08 02:05",
-      "no_arranca": false
     },
     {
       "num": 4744,
