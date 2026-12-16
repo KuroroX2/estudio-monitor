@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-16 19:08:14",
+  "timestamp": "2026-12-16 19:10:35",
   "corriendo": {
     "nombre": "zigma_camina_v13_uniones2_1216",
     "hora": "19:06",
     "eslabon_actual": 0,
     "eslabon_total": null,
-    "horas_rest": 0.16229343361111112,
+    "horas_rest": 0.12323030194444445,
     "suelto": false,
     "clip_info": {
       "num_esl": null,
       "tot_esl": null,
-      "elapsed": 7,
-      "paso_num": 1,
-      "paso_str": "Cargando modelos en VRAM (~40s)",
-      "pct": 0.1,
+      "elapsed": 6,
+      "paso_num": 2,
+      "paso_str": "Paso 2/6 de difusion",
+      "pct": 0.3333333333333333,
       "trozos": null
     }
   },
@@ -21,13 +21,13 @@
   "global": {
     "pendientes_trabajos": 203,
     "pendientes_clips": 1027,
-    "hechos7_trabajos": 556,
-    "hechos7_clips": 743,
-    "hechos7_horas": 122.44666666666666,
+    "hechos7_trabajos": 555,
+    "hechos7_clips": 741,
+    "hechos7_horas": 122.19333333333333,
     "eslabones_hechos": 12924,
     "eslabones_totales": 13951,
     "horas_hechas": 1700.1816666667698,
-    "horas_restantes": 130.74896010027777,
+    "horas_restantes": 130.7098969686111,
     "fecha_fin_estimada": "Mar 22/12 05:53"
   },
   "items": [
@@ -4999,24 +4999,6 @@
       "es_reintento": false,
       "nombre_bonito": "Montaje: Bj tecnicas pov v2 1211",
       "fin_ts": "2026-12-12 03:33",
-      "no_arranca": false
-    },
-    {
-      "num": 2388,
-      "nombre": "WEB_1206_gancho_camping_v3_spooning_frag_13_14_posv3_cucharita_spooning",
-      "tipo": "Puntual",
-      "serie": "",
-      "episodio": null,
-      "n_esl": 2,
-      "generados": 2,
-      "horas": 0.2533333333333333,
-      "eta_txt": "Terminó: Mié 09/12 19:09",
-      "es_activa": false,
-      "es_hecha": true,
-      "es_fallo": false,
-      "es_reintento": false,
-      "nombre_bonito": "Gancho camping v3 spooning · trozo 13 14 posv3 cucharita spooning",
-      "fin_ts": "2026-12-09 19:09",
       "no_arranca": false
     },
     {
