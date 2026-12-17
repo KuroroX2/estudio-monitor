@@ -1,34 +1,34 @@
 {
-  "timestamp": "2026-12-17 10:51:57",
+  "timestamp": "2026-12-17 10:53:07",
   "corriendo": {
-    "nombre": "WEB_1217_clausula8b_toma2",
-    "hora": "10:44",
+    "nombre": "WEB_1217_clausula8b_toma3",
+    "hora": "10:52",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.0,
-    "suelto": false,
+    "horas_rest": 0.12666666666666665,
+    "suelto": true,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 19,
-      "paso_num": 6,
-      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
-      "pct": 1.0,
+      "elapsed": 28,
+      "paso_num": 1,
+      "paso_str": "Cargando modelos en VRAM (~40s)",
+      "pct": 0.1,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
-    "pendientes_trabajos": 155,
+    "pendientes_trabajos": 154,
     "pendientes_clips": 926,
-    "hechos7_trabajos": 580,
-    "hechos7_clips": 712,
-    "hechos7_horas": 124.58666666666666,
+    "hechos7_trabajos": 581,
+    "hechos7_clips": 713,
+    "hechos7_horas": 124.71333333333332,
     "eslabones_hechos": 12980,
     "eslabones_totales": 13912,
     "horas_hechas": 1713.5416666667702,
     "horas_restantes": 117.52666666666667,
-    "fecha_fin_estimada": "Mar 22/12 08:23"
+    "fecha_fin_estimada": "Mar 22/12 08:24"
   },
   "items": [
     {
@@ -9922,15 +9922,14 @@
       "n_esl": 1,
       "generados": 1,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 17/12 10:51",
-      "es_activa": true,
-      "es_hecha": false,
+      "eta_txt": "Terminó: Jue 17/12 10:52",
+      "es_activa": false,
+      "es_hecha": true,
       "es_fallo": false,
-      "es_reintento": null,
+      "es_reintento": false,
       "nombre_bonito": "Clausula8b toma2",
-      "no_arranca": false,
-      "seccion": "prioridad",
-      "orden_real": 1
+      "fin_ts": "2026-12-17 10:52",
+      "no_arranca": false
     },
     {
       "num": 2707,
@@ -9941,15 +9940,15 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 17/12 10:59",
-      "es_activa": false,
+      "eta_txt": "Termina: Jue 17/12 11:00",
+      "es_activa": true,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "nombre_bonito": "Clausula8b toma3",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 2
+      "orden_real": 1
     },
     {
       "num": 2708,
@@ -9960,7 +9959,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 17/12 11:07",
+      "eta_txt": "Termina: Jue 17/12 11:08",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9968,7 +9967,7 @@
       "nombre_bonito": "Clausula8b toma4",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 3
+      "orden_real": 2
     },
     {
       "num": 2709,
@@ -9979,7 +9978,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 17/12 11:14",
+      "eta_txt": "Termina: Jue 17/12 11:15",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9987,7 +9986,7 @@
       "nombre_bonito": "Clausula8b toma5",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 4
+      "orden_real": 3
     },
     {
       "num": 2710,
@@ -9998,7 +9997,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.03333333333333333,
-      "eta_txt": "Termina: Jue 17/12 11:16",
+      "eta_txt": "Termina: Jue 17/12 11:17",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10006,7 +10005,7 @@
       "nombre_bonito": "Montaje: Clausula8b",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 5
+      "orden_real": 4
     },
     {
       "num": 2711,
@@ -10017,7 +10016,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Vie 18/12 08:20",
+      "eta_txt": "Termina: Vie 18/12 08:21",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10025,7 +10024,7 @@
       "nombre_bonito": "Darky azafata pov v7 (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 73
+      "orden_real": 72
     },
     {
       "num": 2712,
@@ -10036,7 +10035,7 @@
       "n_esl": 8,
       "generados": 0,
       "horas": 1.0133333333333332,
-      "eta_txt": "Termina: Vie 18/12 09:21",
+      "eta_txt": "Termina: Vie 18/12 09:22",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10044,7 +10043,7 @@
       "nombre_bonito": "Darky azafata pov v7 (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 74
+      "orden_real": 73
     },
     {
       "num": 2713,
@@ -10217,7 +10216,7 @@
       "n_esl": 9,
       "generados": 0,
       "horas": 1.14,
-      "eta_txt": "Termina: Vie 18/12 10:29",
+      "eta_txt": "Termina: Vie 18/12 10:30",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10225,7 +10224,7 @@
       "nombre_bonito": "Darky restaurante pov (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 75
+      "orden_real": 74
     },
     {
       "num": 4733,
@@ -10236,7 +10235,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Vie 18/12 12:23",
+      "eta_txt": "Termina: Vie 18/12 12:24",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10244,7 +10243,7 @@
       "nombre_bonito": "Darky restaurante pov (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 76
+      "orden_real": 75
     },
     {
       "num": 4734,
@@ -10255,7 +10254,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Vie 18/12 12:53",
+      "eta_txt": "Termina: Vie 18/12 12:55",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10263,7 +10262,7 @@
       "nombre_bonito": "Gancho gimnasio (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 77
+      "orden_real": 76
     },
     {
       "num": 4735,
@@ -10274,7 +10273,7 @@
       "n_esl": 16,
       "generados": 0,
       "horas": 2.0266666666666664,
-      "eta_txt": "Termina: Vie 18/12 14:55",
+      "eta_txt": "Termina: Vie 18/12 14:56",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10282,7 +10281,7 @@
       "nombre_bonito": "Gancho gimnasio (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 78
+      "orden_real": 77
     },
     {
       "num": 4736,
@@ -10293,7 +10292,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Vie 18/12 15:18",
+      "eta_txt": "Termina: Vie 18/12 15:19",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10301,7 +10300,7 @@
       "nombre_bonito": "Gancho boda (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 79
+      "orden_real": 78
     },
     {
       "num": 4737,
@@ -10312,7 +10311,7 @@
       "n_esl": 16,
       "generados": 0,
       "horas": 2.0266666666666664,
-      "eta_txt": "Termina: Vie 18/12 17:19",
+      "eta_txt": "Termina: Vie 18/12 17:21",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10320,7 +10319,7 @@
       "nombre_bonito": "Gancho boda (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 80
+      "orden_real": 79
     },
     {
       "num": 4738,
@@ -10331,7 +10330,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Vie 18/12 17:50",
+      "eta_txt": "Termina: Vie 18/12 17:51",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10339,7 +10338,7 @@
       "nombre_bonito": "Gancho jefa (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 81
+      "orden_real": 80
     },
     {
       "num": 4739,
@@ -10350,7 +10349,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Vie 18/12 19:44",
+      "eta_txt": "Termina: Vie 18/12 19:45",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10358,7 +10357,7 @@
       "nombre_bonito": "Gancho jefa (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 82
+      "orden_real": 81
     },
     {
       "num": 4740,
@@ -10369,7 +10368,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Vie 18/12 20:14",
+      "eta_txt": "Termina: Vie 18/12 20:15",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10377,7 +10376,7 @@
       "nombre_bonito": "Gancho hotel (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 83
+      "orden_real": 82
     },
     {
       "num": 4741,
@@ -10388,7 +10387,7 @@
       "n_esl": 16,
       "generados": 0,
       "horas": 2.0266666666666664,
-      "eta_txt": "Termina: Vie 18/12 22:16",
+      "eta_txt": "Termina: Vie 18/12 22:17",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10396,7 +10395,7 @@
       "nombre_bonito": "Gancho hotel (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 84
+      "orden_real": 83
     },
     {
       "num": 4742,
@@ -10407,7 +10406,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Vie 18/12 22:46",
+      "eta_txt": "Termina: Vie 18/12 22:47",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10415,7 +10414,7 @@
       "nombre_bonito": "Gancho probador (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 85
+      "orden_real": 84
     },
     {
       "num": 4743,
@@ -10426,7 +10425,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Sáb 19/12 00:40",
+      "eta_txt": "Termina: Sáb 19/12 00:41",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10434,7 +10433,7 @@
       "nombre_bonito": "Gancho probador (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 86
+      "orden_real": 85
     },
     {
       "num": 4744,
@@ -10445,7 +10444,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Sáb 19/12 01:03",
+      "eta_txt": "Termina: Sáb 19/12 01:04",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10453,7 +10452,7 @@
       "nombre_bonito": "Gancho vecina (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 87
+      "orden_real": 86
     },
     {
       "num": 4745,
@@ -10464,7 +10463,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Sáb 19/12 02:57",
+      "eta_txt": "Termina: Sáb 19/12 02:58",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10472,7 +10471,7 @@
       "nombre_bonito": "Gancho vecina (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 88
+      "orden_real": 87
     },
     {
       "num": 4746,
@@ -10483,7 +10482,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Sáb 19/12 03:20",
+      "eta_txt": "Termina: Sáb 19/12 03:21",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10491,7 +10490,7 @@
       "nombre_bonito": "Gancho taxi (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 89
+      "orden_real": 88
     },
     {
       "num": 4747,
@@ -10502,7 +10501,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Sáb 19/12 05:14",
+      "eta_txt": "Termina: Sáb 19/12 05:15",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10510,7 +10509,7 @@
       "nombre_bonito": "Gancho taxi (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 90
+      "orden_real": 89
     },
     {
       "num": 4748,
@@ -10521,7 +10520,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Sáb 19/12 05:44",
+      "eta_txt": "Termina: Sáb 19/12 05:45",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10529,7 +10528,7 @@
       "nombre_bonito": "Gancho spa (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 91
+      "orden_real": 90
     },
     {
       "num": 4749,
@@ -10540,7 +10539,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Sáb 19/12 07:38",
+      "eta_txt": "Termina: Sáb 19/12 07:39",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10548,7 +10547,7 @@
       "nombre_bonito": "Gancho spa (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 92
+      "orden_real": 91
     },
     {
       "num": 4750,
@@ -10559,7 +10558,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Sáb 19/12 08:09",
+      "eta_txt": "Termina: Sáb 19/12 08:10",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10567,7 +10566,7 @@
       "nombre_bonito": "Gancho cosplay (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 93
+      "orden_real": 92
     },
     {
       "num": 4751,
@@ -10578,7 +10577,7 @@
       "n_esl": 16,
       "generados": 0,
       "horas": 2.0266666666666664,
-      "eta_txt": "Termina: Sáb 19/12 10:10",
+      "eta_txt": "Termina: Sáb 19/12 10:11",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10586,7 +10585,7 @@
       "nombre_bonito": "Gancho cosplay (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 94
+      "orden_real": 93
     },
     {
       "num": 4752,
@@ -10597,7 +10596,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Sáb 19/12 10:41",
+      "eta_txt": "Termina: Sáb 19/12 10:42",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10605,7 +10604,7 @@
       "nombre_bonito": "Gancho enfermera (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 95
+      "orden_real": 94
     },
     {
       "num": 4753,
@@ -10616,7 +10615,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Sáb 19/12 12:35",
+      "eta_txt": "Termina: Sáb 19/12 12:36",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10624,7 +10623,7 @@
       "nombre_bonito": "Gancho enfermera (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 96
+      "orden_real": 95
     },
     {
       "num": 4754,
@@ -10635,7 +10634,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Sáb 19/12 13:05",
+      "eta_txt": "Termina: Sáb 19/12 13:06",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10643,7 +10642,7 @@
       "nombre_bonito": "Gancho psicologa (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 97
+      "orden_real": 96
     },
     {
       "num": 4755,
@@ -10654,7 +10653,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Sáb 19/12 14:59",
+      "eta_txt": "Termina: Sáb 19/12 15:00",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10662,7 +10661,7 @@
       "nombre_bonito": "Gancho psicologa (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 98
+      "orden_real": 97
     },
     {
       "num": 4756,
@@ -10673,7 +10672,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Sáb 19/12 15:29",
+      "eta_txt": "Termina: Sáb 19/12 15:31",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10681,7 +10680,7 @@
       "nombre_bonito": "Gancho profesora (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 99
+      "orden_real": 98
     },
     {
       "num": 4757,
@@ -10692,7 +10691,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Sáb 19/12 17:23",
+      "eta_txt": "Termina: Sáb 19/12 17:25",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10700,7 +10699,7 @@
       "nombre_bonito": "Gancho profesora (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 100
+      "orden_real": 99
     },
     {
       "num": 4758,
@@ -10711,7 +10710,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Sáb 19/12 17:46",
+      "eta_txt": "Termina: Sáb 19/12 17:47",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10719,7 +10718,7 @@
       "nombre_bonito": "Gancho inmobiliaria (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 101
+      "orden_real": 100
     },
     {
       "num": 4759,
@@ -10730,7 +10729,7 @@
       "n_esl": 16,
       "generados": 0,
       "horas": 2.0266666666666664,
-      "eta_txt": "Termina: Sáb 19/12 19:48",
+      "eta_txt": "Termina: Sáb 19/12 19:49",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10738,7 +10737,7 @@
       "nombre_bonito": "Gancho inmobiliaria (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 102
+      "orden_real": 101
     },
     {
       "num": 4760,
@@ -10749,7 +10748,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Sáb 19/12 20:18",
+      "eta_txt": "Termina: Sáb 19/12 20:19",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10757,7 +10756,7 @@
       "nombre_bonito": "Gancho bartender (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 103
+      "orden_real": 102
     },
     {
       "num": 4761,
@@ -10768,7 +10767,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Sáb 19/12 22:12",
+      "eta_txt": "Termina: Sáb 19/12 22:13",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10776,7 +10775,7 @@
       "nombre_bonito": "Gancho bartender (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 104
+      "orden_real": 103
     },
     {
       "num": 4762,
@@ -10787,7 +10786,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Sáb 19/12 22:43",
+      "eta_txt": "Termina: Sáb 19/12 22:44",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10795,7 +10794,7 @@
       "nombre_bonito": "Gancho dentista (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 105
+      "orden_real": 104
     },
     {
       "num": 4763,
@@ -10806,7 +10805,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Dom 20/12 00:37",
+      "eta_txt": "Termina: Dom 20/12 00:38",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10814,7 +10813,7 @@
       "nombre_bonito": "Gancho dentista (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 106
+      "orden_real": 105
     },
     {
       "num": 4764,
@@ -10825,7 +10824,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Dom 20/12 01:07",
+      "eta_txt": "Termina: Dom 20/12 01:08",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10833,7 +10832,7 @@
       "nombre_bonito": "Gancho museo (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 107
+      "orden_real": 106
     },
     {
       "num": 4765,
@@ -10844,7 +10843,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Dom 20/12 03:01",
+      "eta_txt": "Termina: Dom 20/12 03:02",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10852,7 +10851,7 @@
       "nombre_bonito": "Gancho museo (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 108
+      "orden_real": 107
     },
     {
       "num": 4766,
@@ -10863,7 +10862,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Dom 20/12 03:24",
+      "eta_txt": "Termina: Dom 20/12 03:25",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10871,7 +10870,7 @@
       "nombre_bonito": "Gancho apuesta (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 109
+      "orden_real": 108
     },
     {
       "num": 4767,
@@ -10882,7 +10881,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Dom 20/12 05:18",
+      "eta_txt": "Termina: Dom 20/12 05:19",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10890,7 +10889,7 @@
       "nombre_bonito": "Gancho apuesta (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 110
+      "orden_real": 109
     },
     {
       "num": 4768,
@@ -10901,7 +10900,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Dom 20/12 05:41",
+      "eta_txt": "Termina: Dom 20/12 05:42",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10909,7 +10908,7 @@
       "nombre_bonito": "Gancho ladrona (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 111
+      "orden_real": 110
     },
     {
       "num": 4769,
@@ -10920,7 +10919,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Dom 20/12 07:35",
+      "eta_txt": "Termina: Dom 20/12 07:36",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10928,7 +10927,7 @@
       "nombre_bonito": "Gancho ladrona (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 112
+      "orden_real": 111
     },
     {
       "num": 4770,
@@ -10939,7 +10938,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Dom 20/12 07:57",
+      "eta_txt": "Termina: Dom 20/12 07:59",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10947,7 +10946,7 @@
       "nombre_bonito": "Gancho karaoke (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 113
+      "orden_real": 112
     },
     {
       "num": 4771,
@@ -10958,7 +10957,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Dom 20/12 09:51",
+      "eta_txt": "Termina: Dom 20/12 09:53",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10966,7 +10965,7 @@
       "nombre_bonito": "Gancho karaoke (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 114
+      "orden_real": 113
     },
     {
       "num": 4772,
@@ -10977,7 +10976,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Dom 20/12 10:14",
+      "eta_txt": "Termina: Dom 20/12 10:15",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -10985,7 +10984,7 @@
       "nombre_bonito": "Gancho mecanica (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 115
+      "orden_real": 114
     },
     {
       "num": 4773,
@@ -10996,7 +10995,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Dom 20/12 12:08",
+      "eta_txt": "Termina: Dom 20/12 12:09",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11004,7 +11003,7 @@
       "nombre_bonito": "Gancho mecanica (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 116
+      "orden_real": 115
     },
     {
       "num": 4774,
@@ -11015,7 +11014,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Dom 20/12 12:31",
+      "eta_txt": "Termina: Dom 20/12 12:32",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11023,7 +11022,7 @@
       "nombre_bonito": "Gancho tren (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 117
+      "orden_real": 116
     },
     {
       "num": 4775,
@@ -11034,7 +11033,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Dom 20/12 14:25",
+      "eta_txt": "Termina: Dom 20/12 14:26",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11042,7 +11041,7 @@
       "nombre_bonito": "Gancho tren (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 118
+      "orden_real": 117
     },
     {
       "num": 4776,
@@ -11053,7 +11052,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Dom 20/12 14:48",
+      "eta_txt": "Termina: Dom 20/12 14:49",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11061,7 +11060,7 @@
       "nombre_bonito": "Gancho salvavidas (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 119
+      "orden_real": 118
     },
     {
       "num": 4777,
@@ -11072,7 +11071,7 @@
       "n_esl": 16,
       "generados": 0,
       "horas": 2.0266666666666664,
-      "eta_txt": "Termina: Dom 20/12 16:49",
+      "eta_txt": "Termina: Dom 20/12 16:51",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11080,7 +11079,7 @@
       "nombre_bonito": "Gancho salvavidas (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 120
+      "orden_real": 119
     },
     {
       "num": 4778,
@@ -11091,7 +11090,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Dom 20/12 17:12",
+      "eta_txt": "Termina: Dom 20/12 17:13",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11099,7 +11098,7 @@
       "nombre_bonito": "Gancho premio (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 121
+      "orden_real": 120
     },
     {
       "num": 4779,
@@ -11110,7 +11109,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Dom 20/12 19:06",
+      "eta_txt": "Termina: Dom 20/12 19:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11118,7 +11117,7 @@
       "nombre_bonito": "Gancho premio (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 122
+      "orden_real": 121
     },
     {
       "num": 4780,
@@ -11129,7 +11128,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Dom 20/12 19:29",
+      "eta_txt": "Termina: Dom 20/12 19:30",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11137,7 +11136,7 @@
       "nombre_bonito": "Gancho policia (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 123
+      "orden_real": 122
     },
     {
       "num": 4781,
@@ -11148,7 +11147,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Dom 20/12 21:23",
+      "eta_txt": "Termina: Dom 20/12 21:24",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11156,7 +11155,7 @@
       "nombre_bonito": "Gancho policia (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 124
+      "orden_real": 123
     },
     {
       "num": 4782,
@@ -11167,7 +11166,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Dom 20/12 21:46",
+      "eta_txt": "Termina: Dom 20/12 21:47",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11175,7 +11174,7 @@
       "nombre_bonito": "Gancho fotografa (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 125
+      "orden_real": 124
     },
     {
       "num": 4783,
@@ -11186,7 +11185,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Dom 20/12 23:40",
+      "eta_txt": "Termina: Dom 20/12 23:41",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11194,7 +11193,7 @@
       "nombre_bonito": "Gancho fotografa (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 126
+      "orden_real": 125
     },
     {
       "num": 4784,
@@ -11205,7 +11204,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Lun 21/12 00:03",
+      "eta_txt": "Termina: Lun 21/12 00:04",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11213,7 +11212,7 @@
       "nombre_bonito": "Gancho yoga (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 127
+      "orden_real": 126
     },
     {
       "num": 4785,
@@ -11224,7 +11223,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Lun 21/12 01:57",
+      "eta_txt": "Termina: Lun 21/12 01:58",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11232,7 +11231,7 @@
       "nombre_bonito": "Gancho yoga (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 128
+      "orden_real": 127
     },
     {
       "num": 4786,
@@ -11243,7 +11242,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Lun 21/12 02:19",
+      "eta_txt": "Termina: Lun 21/12 02:21",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11251,7 +11250,7 @@
       "nombre_bonito": "Gancho venganza (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 129
+      "orden_real": 128
     },
     {
       "num": 4787,
@@ -11262,7 +11261,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Lun 21/12 04:13",
+      "eta_txt": "Termina: Lun 21/12 04:15",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11270,7 +11269,7 @@
       "nombre_bonito": "Gancho venganza (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 130
+      "orden_real": 129
     },
     {
       "num": 4788,
@@ -11281,7 +11280,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Lun 21/12 04:36",
+      "eta_txt": "Termina: Lun 21/12 04:37",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11289,7 +11288,7 @@
       "nombre_bonito": "Gancho biblioteca (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 131
+      "orden_real": 130
     },
     {
       "num": 4789,
@@ -11300,7 +11299,7 @@
       "n_esl": 16,
       "generados": 0,
       "horas": 2.0266666666666664,
-      "eta_txt": "Termina: Lun 21/12 06:38",
+      "eta_txt": "Termina: Lun 21/12 06:39",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11308,7 +11307,7 @@
       "nombre_bonito": "Gancho biblioteca (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 132
+      "orden_real": 131
     },
     {
       "num": 4790,
@@ -11319,7 +11318,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Lun 21/12 07:01",
+      "eta_txt": "Termina: Lun 21/12 07:02",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11327,7 +11326,7 @@
       "nombre_bonito": "Gancho vinos (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 133
+      "orden_real": 132
     },
     {
       "num": 4791,
@@ -11338,7 +11337,7 @@
       "n_esl": 16,
       "generados": 0,
       "horas": 2.0266666666666664,
-      "eta_txt": "Termina: Lun 21/12 09:02",
+      "eta_txt": "Termina: Lun 21/12 09:03",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11346,7 +11345,7 @@
       "nombre_bonito": "Gancho vinos (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 134
+      "orden_real": 133
     },
     {
       "num": 4792,
@@ -11357,7 +11356,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Lun 21/12 09:25",
+      "eta_txt": "Termina: Lun 21/12 09:26",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11365,7 +11364,7 @@
       "nombre_bonito": "Gancho barbera (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 135
+      "orden_real": 134
     },
     {
       "num": 4793,
@@ -11376,7 +11375,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Lun 21/12 11:19",
+      "eta_txt": "Termina: Lun 21/12 11:20",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11384,7 +11383,7 @@
       "nombre_bonito": "Gancho barbera (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 136
+      "orden_real": 135
     },
     {
       "num": 4794,
@@ -11395,7 +11394,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Lun 21/12 11:42",
+      "eta_txt": "Termina: Lun 21/12 11:43",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11403,7 +11402,7 @@
       "nombre_bonito": "Gancho esqui (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 137
+      "orden_real": 136
     },
     {
       "num": 4795,
@@ -11414,7 +11413,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Lun 21/12 13:36",
+      "eta_txt": "Termina: Lun 21/12 13:37",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11422,7 +11421,7 @@
       "nombre_bonito": "Gancho esqui (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 138
+      "orden_real": 137
     },
     {
       "num": 4796,
@@ -11433,7 +11432,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Lun 21/12 13:59",
+      "eta_txt": "Termina: Lun 21/12 14:00",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11441,7 +11440,7 @@
       "nombre_bonito": "Gancho cita (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 139
+      "orden_real": 138
     },
     {
       "num": 4797,
@@ -11452,7 +11451,7 @@
       "n_esl": 16,
       "generados": 0,
       "horas": 2.0266666666666664,
-      "eta_txt": "Termina: Lun 21/12 16:00",
+      "eta_txt": "Termina: Lun 21/12 16:01",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11460,7 +11459,7 @@
       "nombre_bonito": "Gancho cita (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 140
+      "orden_real": 139
     },
     {
       "num": 4798,
@@ -11471,7 +11470,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Lun 21/12 16:23",
+      "eta_txt": "Termina: Lun 21/12 16:24",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11479,7 +11478,7 @@
       "nombre_bonito": "Gancho ascensor (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 141
+      "orden_real": 140
     },
     {
       "num": 4799,
@@ -11490,7 +11489,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Lun 21/12 18:17",
+      "eta_txt": "Termina: Lun 21/12 18:18",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11498,7 +11497,7 @@
       "nombre_bonito": "Gancho ascensor (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 142
+      "orden_real": 141
     },
     {
       "num": 4800,
@@ -11509,7 +11508,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Lun 21/12 18:40",
+      "eta_txt": "Termina: Lun 21/12 18:41",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11517,7 +11516,7 @@
       "nombre_bonito": "Gancho primera (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 143
+      "orden_real": 142
     },
     {
       "num": 4801,
@@ -11528,7 +11527,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Lun 21/12 20:34",
+      "eta_txt": "Termina: Lun 21/12 20:35",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11536,7 +11535,7 @@
       "nombre_bonito": "Gancho primera (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 144
+      "orden_real": 143
     },
     {
       "num": 4802,
@@ -11547,7 +11546,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Lun 21/12 20:57",
+      "eta_txt": "Termina: Lun 21/12 20:58",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11555,7 +11554,7 @@
       "nombre_bonito": "Gancho baile (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 145
+      "orden_real": 144
     },
     {
       "num": 4803,
@@ -11566,7 +11565,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Lun 21/12 22:51",
+      "eta_txt": "Termina: Lun 21/12 22:52",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11574,7 +11573,7 @@
       "nombre_bonito": "Gancho baile (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 146
+      "orden_real": 145
     },
     {
       "num": 4804,
@@ -11585,7 +11584,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Lun 21/12 23:13",
+      "eta_txt": "Termina: Lun 21/12 23:15",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11593,7 +11592,7 @@
       "nombre_bonito": "Gancho camping (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 147
+      "orden_real": 146
     },
     {
       "num": 4805,
@@ -11604,7 +11603,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Mar 22/12 01:07",
+      "eta_txt": "Termina: Mar 22/12 01:09",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11612,7 +11611,7 @@
       "nombre_bonito": "Gancho camping (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 148
+      "orden_real": 147
     },
     {
       "num": 4806,
@@ -11623,7 +11622,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mar 22/12 01:30",
+      "eta_txt": "Termina: Mar 22/12 01:31",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11631,7 +11630,7 @@
       "nombre_bonito": "Gancho streamer (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 149
+      "orden_real": 148
     },
     {
       "num": 4807,
@@ -11642,7 +11641,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Mar 22/12 03:24",
+      "eta_txt": "Termina: Mar 22/12 03:25",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11650,7 +11649,7 @@
       "nombre_bonito": "Gancho streamer (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 150
+      "orden_real": 149
     },
     {
       "num": 4808,
@@ -11661,7 +11660,7 @@
       "n_esl": 5,
       "generados": 0,
       "horas": 0.6333333333333333,
-      "eta_txt": "Termina: Mar 22/12 04:02",
+      "eta_txt": "Termina: Mar 22/12 04:03",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11669,7 +11668,7 @@
       "nombre_bonito": "Gancho playa (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 151
+      "orden_real": 150
     },
     {
       "num": 4809,
@@ -11680,7 +11679,7 @@
       "n_esl": 16,
       "generados": 0,
       "horas": 2.0266666666666664,
-      "eta_txt": "Termina: Mar 22/12 06:04",
+      "eta_txt": "Termina: Mar 22/12 06:05",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11688,7 +11687,7 @@
       "nombre_bonito": "Gancho playa (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 152
+      "orden_real": 151
     },
     {
       "num": 4810,
@@ -11699,7 +11698,7 @@
       "n_esl": 7,
       "generados": 0,
       "horas": 0.8866666666666666,
-      "eta_txt": "Termina: Mar 22/12 06:57",
+      "eta_txt": "Termina: Mar 22/12 06:58",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11707,7 +11706,7 @@
       "nombre_bonito": "Gancho disco (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 153
+      "orden_real": 152
     },
     {
       "num": 4811,
@@ -11718,7 +11717,7 @@
       "n_esl": 10,
       "generados": 0,
       "horas": 1.2666666666666666,
-      "eta_txt": "Termina: Mar 22/12 08:13",
+      "eta_txt": "Termina: Mar 22/12 08:14",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -11726,7 +11725,7 @@
       "nombre_bonito": "Gancho disco (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 154
+      "orden_real": 153
     },
     {
       "num": 4883,
@@ -12151,7 +12150,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 17/12 11:39",
+      "eta_txt": "Termina: Jue 17/12 11:40",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12159,7 +12158,7 @@
       "nombre_bonito": "Instaa finger7 notas6 · trozo 36 38 sin mano extra y pechos n03",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 6
+      "orden_real": 5
     },
     {
       "num": 4907,
@@ -12170,7 +12169,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 17/12 12:02",
+      "eta_txt": "Termina: Jue 17/12 12:03",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12178,7 +12177,7 @@
       "nombre_bonito": "Tele7 · trozo 12 14 cara mas cerca n03",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 7
+      "orden_real": 6
     },
     {
       "num": 4908,
@@ -12189,7 +12188,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 17/12 12:25",
+      "eta_txt": "Termina: Jue 17/12 12:26",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12197,7 +12196,7 @@
       "nombre_bonito": "Auto8 · trozo 1 3 bjv3 postura una vez n03",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 8
+      "orden_real": 7
     },
     {
       "num": 4909,
@@ -12208,7 +12207,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 17/12 12:32",
+      "eta_txt": "Termina: Jue 17/12 12:33",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12216,7 +12215,7 @@
       "nombre_bonito": "Cena jin sun v10 · trozo 6 6 se toca bien n03",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 9
+      "orden_real": 8
     },
     {
       "num": 4910,
@@ -12227,7 +12226,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 17/12 12:47",
+      "eta_txt": "Termina: Jue 17/12 12:49",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12235,7 +12234,7 @@
       "nombre_bonito": "Cena jin sun v10 · trozo 10 11 hkj y luz constante n03",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 10
+      "orden_real": 9
     },
     {
       "num": 4911,
@@ -12246,7 +12245,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 17/12 12:55",
+      "eta_txt": "Termina: Jue 17/12 12:56",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12254,7 +12253,7 @@
       "nombre_bonito": "Cena jin sun v10 · trozo 16 16 cara en su regazo n03",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 11
+      "orden_real": 10
     },
     {
       "num": 4912,
@@ -12265,7 +12264,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 17/12 13:18",
+      "eta_txt": "Termina: Jue 17/12 13:19",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12273,7 +12272,7 @@
       "nombre_bonito": "Jin darky psiquico v5 · trozo 3 5 uniones de la v3 y cortes n03",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 12
+      "orden_real": 11
     },
     {
       "num": 4913,
@@ -12284,7 +12283,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 17/12 13:25",
+      "eta_txt": "Termina: Jue 17/12 13:27",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12292,7 +12291,7 @@
       "nombre_bonito": "Jin darky psiquico v5 · trozo 11 11 misionero lora n03",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 13
+      "orden_real": 12
     },
     {
       "num": 4914,
@@ -12303,7 +12302,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Jue 17/12 13:56",
+      "eta_txt": "Termina: Jue 17/12 13:57",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12311,7 +12310,7 @@
       "nombre_bonito": "Mago17 · trozo 74 77 camarin sun moon n03",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 14
+      "orden_real": 13
     },
     {
       "num": 4915,
@@ -12322,7 +12321,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 17/12 14:03",
+      "eta_txt": "Termina: Jue 17/12 14:05",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12330,7 +12329,7 @@
       "nombre_bonito": "Secretaria12 · trozo 10 10 cara de lado n03",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 15
+      "orden_real": 14
     },
     {
       "num": 4916,
@@ -12341,7 +12340,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Jue 17/12 14:34",
+      "eta_txt": "Termina: Jue 17/12 14:35",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12349,7 +12348,7 @@
       "nombre_bonito": "Secretaria12 · trozo 18 21 chorro y sin primer plano n03",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 16
+      "orden_real": 15
     },
     {
       "num": 4917,
@@ -12360,7 +12359,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 17/12 14:41",
+      "eta_txt": "Termina: Jue 17/12 14:43",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12368,7 +12367,7 @@
       "nombre_bonito": "Contrato v2h p2 dos jin de costado",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 17
+      "orden_real": 16
     },
     {
       "num": 4918,
@@ -12379,7 +12378,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Jue 17/12 15:12",
+      "eta_txt": "Termina: Jue 17/12 15:13",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12387,7 +12386,7 @@
       "nombre_bonito": "Darky redes7 03 combini fideos",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 18
+      "orden_real": 17
     },
     {
       "num": 4919,
@@ -12398,7 +12397,7 @@
       "n_esl": 6,
       "generados": 0,
       "horas": 0.7599999999999999,
-      "eta_txt": "Termina: Jue 17/12 15:57",
+      "eta_txt": "Termina: Jue 17/12 15:59",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12406,7 +12405,7 @@
       "nombre_bonito": "Cris darky manoseo5 · trozo 22 27",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 19
+      "orden_real": 18
     },
     {
       "num": 4920,
@@ -12417,7 +12416,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 17/12 16:20",
+      "eta_txt": "Termina: Jue 17/12 16:21",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12425,7 +12424,7 @@
       "nombre_bonito": "Cris darky manoseo5 · trozo 10 12",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 20
+      "orden_real": 19
     },
     {
       "num": 4949,
@@ -12454,7 +12453,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 17/12 16:35",
+      "eta_txt": "Termina: Jue 17/12 16:37",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12462,7 +12461,7 @@
       "nombre_bonito": "Chasquido metro6 notas · trozo 74 75 giro lento",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 21
+      "orden_real": 20
     },
     {
       "num": 4951,
@@ -12473,7 +12472,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 17/12 16:58",
+      "eta_txt": "Termina: Jue 17/12 16:59",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12481,7 +12480,7 @@
       "nombre_bonito": "Chasquido metro6 notas · trozo 66 68 sentada sin girar",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 22
+      "orden_real": 21
     },
     {
       "num": 4952,
@@ -12492,7 +12491,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 17/12 17:13",
+      "eta_txt": "Termina: Jue 17/12 17:15",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12500,7 +12499,7 @@
       "nombre_bonito": "Chasquido metro6 muneca4 · trozo 45 46 rigida lora06",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 23
+      "orden_real": 22
     },
     {
       "num": 4953,
@@ -12511,7 +12510,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.03333333333333333,
-      "eta_txt": "Termina: Jue 17/12 17:15",
+      "eta_txt": "Termina: Jue 17/12 17:17",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12519,7 +12518,7 @@
       "nombre_bonito": "Montaje: ELEGIR chasquido muneca4 1204",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 24
+      "orden_real": 23
     },
     {
       "num": 4954,
@@ -12530,7 +12529,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 17/12 17:38",
+      "eta_txt": "Termina: Jue 17/12 17:39",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12538,7 +12537,7 @@
       "nombre_bonito": "Aeropuerto10 · trozo 28 30 frase del autor y sin espuma",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 25
+      "orden_real": 24
     },
     {
       "num": 4955,
@@ -12549,7 +12548,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 17/12 17:53",
+      "eta_txt": "Termina: Jue 17/12 17:55",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12557,7 +12556,7 @@
       "nombre_bonito": "Noche fiesta7 · trozo 1 2 sin corte",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 26
+      "orden_real": 25
     },
     {
       "num": 4956,
@@ -12568,7 +12567,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 17/12 18:09",
+      "eta_txt": "Termina: Jue 17/12 18:10",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12576,7 +12575,7 @@
       "nombre_bonito": "Noche fiesta7 · trozo 16 17 manos que se mueven",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 27
+      "orden_real": 26
     },
     {
       "num": 4957,
@@ -12587,7 +12586,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 17/12 18:16",
+      "eta_txt": "Termina: Jue 17/12 18:17",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12595,7 +12594,7 @@
       "nombre_bonito": "Plug joya chica2 · trozo 1 1 joya diminuta",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 28
+      "orden_real": 27
     },
     {
       "num": 4958,
@@ -12606,7 +12605,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 17/12 18:24",
+      "eta_txt": "Termina: Jue 17/12 18:25",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12614,7 +12613,7 @@
       "nombre_bonito": "Plug joya chica2 · trozo 2 2 de lado opuestas",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 29
+      "orden_real": 28
     },
     {
       "num": 4959,
@@ -12625,7 +12624,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 17/12 18:39",
+      "eta_txt": "Termina: Jue 17/12 18:40",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12633,7 +12632,7 @@
       "nombre_bonito": "Fembot8 · trozo 53 54 vaquera aprobada y labios",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 30
+      "orden_real": 29
     },
     {
       "num": 4960,
@@ -12644,7 +12643,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 17/12 19:02",
+      "eta_txt": "Termina: Jue 17/12 19:03",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12652,7 +12651,7 @@
       "nombre_bonito": "Hipnosis3 epilogo2 · trozo 3 5 chasquido de lado y bjv3",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 31
+      "orden_real": 30
     },
     {
       "num": 4961,
@@ -12663,7 +12662,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 17/12 19:17",
+      "eta_txt": "Termina: Jue 17/12 19:18",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12671,7 +12670,7 @@
       "nombre_bonito": "Sun darky6 · trozo 1 2 las dos hablando",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 32
+      "orden_real": 31
     },
     {
       "num": 4962,
@@ -12682,7 +12681,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Jue 17/12 19:47",
+      "eta_txt": "Termina: Jue 17/12 19:49",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12690,7 +12689,7 @@
       "nombre_bonito": "Sun darky6 · trozo 15 18 mas adentro y la punta",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 33
+      "orden_real": 32
     },
     {
       "num": 4963,
@@ -12701,7 +12700,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 17/12 20:10",
+      "eta_txt": "Termina: Jue 17/12 20:11",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12709,7 +12708,7 @@
       "nombre_bonito": "Rockstar11 · trozo 17 19 perrito y sun derecha",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 34
+      "orden_real": 33
     },
     {
       "num": 4964,
@@ -12720,7 +12719,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 17/12 20:33",
+      "eta_txt": "Termina: Jue 17/12 20:34",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12728,7 +12727,7 @@
       "nombre_bonito": "Pillada entra · trozo 2 4 entra y corte",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 35
+      "orden_real": 34
     },
     {
       "num": 4965,
@@ -12739,7 +12738,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 17/12 20:56",
+      "eta_txt": "Termina: Jue 17/12 20:57",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12747,7 +12746,7 @@
       "nombre_bonito": "Mago16 · trozo 65 67 butaca vacia",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 36
+      "orden_real": 35
     },
     {
       "num": 4966,
@@ -12758,7 +12757,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 17/12 21:11",
+      "eta_txt": "Termina: Jue 17/12 21:12",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12766,7 +12765,7 @@
       "nombre_bonito": "Mago16 · trozo 42 43 chorro real y turbio",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 37
+      "orden_real": 36
     },
     {
       "num": 4967,
@@ -12777,7 +12776,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 17/12 21:26",
+      "eta_txt": "Termina: Jue 17/12 21:27",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12785,7 +12784,7 @@
       "nombre_bonito": "Mago16 · trozo 38 39 pene con plora",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 38
+      "orden_real": 37
     },
     {
       "num": 4968,
@@ -12796,7 +12795,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 17/12 21:41",
+      "eta_txt": "Termina: Jue 17/12 21:43",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12804,7 +12803,7 @@
       "nombre_bonito": "Mago16 · trozo 14 15 cinta entera fuera",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 39
+      "orden_real": 38
     },
     {
       "num": 4969,
@@ -12815,7 +12814,7 @@
       "n_esl": 6,
       "generados": 0,
       "horas": 0.7599999999999999,
-      "eta_txt": "Termina: Jue 17/12 22:27",
+      "eta_txt": "Termina: Jue 17/12 22:28",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12823,7 +12822,7 @@
       "nombre_bonito": "Baile ffiv f3",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 40
+      "orden_real": 39
     },
     {
       "num": 4970,
@@ -12834,7 +12833,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 17/12 22:27",
+      "eta_txt": "Termina: Jue 17/12 22:28",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12842,7 +12841,7 @@
       "nombre_bonito": "Montaje: H3image elegidos",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 41
+      "orden_real": 40
     },
     {
       "num": 4971,
@@ -12853,7 +12852,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 17/12 22:50",
+      "eta_txt": "Termina: Jue 17/12 22:51",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12861,7 +12860,7 @@
       "nombre_bonito": "Civitai tiempo a v1",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 42
+      "orden_real": 41
     },
     {
       "num": 4972,
@@ -12872,7 +12871,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 17/12 23:13",
+      "eta_txt": "Termina: Jue 17/12 23:14",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12880,7 +12879,7 @@
       "nombre_bonito": "Civitai tiempo b v2",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 43
+      "orden_real": 42
     },
     {
       "num": 4973,
@@ -12891,7 +12890,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Jue 17/12 23:43",
+      "eta_txt": "Termina: Jue 17/12 23:44",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12899,7 +12898,7 @@
       "nombre_bonito": "Hipnosis4 show gozo · trozo 22 25 gozo y hasta la base",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 44
+      "orden_real": 43
     },
     {
       "num": 4974,
@@ -12910,7 +12909,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Vie 18/12 00:06",
+      "eta_txt": "Termina: Vie 18/12 00:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12918,7 +12917,7 @@
       "nombre_bonito": "Aeropuerto9 hitachi c3 · trozo 40 42 hitachi 05 en el 3",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 45
+      "orden_real": 44
     },
     {
       "num": 4975,
@@ -12929,7 +12928,7 @@
       "n_esl": 10,
       "generados": 0,
       "horas": 1.2666666666666666,
-      "eta_txt": "Termina: Vie 18/12 01:22",
+      "eta_txt": "Termina: Vie 18/12 01:23",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12937,7 +12936,7 @@
       "nombre_bonito": "I2v salirdelt v2",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 46
+      "orden_real": 45
     },
     {
       "num": 4976,
@@ -12948,7 +12947,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 18/12 01:29",
+      "eta_txt": "Termina: Vie 18/12 01:31",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12956,7 +12955,7 @@
       "nombre_bonito": "Plug anatomia b pussy4nus",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 47
+      "orden_real": 46
     },
     {
       "num": 4977,
@@ -12967,7 +12966,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 18/12 01:37",
+      "eta_txt": "Termina: Vie 18/12 01:38",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12975,7 +12974,7 @@
       "nombre_bonito": "Plug anatomia c vagina 1",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 48
+      "orden_real": 47
     },
     {
       "num": 4978,
@@ -12986,7 +12985,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 18/12 01:45",
+      "eta_txt": "Termina: Vie 18/12 01:46",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -12994,7 +12993,7 @@
       "nombre_bonito": "Plug anatomia e ano descrito",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 49
+      "orden_real": 48
     },
     {
       "num": 4979,
@@ -13005,7 +13004,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 18/12 01:52",
+      "eta_txt": "Termina: Vie 18/12 01:53",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13013,7 +13012,7 @@
       "nombre_bonito": "Plug anatomia d hmpussy v2",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 50
+      "orden_real": 49
     },
     {
       "num": 4980,
@@ -13024,7 +13023,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 18/12 02:00",
+      "eta_txt": "Termina: Vie 18/12 02:01",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13032,7 +13031,7 @@
       "nombre_bonito": "Plug anatomia f pussy4nus y ano",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 51
+      "orden_real": 50
     },
     {
       "num": 4981,
@@ -13043,7 +13042,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 18/12 02:07",
+      "eta_txt": "Termina: Vie 18/12 02:09",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13051,7 +13050,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 1)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 52
+      "orden_real": 51
     },
     {
       "num": 4982,
@@ -13062,7 +13061,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 18/12 02:15",
+      "eta_txt": "Termina: Vie 18/12 02:16",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13070,7 +13069,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 2)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 53
+      "orden_real": 52
     },
     {
       "num": 4983,
@@ -13081,7 +13080,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 18/12 02:23",
+      "eta_txt": "Termina: Vie 18/12 02:24",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13089,7 +13088,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 3)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 54
+      "orden_real": 53
     },
     {
       "num": 4984,
@@ -13100,7 +13099,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 18/12 02:30",
+      "eta_txt": "Termina: Vie 18/12 02:31",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13108,7 +13107,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 4)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 55
+      "orden_real": 54
     },
     {
       "num": 4985,
@@ -13119,7 +13118,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 18/12 02:38",
+      "eta_txt": "Termina: Vie 18/12 02:39",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13127,7 +13126,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 5)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 56
+      "orden_real": 55
     },
     {
       "num": 4986,
@@ -13138,7 +13137,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 18/12 02:45",
+      "eta_txt": "Termina: Vie 18/12 02:47",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13146,7 +13145,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 6)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 57
+      "orden_real": 56
     },
     {
       "num": 4987,
@@ -13157,7 +13156,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 18/12 02:53",
+      "eta_txt": "Termina: Vie 18/12 02:54",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13165,7 +13164,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 7)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 58
+      "orden_real": 57
     },
     {
       "num": 4988,
@@ -13176,7 +13175,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 18/12 03:01",
+      "eta_txt": "Termina: Vie 18/12 03:02",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13184,7 +13183,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 8)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 59
+      "orden_real": 58
     },
     {
       "num": 4989,
@@ -13195,7 +13194,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Vie 18/12 03:23",
+      "eta_txt": "Termina: Vie 18/12 03:25",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13203,7 +13202,7 @@
       "nombre_bonito": "Chasquido metro6 notas · trozo 70 72 hombres con camisa",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 60
+      "orden_real": 59
     },
     {
       "num": 4990,
@@ -13214,7 +13213,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Vie 18/12 03:46",
+      "eta_txt": "Termina: Vie 18/12 03:47",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13222,7 +13221,7 @@
       "nombre_bonito": "Chasquido metro6 notas · trozo 56 58 guardia pantalones y nalgas",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 61
+      "orden_real": 60
     },
     {
       "num": 4991,
@@ -13233,7 +13232,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Vie 18/12 04:17",
+      "eta_txt": "Termina: Vie 18/12 04:18",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13241,7 +13240,7 @@
       "nombre_bonito": "Chasquido metro6 notas · trozo 42 45 anden conversan y mano",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 62
+      "orden_real": 61
     },
     {
       "num": 4992,
@@ -13252,7 +13251,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 18/12 04:24",
+      "eta_txt": "Termina: Vie 18/12 04:25",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13260,7 +13259,7 @@
       "nombre_bonito": "Chasquido metro6 notas · trozo 61 61 solos se tocan",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 63
+      "orden_real": 62
     },
     {
       "num": 4993,
@@ -13271,7 +13270,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Vie 18/12 04:55",
+      "eta_txt": "Termina: Vie 18/12 04:56",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13279,7 +13278,7 @@
       "nombre_bonito": "Chasquido metro6 notas · trozo 19 22 congelar v2 sin ruido",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 64
+      "orden_real": 63
     },
     {
       "num": 4994,
@@ -13290,7 +13289,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 18/12 05:02",
+      "eta_txt": "Termina: Vie 18/12 05:03",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13298,7 +13297,7 @@
       "nombre_bonito": "Chasquido metro6 notas · trozo 86 86 bjv3 con escote",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 65
+      "orden_real": 64
     },
     {
       "num": 4995,
@@ -13309,7 +13308,7 @@
       "n_esl": 6,
       "generados": 0,
       "horas": 0.7599999999999999,
-      "eta_txt": "Termina: Vie 18/12 05:48",
+      "eta_txt": "Termina: Vie 18/12 05:49",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13317,7 +13316,7 @@
       "nombre_bonito": "Chasquido metro6 notas · trozo 59 64 sin foto de cara en el 60",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 66
+      "orden_real": 65
     },
     {
       "num": 4996,
@@ -13328,7 +13327,7 @@
       "n_esl": 5,
       "generados": 0,
       "horas": 0.6333333333333333,
-      "eta_txt": "Termina: Vie 18/12 06:26",
+      "eta_txt": "Termina: Vie 18/12 06:27",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13336,7 +13335,7 @@
       "nombre_bonito": "Chasquido metro6 notas · trozo 34 38 atadura aprobada y bola chica",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 67
+      "orden_real": 66
     },
     {
       "num": 4997,
@@ -13347,7 +13346,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 18/12 06:33",
+      "eta_txt": "Termina: Vie 18/12 06:35",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13355,7 +13354,7 @@
       "nombre_bonito": "Chasquido metro6 notas · trozo 25 25 encaje negro debajo",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 68
+      "orden_real": 67
     },
     {
       "num": 4998,
@@ -13366,7 +13365,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Vie 18/12 06:49",
+      "eta_txt": "Termina: Vie 18/12 06:50",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13374,7 +13373,7 @@
       "nombre_bonito": "230508 i2v i2vpluganali v3",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 69
+      "orden_real": 68
     },
     {
       "num": 4999,
@@ -13385,7 +13384,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Vie 18/12 07:04",
+      "eta_txt": "Termina: Vie 18/12 07:05",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13393,7 +13392,7 @@
       "nombre_bonito": "230507 i2v i2vcumfacial v3",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 70
+      "orden_real": 69
     },
     {
       "num": 5000,
@@ -13404,7 +13403,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Vie 18/12 07:27",
+      "eta_txt": "Termina: Vie 18/12 07:28",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13412,7 +13411,7 @@
       "nombre_bonito": "230506 i2v i2vgemidoscr v3",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 71
+      "orden_real": 70
     },
     {
       "num": 5001,
@@ -13423,7 +13422,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Vie 18/12 07:49",
+      "eta_txt": "Termina: Vie 18/12 07:51",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13431,7 +13430,7 @@
       "nombre_bonito": "Darky redes3 17 bloqueador b c d",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 72
+      "orden_real": 71
     },
     {
       "num": 5002,
@@ -13442,7 +13441,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.16666666666666666,
-      "eta_txt": "Termina: Mar 22/12 08:23",
+      "eta_txt": "Termina: Mar 22/12 08:24",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -13450,7 +13449,7 @@
       "nombre_bonito": "Montaje: Gancho redes",
       "no_arranca": false,
       "seccion": "final",
-      "orden_real": 155
+      "orden_real": 154
     }
   ],
   "espera": [
