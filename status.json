@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-17 02:42:16",
+  "timestamp": "2026-12-17 02:43:39",
   "corriendo": {
     "nombre": "SIN_ZIGMA_tina_5_agua_limpia",
     "hora": "02:41",
     "eslabon_actual": 0,
     "eslabon_total": null,
-    "horas_rest": 0.11170554777777777,
+    "horas_rest": 0.08895246111111112,
     "suelto": false,
     "clip_info": {
       "num_esl": null,
       "tot_esl": null,
-      "elapsed": 18,
+      "elapsed": 100,
       "paso_num": 1,
-      "paso_str": "Esperando hueco de GPU",
-      "pct": 0.05,
+      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
+      "pct": 0.15,
       "trozos": null
     }
   },
@@ -21,13 +21,13 @@
   "global": {
     "pendientes_trabajos": 206,
     "pendientes_clips": 1020,
-    "hechos7_trabajos": 564,
-    "hechos7_clips": 721,
-    "hechos7_horas": 123.87666666666665,
+    "hechos7_trabajos": 563,
+    "hechos7_clips": 718,
+    "hechos7_horas": 123.49666666666666,
     "eslabones_hechos": 12937,
     "eslabones_totales": 13957,
     "horas_hechas": 1706.1450000001034,
-    "horas_restantes": 130.5950388811111,
+    "horas_restantes": 130.57228579444444,
     "fecha_fin_estimada": "Mar 22/12 13:17"
   },
   "items": [
@@ -5470,24 +5470,6 @@
       "es_reintento": false,
       "nombre_bonito": "Montaje: Bj tecnicas pov v2 1211",
       "fin_ts": "2026-12-12 03:33",
-      "no_arranca": false
-    },
-    {
-      "num": 2435,
-      "nombre": "WEB_1210_darky_navidad_41_galletas_santa",
-      "tipo": "Prueba",
-      "serie": "",
-      "episodio": null,
-      "n_esl": 3,
-      "generados": 3,
-      "horas": 0.37999999999999995,
-      "eta_txt": "Terminó: Jue 10/12 02:42",
-      "es_activa": false,
-      "es_hecha": true,
-      "es_fallo": false,
-      "es_reintento": false,
-      "nombre_bonito": "Darky navidad 41 galletas santa",
-      "fin_ts": "2026-12-10 02:42",
       "no_arranca": false
     },
     {
