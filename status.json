@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-16 20:57:41",
+  "timestamp": "2026-12-16 21:10:33",
   "corriendo": {
     "nombre": "hueco_h3_c2_1216",
     "hora": "20:57",
     "eslabon_actual": 0,
     "eslabon_total": null,
-    "horas_rest": 0.3210306794444444,
+    "horas_rest": 0.10724533555555557,
     "suelto": false,
     "clip_info": {
       "num_esl": null,
       "tot_esl": null,
-      "elapsed": 7,
+      "elapsed": 705,
       "paso_num": 1,
-      "paso_str": "Cargando modelos en VRAM (~40s)",
-      "pct": 0.1,
+      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
+      "pct": 0.15,
       "trozos": null
     }
   },
@@ -21,13 +21,13 @@
   "global": {
     "pendientes_trabajos": 206,
     "pendientes_clips": 1020,
-    "hechos7_trabajos": 555,
-    "hechos7_clips": 740,
-    "hechos7_horas": 122.43333333333332,
+    "hechos7_trabajos": 554,
+    "hechos7_clips": 738,
+    "hechos7_horas": 122.17999999999999,
     "eslabones_hechos": 12933,
     "eslabones_totales": 13953,
     "horas_hechas": 1701.7216666667698,
-    "horas_restantes": 131.4376973461111,
+    "horas_restantes": 131.22391200222222,
     "fecha_fin_estimada": "Mar 22/12 08:23"
   },
   "items": [
@@ -5110,24 +5110,6 @@
       "es_reintento": false,
       "nombre_bonito": "Montaje: Bj tecnicas pov v2 1211",
       "fin_ts": "2026-12-12 03:33",
-      "no_arranca": false
-    },
-    {
-      "num": 2401,
-      "nombre": "WEB_1206_gancho_boda_v3_mpov_frag_11_12_posv3_mesa_mpov",
-      "tipo": "Puntual",
-      "serie": "",
-      "episodio": null,
-      "n_esl": 2,
-      "generados": 2,
-      "horas": 0.2533333333333333,
-      "eta_txt": "Terminó: Mié 09/12 21:05",
-      "es_activa": false,
-      "es_hecha": true,
-      "es_fallo": false,
-      "es_reintento": false,
-      "nombre_bonito": "Gancho boda v3 mpov · trozo 11 12 posv3 mesa mpov",
-      "fin_ts": "2026-12-09 21:05",
       "no_arranca": false
     },
     {
