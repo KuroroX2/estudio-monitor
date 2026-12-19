@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-19 08:58:55",
+  "timestamp": "2026-12-19 09:06:30",
   "corriendo": {
     "nombre": "WEB_1206_gancho_gimnasio_p2",
     "hora": "08:02",
-    "eslabon_actual": 7,
+    "eslabon_actual": 8,
     "eslabon_total": 16,
-    "horas_rest": 1.2666666666666666,
+    "horas_rest": 1.14,
     "suelto": true,
     "clip_info": {
-      "num_esl": 7,
+      "num_esl": 8,
       "tot_esl": 16,
-      "elapsed": 78,
+      "elapsed": 3,
       "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "paso_str": "Esperando hueco de GPU",
+      "pct": 0.05,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 78,
-    "pendientes_clips": 715,
+    "pendientes_clips": 714,
     "hechos7_trabajos": 459,
     "hechos7_clips": 710,
     "hechos7_horas": 123.83333333333333,
-    "eslabones_hechos": 13244,
+    "eslabones_hechos": 13245,
     "eslabones_totales": 13973,
-    "horas_hechas": 1748.3483333334407,
-    "horas_restantes": 90.73333333333333,
+    "horas_hechas": 1748.4750000001075,
+    "horas_restantes": 90.60666666666667,
     "fecha_fin_estimada": "Mié 23/12 03:42"
   },
   "items": [
@@ -6842,7 +6842,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 16,
-      "generados": 6,
+      "generados": 7,
       "horas": 2.0266666666666664,
       "eta_txt": "Termina: Sáb 19/12 10:14",
       "es_activa": true,
