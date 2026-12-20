@@ -1,34 +1,34 @@
 {
-  "timestamp": "2026-12-20 17:29:35",
+  "timestamp": "2026-12-20 17:40:18",
   "corriendo": {
     "nombre": "WEB_1206_gancho_taxi_p2",
     "hora": "16:11",
-    "eslabon_actual": 7,
+    "eslabon_actual": 9,
     "eslabon_total": 15,
-    "horas_rest": 1.14,
+    "horas_rest": 0.8866666666666666,
     "suelto": true,
     "clip_info": {
-      "num_esl": 7,
+      "num_esl": 9,
       "tot_esl": 15,
-      "elapsed": 516,
+      "elapsed": 39,
       "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "paso_str": "Cargando modelos en VRAM (~40s)",
+      "pct": 0.1,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 67,
-    "pendientes_clips": 603,
-    "hechos7_trabajos": 410,
-    "hechos7_clips": 734,
-    "hechos7_horas": 126.03999999999999,
-    "eslabones_hechos": 13415,
-    "eslabones_totales": 14032,
-    "horas_hechas": 1770.0083333334417,
-    "horas_restantes": 76.54666666666667,
-    "fecha_fin_estimada": "Mié 23/12 22:02"
+    "pendientes_clips": 601,
+    "hechos7_trabajos": 409,
+    "hechos7_clips": 728,
+    "hechos7_horas": 125.27999999999999,
+    "eslabones_hechos": 13411,
+    "eslabones_totales": 14026,
+    "horas_hechas": 1769.501666666775,
+    "horas_restantes": 76.29333333333334,
+    "fecha_fin_estimada": "Mié 23/12 21:57"
   },
   "items": [
     {
@@ -40,7 +40,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Dom 20/12 17:44",
+      "eta_txt": "Termina: Dom 20/12 17:55",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -232,24 +232,6 @@
     },
     {
       "num": 12,
-      "nombre": "WEB_1218_003918_ref",
-      "tipo": "Prueba",
-      "serie": "",
-      "episodio": null,
-      "n_esl": 6,
-      "generados": 6,
-      "horas": 0.7599999999999999,
-      "eta_txt": "Terminó: Vie 18/12 02:28",
-      "es_activa": false,
-      "es_hecha": true,
-      "es_fallo": false,
-      "es_reintento": false,
-      "nombre_bonito": "003918 ref",
-      "fin_ts": "2026-12-18 02:28",
-      "no_arranca": false
-    },
-    {
-      "num": 13,
       "nombre": "SR_1218_003748",
       "tipo": "Prueba",
       "serie": "",
@@ -267,7 +249,7 @@
       "no_arranca": false
     },
     {
-      "num": 14,
+      "num": 13,
       "nombre": "SR_1218_003623",
       "tipo": "Prueba",
       "serie": "",
@@ -285,7 +267,7 @@
       "no_arranca": false
     },
     {
-      "num": 15,
+      "num": 14,
       "nombre": "SIN_ZIGMA_caminata_v20_brazo_kareste",
       "tipo": "Prueba",
       "serie": "",
@@ -303,7 +285,7 @@
       "no_arranca": false
     },
     {
-      "num": 16,
+      "num": 15,
       "nombre": "SIN_ZIGMA_caminata_v20_baranda_final",
       "tipo": "Prueba",
       "serie": "",
@@ -321,7 +303,7 @@
       "no_arranca": false
     },
     {
-      "num": 17,
+      "num": 16,
       "nombre": "SIN_ZIGMA_caminata_giro_final",
       "tipo": "Prueba",
       "serie": "",
@@ -339,7 +321,7 @@
       "no_arranca": false
     },
     {
-      "num": 18,
+      "num": 17,
       "nombre": "SIN_ZIGMA_caminata_baranda_final",
       "tipo": "Prueba",
       "serie": "",
@@ -357,7 +339,7 @@
       "no_arranca": false
     },
     {
-      "num": 19,
+      "num": 18,
       "nombre": "SIN_ZIGMA_caminata_cerros_reales",
       "tipo": "Prueba",
       "serie": "",
@@ -375,7 +357,7 @@
       "no_arranca": false
     },
     {
-      "num": 20,
+      "num": 19,
       "nombre": "SIN_ZIGMA_caminata_giro_leve_2",
       "tipo": "Prueba",
       "serie": "",
@@ -393,7 +375,7 @@
       "no_arranca": false
     },
     {
-      "num": 21,
+      "num": 20,
       "nombre": "SIN_ZIGMA_caminata_giro_leve",
       "tipo": "Prueba",
       "serie": "",
@@ -411,7 +393,7 @@
       "no_arranca": false
     },
     {
-      "num": 22,
+      "num": 21,
       "nombre": "SIN_ZIGMA_caminata_subida_firme",
       "tipo": "Prueba",
       "serie": "",
@@ -429,7 +411,7 @@
       "no_arranca": false
     },
     {
-      "num": 23,
+      "num": 22,
       "nombre": "SIN_ZIGMA_tina_6_inicio_limpio",
       "tipo": "Prueba",
       "serie": "",
@@ -447,7 +429,7 @@
       "no_arranca": false
     },
     {
-      "num": 24,
+      "num": 23,
       "nombre": "SIN_ZIGMA_tina_5_agua_limpia",
       "tipo": "Prueba",
       "serie": "",
@@ -465,7 +447,7 @@
       "no_arranca": false
     },
     {
-      "num": 25,
+      "num": 24,
       "nombre": "SIN_ZIGMA_caminata_fondo_limpio",
       "tipo": "Prueba",
       "serie": "",
@@ -483,7 +465,7 @@
       "no_arranca": false
     },
     {
-      "num": 26,
+      "num": 25,
       "nombre": "SIN_ZIGMA_prueba_agua_suave",
       "tipo": "Prueba",
       "serie": "",
@@ -501,7 +483,7 @@
       "no_arranca": false
     },
     {
-      "num": 27,
+      "num": 26,
       "nombre": "SIN_ZIGMA_caminata_final_chipi_2",
       "tipo": "Prueba",
       "serie": "",
@@ -519,7 +501,7 @@
       "no_arranca": false
     },
     {
-      "num": 28,
+      "num": 27,
       "nombre": "SIN_ZIGMA_tina_4_suave",
       "tipo": "Prueba",
       "serie": "",
@@ -537,7 +519,7 @@
       "no_arranca": false
     },
     {
-      "num": 29,
+      "num": 28,
       "nombre": "SIN_ZIGMA_tina_3_cara_de_yimmy",
       "tipo": "Prueba",
       "serie": "",
@@ -555,7 +537,7 @@
       "no_arranca": false
     },
     {
-      "num": 30,
+      "num": 29,
       "nombre": "SIN_ZIGMA_caminata_baranda_real",
       "tipo": "Prueba",
       "serie": "",
@@ -573,7 +555,7 @@
       "no_arranca": false
     },
     {
-      "num": 31,
+      "num": 30,
       "nombre": "SIN_ZIGMA_caminata_final_baranda",
       "tipo": "Prueba",
       "serie": "",
@@ -591,7 +573,7 @@
       "no_arranca": false
     },
     {
-      "num": 32,
+      "num": 31,
       "nombre": "SIN_ZIGMA_caminata_final_chipi",
       "tipo": "Prueba",
       "serie": "",
@@ -609,7 +591,7 @@
       "no_arranca": false
     },
     {
-      "num": 33,
+      "num": 32,
       "nombre": "SIN_ZIGMA_caminata_subida",
       "tipo": "Prueba",
       "serie": "",
@@ -627,7 +609,7 @@
       "no_arranca": false
     },
     {
-      "num": 34,
+      "num": 33,
       "nombre": "SIN_ZIGMA_caminata_fondo_giro",
       "tipo": "Prueba",
       "serie": "",
@@ -645,7 +627,7 @@
       "no_arranca": false
     },
     {
-      "num": 35,
+      "num": 34,
       "nombre": "SIN_ZIGMA_caminata_final_2",
       "tipo": "Prueba",
       "serie": "",
@@ -663,7 +645,7 @@
       "no_arranca": false
     },
     {
-      "num": 37,
+      "num": 36,
       "nombre": "SIN_ZIGMA_caminata_chipi_2",
       "tipo": "Prueba",
       "serie": "",
@@ -681,7 +663,7 @@
       "no_arranca": false
     },
     {
-      "num": 38,
+      "num": 37,
       "nombre": "SIN_ZIGMA_atardecer_diego_3a",
       "tipo": "Prueba",
       "serie": "",
@@ -699,7 +681,7 @@
       "no_arranca": false
     },
     {
-      "num": 39,
+      "num": 38,
       "nombre": "SIN_ZIGMA_atardecer_diego_3b",
       "tipo": "Prueba",
       "serie": "",
@@ -717,7 +699,7 @@
       "no_arranca": false
     },
     {
-      "num": 40,
+      "num": 39,
       "nombre": "SIN_ZIGMA_caminata_guias_chipi",
       "tipo": "Prueba",
       "serie": "",
@@ -735,7 +717,7 @@
       "no_arranca": false
     },
     {
-      "num": 41,
+      "num": 40,
       "nombre": "SIN_ZIGMA_caminata_guias_baranda",
       "tipo": "Prueba",
       "serie": "",
@@ -753,7 +735,7 @@
       "no_arranca": false
     },
     {
-      "num": 42,
+      "num": 41,
       "nombre": "WEB_1216_220817_i2v_i2vcumplegru",
       "tipo": "Prueba",
       "serie": "",
@@ -771,7 +753,7 @@
       "no_arranca": false
     },
     {
-      "num": 43,
+      "num": 42,
       "nombre": "WEB_1216_220816_i2v_i2vcumplegru",
       "tipo": "Prueba",
       "serie": "",
@@ -789,7 +771,7 @@
       "no_arranca": false
     },
     {
-      "num": 44,
+      "num": 43,
       "nombre": "foto_grupo_prueba_1216",
       "tipo": "Prueba",
       "serie": "",
@@ -807,7 +789,7 @@
       "no_arranca": false
     },
     {
-      "num": 45,
+      "num": 44,
       "nombre": "hueco_guias_c2_1216",
       "tipo": "Prueba",
       "serie": "",
@@ -825,7 +807,7 @@
       "no_arranca": false
     },
     {
-      "num": 47,
+      "num": 46,
       "nombre": "hueco_h3_c2b_4102_1216",
       "tipo": "Prueba",
       "serie": "",
@@ -843,7 +825,7 @@
       "no_arranca": false
     },
     {
-      "num": 48,
+      "num": 47,
       "nombre": "hueco_h3_c1_4101_1216",
       "tipo": "Prueba",
       "serie": "",
@@ -861,7 +843,7 @@
       "no_arranca": false
     },
     {
-      "num": 49,
+      "num": 48,
       "nombre": "SIN_ZIGMA_tina_1",
       "tipo": "Prueba",
       "serie": "",
@@ -879,7 +861,7 @@
       "no_arranca": false
     },
     {
-      "num": 51,
+      "num": 50,
       "nombre": "SIN_ZIGMA_caminata_chipi",
       "tipo": "Prueba",
       "serie": "",
@@ -897,7 +879,7 @@
       "no_arranca": false
     },
     {
-      "num": 53,
+      "num": 52,
       "nombre": "SIN_ZIGMA_caminata_final",
       "tipo": "Prueba",
       "serie": "",
@@ -915,7 +897,7 @@
       "no_arranca": false
     },
     {
-      "num": 54,
+      "num": 53,
       "nombre": "hueco_h3_c2_1216",
       "tipo": "Prueba",
       "serie": "",
@@ -933,7 +915,7 @@
       "no_arranca": false
     },
     {
-      "num": 55,
+      "num": 54,
       "nombre": "zigma_nitidez3_1216",
       "tipo": "Prueba",
       "serie": "",
@@ -951,7 +933,7 @@
       "no_arranca": false
     },
     {
-      "num": 56,
+      "num": 55,
       "nombre": "zigma_camina_v13_uniones2_1216",
       "tipo": "Prueba",
       "serie": "",
@@ -969,7 +951,7 @@
       "no_arranca": false
     },
     {
-      "num": 57,
+      "num": 56,
       "nombre": "zigma_nitidez2_1216",
       "tipo": "Prueba",
       "serie": "",
@@ -987,7 +969,7 @@
       "no_arranca": false
     },
     {
-      "num": 58,
+      "num": 57,
       "nombre": "zigma_nitidez_1216",
       "tipo": "Prueba",
       "serie": "",
@@ -1005,7 +987,7 @@
       "no_arranca": false
     },
     {
-      "num": 59,
+      "num": 58,
       "nombre": "zigma_camina_fondo240_1216",
       "tipo": "Prueba",
       "serie": "",
@@ -1023,7 +1005,7 @@
       "no_arranca": false
     },
     {
-      "num": 60,
+      "num": 59,
       "nombre": "zigma_camina_v13_uniones_1216",
       "tipo": "Prueba",
       "serie": "",
@@ -1041,7 +1023,7 @@
       "no_arranca": false
     },
     {
-      "num": 61,
+      "num": 60,
       "nombre": "FOTO_1216_tina_marcas",
       "tipo": "Prueba",
       "serie": "",
@@ -1059,7 +1041,7 @@
       "no_arranca": false
     },
     {
-      "num": 62,
+      "num": 61,
       "nombre": "FOTO_1216_sol_copa",
       "tipo": "Prueba",
       "serie": "",
@@ -1077,7 +1059,7 @@
       "no_arranca": false
     },
     {
-      "num": 63,
+      "num": 62,
       "nombre": "FOTO_1216_sol_delante_c",
       "tipo": "Prueba",
       "serie": "",
@@ -1095,7 +1077,7 @@
       "no_arranca": false
     },
     {
-      "num": 64,
+      "num": 63,
       "nombre": "FOTO_1216_sol_delante_b",
       "tipo": "Prueba",
       "serie": "",
@@ -1113,7 +1095,7 @@
       "no_arranca": false
     },
     {
-      "num": 65,
+      "num": 64,
       "nombre": "FOTO_1216_sol_delante",
       "tipo": "Prueba",
       "serie": "",
@@ -1131,7 +1113,7 @@
       "no_arranca": false
     },
     {
-      "num": 66,
+      "num": 65,
       "nombre": "FOTO_1216_sol_silla_sola",
       "tipo": "Prueba",
       "serie": "",
@@ -1149,7 +1131,7 @@
       "no_arranca": false
     },
     {
-      "num": 67,
+      "num": 66,
       "nombre": "FOTO_1216_sol_silla",
       "tipo": "Prueba",
       "serie": "",
@@ -1167,7 +1149,7 @@
       "no_arranca": false
     },
     {
-      "num": 68,
+      "num": 67,
       "nombre": "FOTO_1216_sol_final",
       "tipo": "Prueba",
       "serie": "",
@@ -1185,7 +1167,7 @@
       "no_arranca": false
     },
     {
-      "num": 69,
+      "num": 68,
       "nombre": "H3_1216_zigma_camina_v9b",
       "tipo": "Prueba",
       "serie": "",
@@ -1203,7 +1185,7 @@
       "no_arranca": false
     },
     {
-      "num": 70,
+      "num": 69,
       "nombre": "ZIGMA_1216_camina_v9_fotos",
       "tipo": "Prueba",
       "serie": "",
@@ -1221,7 +1203,7 @@
       "no_arranca": false
     },
     {
-      "num": 71,
+      "num": 70,
       "nombre": "H3_1216_zigma_tina_v11",
       "tipo": "Prueba",
       "serie": "",
@@ -1239,7 +1221,7 @@
       "no_arranca": false
     },
     {
-      "num": 72,
+      "num": 71,
       "nombre": "H3_1216_zigma_tina_v10b",
       "tipo": "Prueba",
       "serie": "",
@@ -1257,7 +1239,7 @@
       "no_arranca": false
     },
     {
-      "num": 73,
+      "num": 72,
       "nombre": "HUECOS_1216_zigma_camina_v8",
       "tipo": "Prueba",
       "serie": "",
@@ -1275,7 +1257,7 @@
       "no_arranca": false
     },
     {
-      "num": 74,
+      "num": 73,
       "nombre": "H3_1216_zigma_tina_v10",
       "tipo": "Prueba",
       "serie": "",
@@ -1293,7 +1275,7 @@
       "no_arranca": false
     },
     {
-      "num": 75,
+      "num": 74,
       "nombre": "HUECOS_1216_zigma_camina_v7",
       "tipo": "Prueba",
       "serie": "",
@@ -1311,7 +1293,7 @@
       "no_arranca": false
     },
     {
-      "num": 76,
+      "num": 75,
       "nombre": "HUECOS_1216_zigma_camina_v6",
       "tipo": "Prueba",
       "serie": "",
@@ -1329,7 +1311,7 @@
       "no_arranca": false
     },
     {
-      "num": 77,
+      "num": 76,
       "nombre": "PLACA_1216_zigma_tina_v10",
       "tipo": "Prueba",
       "serie": "",
@@ -1347,7 +1329,7 @@
       "no_arranca": false
     },
     {
-      "num": 78,
+      "num": 77,
       "nombre": "MARCAS_1216_zigma_sol_pierna",
       "tipo": "Prueba",
       "serie": "",
@@ -1365,7 +1347,7 @@
       "no_arranca": false
     },
     {
-      "num": 79,
+      "num": 78,
       "nombre": "PLACA_1216_zigma_sol_v6",
       "tipo": "Prueba",
       "serie": "",
@@ -1383,7 +1365,7 @@
       "no_arranca": false
     },
     {
-      "num": 80,
+      "num": 79,
       "nombre": "HUECOS_1216_zigma_camina_v4",
       "tipo": "Prueba",
       "serie": "",
@@ -1401,7 +1383,7 @@
       "no_arranca": false
     },
     {
-      "num": 81,
+      "num": 80,
       "nombre": "HUECOS_1216_zigma_camina_v4b",
       "tipo": "Prueba",
       "serie": "",
@@ -1419,7 +1401,7 @@
       "no_arranca": false
     },
     {
-      "num": 82,
+      "num": 81,
       "nombre": "HUECOS_1216_zigma_camina_v5",
       "tipo": "Prueba",
       "serie": "",
@@ -1437,7 +1419,7 @@
       "no_arranca": false
     },
     {
-      "num": 83,
+      "num": 82,
       "nombre": "BORRAR_1215_zigma_piscina2_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -1455,7 +1437,7 @@
       "no_arranca": false
     },
     {
-      "num": 84,
+      "num": 83,
       "nombre": "BORRAR_1215_zigma_sol_v3",
       "tipo": "Prueba",
       "serie": "",
@@ -1473,7 +1455,7 @@
       "no_arranca": false
     },
     {
-      "num": 85,
+      "num": 84,
       "nombre": "FONDO_1215_zigma_playa2_v4",
       "tipo": "Prueba",
       "serie": "",
@@ -1491,7 +1473,7 @@
       "no_arranca": false
     },
     {
-      "num": 86,
+      "num": 85,
       "nombre": "MARCAS_1215_zigma_sol_v4",
       "tipo": "Prueba",
       "serie": "",
@@ -1509,7 +1491,7 @@
       "no_arranca": false
     },
     {
-      "num": 87,
+      "num": 86,
       "nombre": "FONDO_1215_zigma_playa2_v5",
       "tipo": "Prueba",
       "serie": "",
@@ -1527,7 +1509,7 @@
       "no_arranca": false
     },
     {
-      "num": 88,
+      "num": 87,
       "nombre": "BORRAR_1215_zigma_playa1_v3",
       "tipo": "Prueba",
       "serie": "",
@@ -1545,7 +1527,7 @@
       "no_arranca": false
     },
     {
-      "num": 89,
+      "num": 88,
       "nombre": "HUECOS_1215_zigma_camina",
       "tipo": "Prueba",
       "serie": "",
@@ -1563,7 +1545,7 @@
       "no_arranca": false
     },
     {
-      "num": 90,
+      "num": 89,
       "nombre": "FONDO_1215_zigma_playa1_v4",
       "tipo": "Prueba",
       "serie": "",
@@ -1581,7 +1563,7 @@
       "no_arranca": false
     },
     {
-      "num": 91,
+      "num": 90,
       "nombre": "PLACA_1215_zigma_camina_200",
       "tipo": "Prueba",
       "serie": "",
@@ -1599,7 +1581,7 @@
       "no_arranca": false
     },
     {
-      "num": 92,
+      "num": 91,
       "nombre": "HUECOS_1215_zigma_camina_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -1617,7 +1599,7 @@
       "no_arranca": false
     },
     {
-      "num": 93,
+      "num": 92,
       "nombre": "MERA_1215_zigma_playa1",
       "tipo": "Prueba",
       "serie": "",
@@ -1635,7 +1617,7 @@
       "no_arranca": false
     },
     {
-      "num": 94,
+      "num": 93,
       "nombre": "PLACA_1216_zigma_camina_222_648_704",
       "tipo": "Prueba",
       "serie": "",
@@ -1653,7 +1635,7 @@
       "no_arranca": false
     },
     {
-      "num": 95,
+      "num": 94,
       "nombre": "BORRAR_1215_zigma_tina_v8",
       "tipo": "Prueba",
       "serie": "",
@@ -1671,7 +1653,7 @@
       "no_arranca": false
     },
     {
-      "num": 96,
+      "num": 95,
       "nombre": "PLACA_1216_zigma_camina_final_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -1689,7 +1671,7 @@
       "no_arranca": false
     },
     {
-      "num": 97,
+      "num": 96,
       "nombre": "BORRAR_1215_zigma_sol_v4",
       "tipo": "Prueba",
       "serie": "",
@@ -1707,7 +1689,7 @@
       "no_arranca": false
     },
     {
-      "num": 98,
+      "num": 97,
       "nombre": "PLACA_1216_zigma_tina_agua_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -1725,7 +1707,7 @@
       "no_arranca": false
     },
     {
-      "num": 99,
+      "num": 98,
       "nombre": "PLACA_1216_zigma_camina_giros",
       "tipo": "Prueba",
       "serie": "",
@@ -1743,7 +1725,7 @@
       "no_arranca": false
     },
     {
-      "num": 100,
+      "num": 99,
       "nombre": "PLACA_1216_zigma_camina_giros_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -1761,7 +1743,7 @@
       "no_arranca": false
     },
     {
-      "num": 101,
+      "num": 100,
       "nombre": "H3_1216_zigma_tina",
       "tipo": "Prueba",
       "serie": "",
@@ -1779,7 +1761,7 @@
       "no_arranca": false
     },
     {
-      "num": 102,
+      "num": 101,
       "nombre": "PLACA_1216_zigma_camina_giros_v3",
       "tipo": "Prueba",
       "serie": "",
@@ -1797,7 +1779,7 @@
       "no_arranca": false
     },
     {
-      "num": 103,
+      "num": 102,
       "nombre": "PLACA_1216_zigma_tina_agua",
       "tipo": "Prueba",
       "serie": "",
@@ -1815,7 +1797,7 @@
       "no_arranca": false
     },
     {
-      "num": 104,
+      "num": 103,
       "nombre": "HUECOS_1216_zigma_camina_v3",
       "tipo": "Prueba",
       "serie": "",
@@ -1833,7 +1815,7 @@
       "no_arranca": false
     },
     {
-      "num": 105,
+      "num": 104,
       "nombre": "BORRAR_1215_zigma_piscina2_v1",
       "tipo": "Prueba",
       "serie": "",
@@ -1851,7 +1833,7 @@
       "no_arranca": false
     },
     {
-      "num": 106,
+      "num": 105,
       "nombre": "FOTO_1215_zigma_piscina2_anclas",
       "tipo": "Prueba",
       "serie": "",
@@ -1869,7 +1851,7 @@
       "no_arranca": false
     },
     {
-      "num": 107,
+      "num": 106,
       "nombre": "BORRAR_1215_zigma_camina_v7",
       "tipo": "Prueba",
       "serie": "",
@@ -1887,7 +1869,7 @@
       "no_arranca": false
     },
     {
-      "num": 108,
+      "num": 107,
       "nombre": "BORRAR_1215_zigma_camina_v6b",
       "tipo": "Prueba",
       "serie": "",
@@ -1905,7 +1887,7 @@
       "no_arranca": false
     },
     {
-      "num": 109,
+      "num": 108,
       "nombre": "FOTO_1215_zigma_camina_anclas_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -1923,7 +1905,7 @@
       "no_arranca": false
     },
     {
-      "num": 110,
+      "num": 109,
       "nombre": "BORRAR_1215_zigma_camina_v6a",
       "tipo": "Prueba",
       "serie": "",
@@ -1941,7 +1923,7 @@
       "no_arranca": false
     },
     {
-      "num": 111,
+      "num": 110,
       "nombre": "FOTO_1215_zigma_camina_anclas",
       "tipo": "Prueba",
       "serie": "",
@@ -1959,7 +1941,7 @@
       "no_arranca": false
     },
     {
-      "num": 112,
+      "num": 111,
       "nombre": "BORRAR_1215_zigma_camina_v5",
       "tipo": "Prueba",
       "serie": "",
@@ -1977,7 +1959,7 @@
       "no_arranca": false
     },
     {
-      "num": 113,
+      "num": 112,
       "nombre": "BORRAR_1215_zigma_playa3_v4",
       "tipo": "Prueba",
       "serie": "",
@@ -1995,7 +1977,7 @@
       "no_arranca": false
     },
     {
-      "num": 114,
+      "num": 113,
       "nombre": "BORRAR_1215_zigma_playa3_v3",
       "tipo": "Prueba",
       "serie": "",
@@ -2013,7 +1995,7 @@
       "no_arranca": false
     },
     {
-      "num": 115,
+      "num": 114,
       "nombre": "VFX_1215_zigma_tina_reloj_d",
       "tipo": "Prueba",
       "serie": "",
@@ -2031,7 +2013,7 @@
       "no_arranca": false
     },
     {
-      "num": 116,
+      "num": 115,
       "nombre": "BORRAR_1215_zigma_playa3_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -2049,7 +2031,7 @@
       "no_arranca": false
     },
     {
-      "num": 117,
+      "num": 116,
       "nombre": "BORRAR_1215_zigma_tina_v7",
       "tipo": "Prueba",
       "serie": "",
@@ -2067,7 +2049,7 @@
       "no_arranca": false
     },
     {
-      "num": 118,
+      "num": 117,
       "nombre": "FOTO_1215_zigma_tina_anclas_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -2085,7 +2067,7 @@
       "no_arranca": false
     },
     {
-      "num": 119,
+      "num": 118,
       "nombre": "FOTO_1215_zigma_tina_anclas",
       "tipo": "Prueba",
       "serie": "",
@@ -2103,7 +2085,7 @@
       "no_arranca": false
     },
     {
-      "num": 120,
+      "num": 119,
       "nombre": "BORRAR_1215_zigma_tina_v6",
       "tipo": "Prueba",
       "serie": "",
@@ -2121,7 +2103,7 @@
       "no_arranca": false
     },
     {
-      "num": 121,
+      "num": 120,
       "nombre": "VFX_1215_zigma_tina_reloj_c",
       "tipo": "Prueba",
       "serie": "",
@@ -2139,7 +2121,7 @@
       "no_arranca": false
     },
     {
-      "num": 122,
+      "num": 121,
       "nombre": "BORRAR_1215_zigma_tina_v5",
       "tipo": "Prueba",
       "serie": "",
@@ -2157,7 +2139,7 @@
       "no_arranca": false
     },
     {
-      "num": 123,
+      "num": 122,
       "nombre": "BORRAR_1215_zigma_tina_v4",
       "tipo": "Prueba",
       "serie": "",
@@ -2175,7 +2157,7 @@
       "no_arranca": false
     },
     {
-      "num": 124,
+      "num": 123,
       "nombre": "VFX_1215_zigma_tina_reloj_b",
       "tipo": "Prueba",
       "serie": "",
@@ -2193,7 +2175,7 @@
       "no_arranca": false
     },
     {
-      "num": 125,
+      "num": 124,
       "nombre": "MARCAS_1215_zigma_tina_v3",
       "tipo": "Prueba",
       "serie": "",
@@ -2211,7 +2193,7 @@
       "no_arranca": false
     },
     {
-      "num": 127,
+      "num": 126,
       "nombre": "BORRAR_1213_zigma_fuera_camina_minimax2",
       "tipo": "Prueba",
       "serie": "",
@@ -2229,7 +2211,7 @@
       "no_arranca": false
     },
     {
-      "num": 128,
+      "num": 127,
       "nombre": "BORRAR_1213_zigma_fuera_playa2_minimax2",
       "tipo": "Prueba",
       "serie": "",
@@ -2247,7 +2229,7 @@
       "no_arranca": false
     },
     {
-      "num": 129,
+      "num": 128,
       "nombre": "BORRAR_1213_zigma_fuera_playa3_minimax2",
       "tipo": "Prueba",
       "serie": "",
@@ -2265,7 +2247,7 @@
       "no_arranca": false
     },
     {
-      "num": 130,
+      "num": 129,
       "nombre": "BORRAR_1213_zigma_fuera_camina_v3",
       "tipo": "Prueba",
       "serie": "",
@@ -2283,7 +2265,7 @@
       "no_arranca": false
     },
     {
-      "num": 131,
+      "num": 130,
       "nombre": "BORRAR_1213_zigma_fuera_playa2_v3",
       "tipo": "Prueba",
       "serie": "",
@@ -2301,7 +2283,7 @@
       "no_arranca": false
     },
     {
-      "num": 132,
+      "num": 131,
       "nombre": "BORRAR_1213_zigma_fuera_tina_minimax2",
       "tipo": "Prueba",
       "serie": "",
@@ -2319,7 +2301,7 @@
       "no_arranca": false
     },
     {
-      "num": 133,
+      "num": 132,
       "nombre": "BORRAR_1213_zigma_fuera_playa1_minimax2",
       "tipo": "Prueba",
       "serie": "",
@@ -2337,7 +2319,7 @@
       "no_arranca": false
     },
     {
-      "num": 134,
+      "num": 133,
       "nombre": "BORRAR_1213_zigma_fuera_piscina_minimax2",
       "tipo": "Prueba",
       "serie": "",
@@ -2355,7 +2337,7 @@
       "no_arranca": false
     },
     {
-      "num": 135,
+      "num": 134,
       "nombre": "BORRAR_1213_zigma_fuera_sol_minimax2",
       "tipo": "Prueba",
       "serie": "",
@@ -2373,7 +2355,7 @@
       "no_arranca": false
     },
     {
-      "num": 136,
+      "num": 135,
       "nombre": "ROPA_1215_003406",
       "tipo": "Prueba",
       "serie": "",
@@ -2391,7 +2373,7 @@
       "no_arranca": false
     },
     {
-      "num": 137,
+      "num": 136,
       "nombre": "WEB_1215_002514_Instaa_Aonukexage",
       "tipo": "Prueba",
       "serie": "",
@@ -2409,7 +2391,7 @@
       "no_arranca": false
     },
     {
-      "num": 138,
+      "num": 137,
       "nombre": "WEB_1215_002346_Instaa",
       "tipo": "Prueba",
       "serie": "",
@@ -2427,7 +2409,7 @@
       "no_arranca": false
     },
     {
-      "num": 139,
+      "num": 138,
       "nombre": "WEB_1206_gancho_hotel_v9_frag_12_13_posv9_pared",
       "tipo": "Puntual",
       "serie": "",
@@ -2445,7 +2427,7 @@
       "no_arranca": false
     },
     {
-      "num": 140,
+      "num": 139,
       "nombre": "WEB_1214_bjtec_bolas_v7",
       "tipo": "Prueba",
       "serie": "",
@@ -2463,7 +2445,7 @@
       "no_arranca": false
     },
     {
-      "num": 141,
+      "num": 140,
       "nombre": "ZIGMA_REHACER_1214_trompeta_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -2481,7 +2463,7 @@
       "no_arranca": false
     },
     {
-      "num": 142,
+      "num": 141,
       "nombre": "WEB_1214_mgmt_02_caras_en_el_cielo_sin_zigma_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -2499,7 +2481,7 @@
       "no_arranca": false
     },
     {
-      "num": 143,
+      "num": 142,
       "nombre": "ZIGMA_REHACER_1214_trompeta",
       "tipo": "Prueba",
       "serie": "",
@@ -2517,7 +2499,7 @@
       "no_arranca": false
     },
     {
-      "num": 144,
+      "num": 143,
       "nombre": "WEB_1020_skate_v1_i2_cocina_sin_zigma",
       "tipo": "Prueba",
       "serie": "",
@@ -2535,7 +2517,7 @@
       "no_arranca": false
     },
     {
-      "num": 145,
+      "num": 144,
       "nombre": "WEB_1214_mgmt_02_caras_en_el_cielo_sin_zigma",
       "tipo": "Prueba",
       "serie": "",
@@ -2553,7 +2535,7 @@
       "no_arranca": false
     },
     {
-      "num": 146,
+      "num": 145,
       "nombre": "WEB_1214_darky_provocadora_fotos_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -2571,7 +2553,7 @@
       "no_arranca": false
     },
     {
-      "num": 147,
+      "num": 146,
       "nombre": "WEB_1214_bjtec_bolas_v6",
       "tipo": "Prueba",
       "serie": "",
@@ -2589,7 +2571,7 @@
       "no_arranca": false
     },
     {
-      "num": 148,
+      "num": 147,
       "nombre": "WEB_1214_bjtec_tronco_v6",
       "tipo": "Prueba",
       "serie": "",
@@ -2607,7 +2589,7 @@
       "no_arranca": false
     },
     {
-      "num": 149,
+      "num": 148,
       "nombre": "WEB_1214_darky_navidad_59_estrella_v9",
       "tipo": "Prueba",
       "serie": "",
@@ -2625,7 +2607,7 @@
       "no_arranca": false
     },
     {
-      "num": 150,
+      "num": 149,
       "nombre": "NOMBRE_Abrenalgasacostada_1214_113557",
       "tipo": "Prueba",
       "serie": "",
@@ -2643,7 +2625,7 @@
       "no_arranca": false
     },
     {
-      "num": 151,
+      "num": 150,
       "nombre": "WEB_1214_mgmt_02_caras_en_el_cielo_sin_zigma_v3",
       "tipo": "Prueba",
       "serie": "",
@@ -2661,7 +2643,7 @@
       "no_arranca": false
     },
     {
-      "num": 153,
+      "num": 152,
       "nombre": "BORRAR_1214_zigma_fuera_saludo_pp",
       "tipo": "Prueba",
       "serie": "",
@@ -2679,7 +2661,7 @@
       "no_arranca": false
     },
     {
-      "num": 154,
+      "num": 153,
       "nombre": "BORRAR_1214_zigma_fuera_restaurante",
       "tipo": "Prueba",
       "serie": "",
@@ -2697,7 +2679,7 @@
       "no_arranca": false
     },
     {
-      "num": 157,
+      "num": 156,
       "nombre": "BORRAR_1214_zigma_fuera_camina_pp",
       "tipo": "Prueba",
       "serie": "",
@@ -2715,7 +2697,7 @@
       "no_arranca": false
     },
     {
-      "num": 158,
+      "num": 157,
       "nombre": "BORRAR_1214_zigma_fuera_restaurante_placa_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -2733,7 +2715,7 @@
       "no_arranca": false
     },
     {
-      "num": 159,
+      "num": 158,
       "nombre": "BORRAR_1214_zigma_fuera_tina",
       "tipo": "Prueba",
       "serie": "",
@@ -2751,7 +2733,7 @@
       "no_arranca": false
     },
     {
-      "num": 160,
+      "num": 159,
       "nombre": "BORRAR_1214_zigma_fuera_restaurante_entero",
       "tipo": "Prueba",
       "serie": "",
@@ -2769,7 +2751,7 @@
       "no_arranca": false
     },
     {
-      "num": 161,
+      "num": 160,
       "nombre": "WEB_1214_retiro_restaurante_sin_zigma",
       "tipo": "Prueba",
       "serie": "",
@@ -2787,7 +2769,7 @@
       "no_arranca": false
     },
     {
-      "num": 162,
+      "num": 161,
       "nombre": "BORRAR_1214_zigma_fuera_playa1",
       "tipo": "Prueba",
       "serie": "",
@@ -2805,7 +2787,7 @@
       "no_arranca": false
     },
     {
-      "num": 163,
+      "num": 162,
       "nombre": "BORRAR_1214_zigma_fuera_playa2",
       "tipo": "Prueba",
       "serie": "",
@@ -2823,7 +2805,7 @@
       "no_arranca": false
     },
     {
-      "num": 164,
+      "num": 163,
       "nombre": "BORRAR_1214_zigma_fuera_playa3",
       "tipo": "Prueba",
       "serie": "",
@@ -2841,7 +2823,7 @@
       "no_arranca": false
     },
     {
-      "num": 165,
+      "num": 164,
       "nombre": "BORRAR_1214_zigma_fuera_piscina",
       "tipo": "Prueba",
       "serie": "",
@@ -2859,7 +2841,7 @@
       "no_arranca": false
     },
     {
-      "num": 166,
+      "num": 165,
       "nombre": "WEB_1214_darky_navidad_59_estrella_v10",
       "tipo": "Prueba",
       "serie": "",
@@ -2877,7 +2859,7 @@
       "no_arranca": false
     },
     {
-      "num": 167,
+      "num": 166,
       "nombre": "QWEN_1214_darky_cara_retoque",
       "tipo": "Prueba",
       "serie": "",
@@ -2895,7 +2877,7 @@
       "no_arranca": false
     },
     {
-      "num": 168,
+      "num": 167,
       "nombre": "MONTAR_1214_darky_navidad_v13_texto",
       "tipo": "Prueba",
       "serie": "",
@@ -2913,7 +2895,7 @@
       "no_arranca": false
     },
     {
-      "num": 169,
+      "num": 168,
       "nombre": "WEB_1214_114130_ref",
       "tipo": "Prueba",
       "serie": "",
@@ -2931,7 +2913,7 @@
       "no_arranca": false
     },
     {
-      "num": 170,
+      "num": 169,
       "nombre": "WEB_1214_darky_provocadora_fotos_v4",
       "tipo": "Prueba",
       "serie": "",
@@ -2949,7 +2931,7 @@
       "no_arranca": false
     },
     {
-      "num": 171,
+      "num": 170,
       "nombre": "WEB_1206_gancho_hotel_v10_frag_12_13_posv10_pared",
       "tipo": "Puntual",
       "serie": "",
@@ -2967,7 +2949,7 @@
       "no_arranca": false
     },
     {
-      "num": 172,
+      "num": 171,
       "nombre": "WEB_1214_bjtec_tronco_v7",
       "tipo": "Prueba",
       "serie": "",
@@ -2985,7 +2967,7 @@
       "no_arranca": false
     },
     {
-      "num": 173,
+      "num": 172,
       "nombre": "WEB_1214_bjtec_bolas_v8",
       "tipo": "Prueba",
       "serie": "",
@@ -3003,7 +2985,7 @@
       "no_arranca": false
     },
     {
-      "num": 174,
+      "num": 173,
       "nombre": "WEB_1214_darky_navidad_57_medianoche_v10",
       "tipo": "Prueba",
       "serie": "",
@@ -3021,7 +3003,7 @@
       "no_arranca": false
     },
     {
-      "num": 175,
+      "num": 174,
       "nombre": "WEB_1214_darky_navidad_55_velas_v10",
       "tipo": "Prueba",
       "serie": "",
@@ -3039,7 +3021,7 @@
       "no_arranca": false
     },
     {
-      "num": 176,
+      "num": 175,
       "nombre": "MONTAR_1214_darky_navidad_v12_texto",
       "tipo": "Prueba",
       "serie": "",
@@ -3057,7 +3039,7 @@
       "no_arranca": false
     },
     {
-      "num": 177,
+      "num": 176,
       "nombre": "WEB_1214_darky_navidad_59_estrella_v11",
       "tipo": "Prueba",
       "serie": "",
@@ -3075,7 +3057,7 @@
       "no_arranca": false
     },
     {
-      "num": 178,
+      "num": 177,
       "nombre": "WEB_1206_darky_finano_02_amarillos_v3",
       "tipo": "Prueba",
       "serie": "",
@@ -3093,7 +3075,7 @@
       "no_arranca": false
     },
     {
-      "num": 179,
+      "num": 178,
       "nombre": "WEB_1206_darky_finano_03_doce_uvas_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -3111,7 +3093,7 @@
       "no_arranca": false
     },
     {
-      "num": 180,
+      "num": 179,
       "nombre": "QWEN_1214_zigma_fuera_foto",
       "tipo": "Prueba",
       "serie": "",
@@ -3129,7 +3111,7 @@
       "no_arranca": false
     },
     {
-      "num": 181,
+      "num": 180,
       "nombre": "MONTAR_1214_darky_finano_texto",
       "tipo": "Prueba",
       "serie": "",
@@ -3147,7 +3129,7 @@
       "no_arranca": false
     },
     {
-      "num": 182,
+      "num": 181,
       "nombre": "QWEN_1214_zigma_fuera_foto_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -3165,7 +3147,7 @@
       "no_arranca": false
     },
     {
-      "num": 183,
+      "num": 182,
       "nombre": "WEB_1206_darky_finano_04_lentejas_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -3183,7 +3165,7 @@
       "no_arranca": false
     },
     {
-      "num": 184,
+      "num": 183,
       "nombre": "QWEN_1214_zigma_fuera_foto_v3",
       "tipo": "Prueba",
       "serie": "",
@@ -3201,7 +3183,7 @@
       "no_arranca": false
     },
     {
-      "num": 185,
+      "num": 184,
       "nombre": "WEB_1206_darky_finano_06_brindis_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -3219,7 +3201,7 @@
       "no_arranca": false
     },
     {
-      "num": 186,
+      "num": 185,
       "nombre": "WEB_1206_darky_finano_07_cuenta_regresiva_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -3237,7 +3219,7 @@
       "no_arranca": false
     },
     {
-      "num": 187,
+      "num": 186,
       "nombre": "WEB_1206_darky_finano_08_beso_12_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -3255,7 +3237,7 @@
       "no_arranca": false
     },
     {
-      "num": 188,
+      "num": 187,
       "nombre": "MONTAR_1214_darky_finano2_texto",
       "tipo": "Prueba",
       "serie": "",
@@ -3273,7 +3255,7 @@
       "no_arranca": false
     },
     {
-      "num": 189,
+      "num": 188,
       "nombre": "MARCAS_1214_zigma_sol",
       "tipo": "Prueba",
       "serie": "",
@@ -3291,7 +3273,7 @@
       "no_arranca": false
     },
     {
-      "num": 190,
+      "num": 189,
       "nombre": "BORRAR_1214_zigma_fuera_foto",
       "tipo": "Prueba",
       "serie": "",
@@ -3309,7 +3291,7 @@
       "no_arranca": false
     },
     {
-      "num": 191,
+      "num": 190,
       "nombre": "BORRAR_1214_zigma_fuera_trompeta",
       "tipo": "Prueba",
       "serie": "",
@@ -3327,7 +3309,7 @@
       "no_arranca": false
     },
     {
-      "num": 192,
+      "num": 191,
       "nombre": "BORRAR_1214_zigma_fuera_cocina",
       "tipo": "Prueba",
       "serie": "",
@@ -3345,7 +3327,7 @@
       "no_arranca": false
     },
     {
-      "num": 193,
+      "num": 192,
       "nombre": "WEB_1206_gancho_hotel_v7_frag_12_13_posv7_pared",
       "tipo": "Puntual",
       "serie": "",
@@ -3363,7 +3345,7 @@
       "no_arranca": false
     },
     {
-      "num": 194,
+      "num": 193,
       "nombre": "WEB_1206_gancho_boda_v7_frag_11_12_posv7_mesa",
       "tipo": "Puntual",
       "serie": "",
@@ -3381,7 +3363,7 @@
       "no_arranca": false
     },
     {
-      "num": 195,
+      "num": 194,
       "nombre": "WEB_1206_gancho_camping_v7_frag_14_14_posv7_cucharita",
       "tipo": "Puntual",
       "serie": "",
@@ -3399,7 +3381,7 @@
       "no_arranca": false
     },
     {
-      "num": 196,
+      "num": 195,
       "nombre": "WEB_1206_gancho_streamer_v7_frag_10_11_posv7_invertida",
       "tipo": "Puntual",
       "serie": "",
@@ -3417,7 +3399,7 @@
       "no_arranca": false
     },
     {
-      "num": 197,
+      "num": 196,
       "nombre": "WEB_1206_gancho_camping_v8_frag_14_14_posv8_cucharita",
       "tipo": "Puntual",
       "serie": "",
@@ -3435,7 +3417,7 @@
       "no_arranca": false
     },
     {
-      "num": 198,
+      "num": 197,
       "nombre": "WEB_1206_gancho_streamer_v8_frag_10_11_posv8_invertida",
       "tipo": "Puntual",
       "serie": "",
@@ -3453,7 +3435,7 @@
       "no_arranca": false
     },
     {
-      "num": 199,
+      "num": 198,
       "nombre": "FOTO_1214_gancho_fotos_inicio",
       "tipo": "Prueba",
       "serie": "",
@@ -3471,7 +3453,7 @@
       "no_arranca": false
     },
     {
-      "num": 200,
+      "num": 199,
       "nombre": "WEB_1206_darky_finano_02_amarillos_v4",
       "tipo": "Prueba",
       "serie": "",
@@ -3489,7 +3471,7 @@
       "no_arranca": false
     },
     {
-      "num": 201,
+      "num": 200,
       "nombre": "WEB_1206_darky_finano_03_doce_uvas_v3",
       "tipo": "Prueba",
       "serie": "",
@@ -3507,7 +3489,7 @@
       "no_arranca": false
     },
     {
-      "num": 202,
+      "num": 201,
       "nombre": "WEB_1206_darky_finano_07_cuenta_regresiva_v3",
       "tipo": "Prueba",
       "serie": "",
@@ -3525,7 +3507,7 @@
       "no_arranca": false
     },
     {
-      "num": 203,
+      "num": 202,
       "nombre": "WEB_1206_darky_finano_08_beso_12_v3",
       "tipo": "Prueba",
       "serie": "",
@@ -3543,7 +3525,7 @@
       "no_arranca": false
     },
     {
-      "num": 204,
+      "num": 203,
       "nombre": "MONTAR_1214_darky_finano4_texto",
       "tipo": "Prueba",
       "serie": "",
@@ -3561,7 +3543,7 @@
       "no_arranca": false
     },
     {
-      "num": 205,
+      "num": 204,
       "nombre": "WEB_1214_darky_navidad_57_medianoche_v11",
       "tipo": "Prueba",
       "serie": "",
@@ -3579,7 +3561,7 @@
       "no_arranca": false
     },
     {
-      "num": 206,
+      "num": 205,
       "nombre": "WEB_1214_darky_navidad_55_velas_v11",
       "tipo": "Prueba",
       "serie": "",
@@ -3597,7 +3579,7 @@
       "no_arranca": false
     },
     {
-      "num": 207,
+      "num": 206,
       "nombre": "MONTAR_1214_darky_navidad_v15_texto",
       "tipo": "Prueba",
       "serie": "",
@@ -3615,7 +3597,7 @@
       "no_arranca": false
     },
     {
-      "num": 208,
+      "num": 207,
       "nombre": "WEB_1214_114130_ref_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -3633,7 +3615,7 @@
       "no_arranca": false
     },
     {
-      "num": 209,
+      "num": 208,
       "nombre": "WEB_1214_bjtec_bolas_v9",
       "tipo": "Prueba",
       "serie": "",
@@ -3651,7 +3633,7 @@
       "no_arranca": false
     },
     {
-      "num": 210,
+      "num": 209,
       "nombre": "WEB_1214_bfs_mix_actos_darky_completo",
       "tipo": "Prueba",
       "serie": "",
@@ -3669,7 +3651,7 @@
       "no_arranca": false
     },
     {
-      "num": 211,
+      "num": 210,
       "nombre": "WEB_1214_150723_i2v_i2vsalirdelt_v3",
       "tipo": "Prueba",
       "serie": "",
@@ -3687,7 +3669,7 @@
       "no_arranca": false
     },
     {
-      "num": 212,
+      "num": 211,
       "nombre": "WEB_1213_darky_navidad_59_estrella_v8",
       "tipo": "Prueba",
       "serie": "",
@@ -3705,7 +3687,7 @@
       "no_arranca": false
     },
     {
-      "num": 213,
+      "num": 212,
       "nombre": "WEB_1213_darky_navidad_57_medianoche_v9",
       "tipo": "Prueba",
       "serie": "",
@@ -3723,7 +3705,7 @@
       "no_arranca": false
     },
     {
-      "num": 214,
+      "num": 213,
       "nombre": "WEB_1213_darky_navidad_55_velas_v9",
       "tipo": "Prueba",
       "serie": "",
@@ -3741,7 +3723,7 @@
       "no_arranca": false
     },
     {
-      "num": 215,
+      "num": 214,
       "nombre": "MONTAR_1213_darky_navidad_v11_texto",
       "tipo": "Prueba",
       "serie": "",
@@ -3759,7 +3741,7 @@
       "no_arranca": false
     },
     {
-      "num": 216,
+      "num": 215,
       "nombre": "MARCAS_1213_zigma_restaurante",
       "tipo": "Prueba",
       "serie": "",
@@ -3777,7 +3759,7 @@
       "no_arranca": false
     },
     {
-      "num": 217,
+      "num": 216,
       "nombre": "MARCAS_1213_zigma_foto",
       "tipo": "Prueba",
       "serie": "",
@@ -3795,7 +3777,7 @@
       "no_arranca": false
     },
     {
-      "num": 218,
+      "num": 217,
       "nombre": "MARCAS_1213_zigma_camina",
       "tipo": "Prueba",
       "serie": "",
@@ -3813,7 +3795,7 @@
       "no_arranca": false
     },
     {
-      "num": 219,
+      "num": 218,
       "nombre": "MARCAS_1213_zigma_tina",
       "tipo": "Prueba",
       "serie": "",
@@ -3831,7 +3813,7 @@
       "no_arranca": false
     },
     {
-      "num": 220,
+      "num": 219,
       "nombre": "MARCAS_1213_zigma_playa1",
       "tipo": "Prueba",
       "serie": "",
@@ -3849,7 +3831,7 @@
       "no_arranca": false
     },
     {
-      "num": 221,
+      "num": 220,
       "nombre": "MARCAS_1213_zigma_playa2",
       "tipo": "Prueba",
       "serie": "",
@@ -3867,7 +3849,7 @@
       "no_arranca": false
     },
     {
-      "num": 222,
+      "num": 221,
       "nombre": "MARCAS_1213_zigma_playa3",
       "tipo": "Prueba",
       "serie": "",
@@ -3885,7 +3867,7 @@
       "no_arranca": false
     },
     {
-      "num": 223,
+      "num": 222,
       "nombre": "MARCAS_1213_zigma_trompeta",
       "tipo": "Prueba",
       "serie": "",
@@ -3903,7 +3885,7 @@
       "no_arranca": false
     },
     {
-      "num": 224,
+      "num": 223,
       "nombre": "MARCAS_1213_zigma_cocina",
       "tipo": "Prueba",
       "serie": "",
@@ -3921,7 +3903,7 @@
       "no_arranca": false
     },
     {
-      "num": 225,
+      "num": 224,
       "nombre": "MARCAS_1213_zigma_cielo",
       "tipo": "Prueba",
       "serie": "",
@@ -3939,7 +3921,7 @@
       "no_arranca": false
     },
     {
-      "num": 226,
+      "num": 225,
       "nombre": "MARCAS_1213_zigma_sol",
       "tipo": "Prueba",
       "serie": "",
@@ -3957,7 +3939,7 @@
       "no_arranca": false
     },
     {
-      "num": 227,
+      "num": 226,
       "nombre": "MARCAS_1213_zigma_piscina",
       "tipo": "Prueba",
       "serie": "",
@@ -3975,7 +3957,7 @@
       "no_arranca": false
     },
     {
-      "num": 228,
+      "num": 227,
       "nombre": "BORRAR_1213_zigma_fuera_saludo_v3",
       "tipo": "Prueba",
       "serie": "",
@@ -3993,7 +3975,7 @@
       "no_arranca": false
     },
     {
-      "num": 229,
+      "num": 228,
       "nombre": "BORRAR_1213_zigma_fuera_saludo_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -4011,7 +3993,7 @@
       "no_arranca": false
     },
     {
-      "num": 230,
+      "num": 229,
       "nombre": "BORRAR_1213_zigma_fuera_saludo",
       "tipo": "Prueba",
       "serie": "",
@@ -4029,7 +4011,7 @@
       "no_arranca": false
     },
     {
-      "num": 232,
+      "num": 231,
       "nombre": "WEB_1213_faceswap_bj_pechos_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -4047,7 +4029,7 @@
       "no_arranca": false
     },
     {
-      "num": 2662,
+      "num": 2661,
       "nombre": "WEB_1213_darky_navidad_55_velas_v8",
       "tipo": "Prueba",
       "serie": "",
@@ -4065,7 +4047,7 @@
       "no_arranca": false
     },
     {
-      "num": 2663,
+      "num": 2662,
       "nombre": "MONTAR_1213_darky_navidad_v10_texto",
       "tipo": "Prueba",
       "serie": "",
@@ -4083,7 +4065,7 @@
       "no_arranca": false
     },
     {
-      "num": 2664,
+      "num": 2663,
       "nombre": "WEB_1213_bjtec_bolas_v5",
       "tipo": "Prueba",
       "serie": "",
@@ -4101,7 +4083,7 @@
       "no_arranca": false
     },
     {
-      "num": 2665,
+      "num": 2664,
       "nombre": "WEB_1213_bjtec_tronco_v5",
       "tipo": "Prueba",
       "serie": "",
@@ -4119,7 +4101,7 @@
       "no_arranca": false
     },
     {
-      "num": 2666,
+      "num": 2665,
       "nombre": "WEB_1206_gancho_boda_v6_frag_11_12_posv6_mesa",
       "tipo": "Puntual",
       "serie": "",
@@ -4137,7 +4119,7 @@
       "no_arranca": false
     },
     {
-      "num": 2667,
+      "num": 2666,
       "nombre": "WEB_1206_gancho_hotel_v6_frag_12_13_posv6_pared",
       "tipo": "Puntual",
       "serie": "",
@@ -4155,7 +4137,7 @@
       "no_arranca": false
     },
     {
-      "num": 2668,
+      "num": 2667,
       "nombre": "WEB_1206_gancho_camping_v6_frag_14_14_posv6_cucharita",
       "tipo": "Puntual",
       "serie": "",
@@ -4173,7 +4155,7 @@
       "no_arranca": false
     },
     {
-      "num": 2669,
+      "num": 2668,
       "nombre": "WEB_1206_gancho_streamer_v6_frag_10_11_posv6_invertida",
       "tipo": "Puntual",
       "serie": "",
@@ -4191,7 +4173,7 @@
       "no_arranca": false
     },
     {
-      "num": 2670,
+      "num": 2669,
       "nombre": "WEB_1213_nalgadas_perrito",
       "tipo": "Prueba",
       "serie": "",
@@ -4209,7 +4191,7 @@
       "no_arranca": false
     },
     {
-      "num": 2671,
+      "num": 2670,
       "nombre": "WEB_1213_nalgadas_regazo",
       "tipo": "Prueba",
       "serie": "",
@@ -4227,7 +4209,7 @@
       "no_arranca": false
     },
     {
-      "num": 2672,
+      "num": 2671,
       "nombre": "WEB_1213_nalgadas_boca_abajo",
       "tipo": "Prueba",
       "serie": "",
@@ -4245,7 +4227,7 @@
       "no_arranca": false
     },
     {
-      "num": 2673,
+      "num": 2672,
       "nombre": "WEB_1206_darky_finano_02_amarillos_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -4263,7 +4245,7 @@
       "no_arranca": false
     },
     {
-      "num": 2674,
+      "num": 2673,
       "nombre": "WEB_1206_darky_finano_03_doce_uvas",
       "tipo": "Prueba",
       "serie": "",
@@ -4281,7 +4263,7 @@
       "no_arranca": false
     },
     {
-      "num": 2675,
+      "num": 2674,
       "nombre": "WEB_1206_darky_finano_04_lentejas",
       "tipo": "Prueba",
       "serie": "",
@@ -4299,7 +4281,7 @@
       "no_arranca": false
     },
     {
-      "num": 2676,
+      "num": 2675,
       "nombre": "WEB_1206_darky_finano_05_propositos",
       "tipo": "Prueba",
       "serie": "",
@@ -4317,7 +4299,7 @@
       "no_arranca": false
     },
     {
-      "num": 2677,
+      "num": 2676,
       "nombre": "WEB_1206_darky_finano_06_brindis",
       "tipo": "Prueba",
       "serie": "",
@@ -4335,7 +4317,7 @@
       "no_arranca": false
     },
     {
-      "num": 2678,
+      "num": 2677,
       "nombre": "WEB_1206_darky_finano_07_cuenta_regresiva",
       "tipo": "Prueba",
       "serie": "",
@@ -4353,7 +4335,7 @@
       "no_arranca": false
     },
     {
-      "num": 2679,
+      "num": 2678,
       "nombre": "WEB_1206_darky_finano_08_beso_12",
       "tipo": "Prueba",
       "serie": "",
@@ -4371,7 +4353,7 @@
       "no_arranca": false
     },
     {
-      "num": 2680,
+      "num": 2679,
       "nombre": "WEB_1206_darky_finano_09_mi_31",
       "tipo": "Prueba",
       "serie": "",
@@ -4389,7 +4371,7 @@
       "no_arranca": false
     },
     {
-      "num": 2681,
+      "num": 2680,
       "nombre": "WEB_1206_darky_finano_10_fuegos",
       "tipo": "Prueba",
       "serie": "",
@@ -4407,7 +4389,7 @@
       "no_arranca": false
     },
     {
-      "num": 2682,
+      "num": 2681,
       "nombre": "WEB_1206_darky_finano_11_album",
       "tipo": "Prueba",
       "serie": "",
@@ -4425,7 +4407,7 @@
       "no_arranca": false
     },
     {
-      "num": 2683,
+      "num": 2682,
       "nombre": "WEB_1206_darky_finano_12_primero_enero",
       "tipo": "Prueba",
       "serie": "",
@@ -4443,7 +4425,7 @@
       "no_arranca": false
     },
     {
-      "num": 2684,
+      "num": 2683,
       "nombre": "WEB_1206_darky_finano_13_corcho",
       "tipo": "Prueba",
       "serie": "",
@@ -4461,7 +4443,7 @@
       "no_arranca": false
     },
     {
-      "num": 2685,
+      "num": 2684,
       "nombre": "WEB_1206_darky_finano_14_plata_o_oro",
       "tipo": "Prueba",
       "serie": "",
@@ -4479,7 +4461,7 @@
       "no_arranca": false
     },
     {
-      "num": 2686,
+      "num": 2685,
       "nombre": "WEB_1206_darky_finano_15_globos",
       "tipo": "Prueba",
       "serie": "",
@@ -4497,7 +4479,7 @@
       "no_arranca": false
     },
     {
-      "num": 2687,
+      "num": 2686,
       "nombre": "WEB_1206_darky_finano_16_dormida",
       "tipo": "Prueba",
       "serie": "",
@@ -4515,7 +4497,7 @@
       "no_arranca": false
     },
     {
-      "num": 2688,
+      "num": 2687,
       "nombre": "WEB_1206_darky_finano_17_fiesta_de_una",
       "tipo": "Prueba",
       "serie": "",
@@ -4533,7 +4515,7 @@
       "no_arranca": false
     },
     {
-      "num": 2689,
+      "num": 2688,
       "nombre": "WEB_1206_darky_finano_18_quemar_lo_malo",
       "tipo": "Prueba",
       "serie": "",
@@ -4551,7 +4533,7 @@
       "no_arranca": false
     },
     {
-      "num": 2690,
+      "num": 2689,
       "nombre": "WEB_1206_darky_finano_19_barrer",
       "tipo": "Prueba",
       "serie": "",
@@ -4569,7 +4551,7 @@
       "no_arranca": false
     },
     {
-      "num": 2691,
+      "num": 2690,
       "nombre": "WEB_1206_darky_finano_20_plata_zapato",
       "tipo": "Prueba",
       "serie": "",
@@ -4587,7 +4569,7 @@
       "no_arranca": false
     },
     {
-      "num": 2692,
+      "num": 2691,
       "nombre": "WEB_1206_darky_finano_21_ultimo_atardecer",
       "tipo": "Prueba",
       "serie": "",
@@ -4605,7 +4587,7 @@
       "no_arranca": false
     },
     {
-      "num": 2693,
+      "num": 2692,
       "nombre": "WEB_1206_darky_finano_22_glitter",
       "tipo": "Prueba",
       "serie": "",
@@ -4623,7 +4605,7 @@
       "no_arranca": false
     },
     {
-      "num": 2694,
+      "num": 2693,
       "nombre": "WEB_1206_darky_finano_23_amiga_favorita",
       "tipo": "Prueba",
       "serie": "",
@@ -4641,7 +4623,7 @@
       "no_arranca": false
     },
     {
-      "num": 2695,
+      "num": 2694,
       "nombre": "WEB_1206_darky_finano_24_una_copa",
       "tipo": "Prueba",
       "serie": "",
@@ -4659,7 +4641,7 @@
       "no_arranca": false
     },
     {
-      "num": 2696,
+      "num": 2695,
       "nombre": "WEB_1206_darky_finano_25_doce_y_media",
       "tipo": "Prueba",
       "serie": "",
@@ -4677,7 +4659,7 @@
       "no_arranca": false
     },
     {
-      "num": 2697,
+      "num": 2696,
       "nombre": "WEB_1206_darky_finano_26_tacones",
       "tipo": "Prueba",
       "serie": "",
@@ -4695,7 +4677,7 @@
       "no_arranca": false
     },
     {
-      "num": 2698,
+      "num": 2697,
       "nombre": "WEB_1206_darky_finano_27_bengala",
       "tipo": "Prueba",
       "serie": "",
@@ -4713,7 +4695,7 @@
       "no_arranca": false
     },
     {
-      "num": 2699,
+      "num": 2698,
       "nombre": "WEB_1206_darky_finano_28_me_invite_sola",
       "tipo": "Prueba",
       "serie": "",
@@ -4731,7 +4713,7 @@
       "no_arranca": false
     },
     {
-      "num": 2700,
+      "num": 2699,
       "nombre": "WEB_1206_darky_finano_29_pijamada_31",
       "tipo": "Prueba",
       "serie": "",
@@ -4749,7 +4731,7 @@
       "no_arranca": false
     },
     {
-      "num": 2701,
+      "num": 2700,
       "nombre": "WEB_1206_darky_finano_30_bolsa_dorada",
       "tipo": "Prueba",
       "serie": "",
@@ -4767,7 +4749,7 @@
       "no_arranca": false
     },
     {
-      "num": 2702,
+      "num": 2701,
       "nombre": "MONTAR_1206_darky_finano_texto",
       "tipo": "Montaje",
       "serie": "",
@@ -4785,7 +4767,7 @@
       "no_arranca": false
     },
     {
-      "num": 2703,
+      "num": 2702,
       "nombre": "WEB_1212_jin_crece_limites",
       "tipo": "Prueba",
       "serie": "",
@@ -4803,7 +4785,7 @@
       "no_arranca": false
     },
     {
-      "num": 2704,
+      "num": 2703,
       "nombre": "WEB_1206_darky_finano_03_doce_uvas_v4",
       "tipo": "Prueba",
       "serie": "",
@@ -4821,7 +4803,7 @@
       "no_arranca": false
     },
     {
-      "num": 2705,
+      "num": 2704,
       "nombre": "WEB_1206_jin_departamento_pov_v3_frag_12_17_masca_y_mirada_cerca_n04",
       "tipo": "Prueba",
       "serie": "",
@@ -4839,7 +4821,7 @@
       "no_arranca": false
     },
     {
-      "num": 2706,
+      "num": 2705,
       "nombre": "FICHAVID_Sechupalastetasenshorts_1218_073130",
       "tipo": "Prueba",
       "serie": "",
@@ -4857,7 +4839,7 @@
       "no_arranca": false
     },
     {
-      "num": 2707,
+      "num": 2706,
       "nombre": "WEB_1218_chasquido_metro6_frag_19_22_muestreo_viejo",
       "tipo": "Prueba",
       "serie": "",
@@ -4875,7 +4857,7 @@
       "no_arranca": false
     },
     {
-      "num": 2708,
+      "num": 2707,
       "nombre": "WEB_1218_chasquido_metro6_frag_19_22_sin_lora_congelar",
       "tipo": "Prueba",
       "serie": "",
@@ -4893,7 +4875,7 @@
       "no_arranca": false
     },
     {
-      "num": 2709,
+      "num": 2708,
       "nombre": "SR_1218_235237",
       "tipo": "Prueba",
       "serie": "",
@@ -4911,7 +4893,7 @@
       "no_arranca": false
     },
     {
-      "num": 2713,
+      "num": 2712,
       "nombre": "WEB_1219_163116_ref",
       "tipo": "Pelicula",
       "serie": "",
@@ -4929,7 +4911,7 @@
       "no_arranca": false
     },
     {
-      "num": 2714,
+      "num": 2713,
       "nombre": "FICHAVID_Lencerialuzrojasetocaypi_1219_163001",
       "tipo": "Prueba",
       "serie": "",
@@ -4947,7 +4929,7 @@
       "no_arranca": false
     },
     {
-      "num": 2715,
+      "num": 2714,
       "nombre": "SR_1220_020546",
       "tipo": "Prueba",
       "serie": "",
@@ -4965,7 +4947,7 @@
       "no_arranca": false
     },
     {
-      "num": 2716,
+      "num": 2715,
       "nombre": "WEB_1220_020110_ref",
       "tipo": "Prueba",
       "serie": "",
@@ -4983,7 +4965,7 @@
       "no_arranca": false
     },
     {
-      "num": 2717,
+      "num": 2716,
       "nombre": "WEB_1220_020109_ref",
       "tipo": "Prueba",
       "serie": "",
@@ -5001,7 +4983,7 @@
       "no_arranca": false
     },
     {
-      "num": 2718,
+      "num": 2717,
       "nombre": "WEB_1220_020108_ref",
       "tipo": "Prueba",
       "serie": "",
@@ -5019,7 +5001,7 @@
       "no_arranca": false
     },
     {
-      "num": 2719,
+      "num": 2718,
       "nombre": "WEB_1220_020107_ref",
       "tipo": "Prueba",
       "serie": "",
@@ -5037,7 +5019,7 @@
       "no_arranca": false
     },
     {
-      "num": 2720,
+      "num": 2719,
       "nombre": "WEB_1220_020106_ref",
       "tipo": "Prueba",
       "serie": "",
@@ -5055,7 +5037,7 @@
       "no_arranca": false
     },
     {
-      "num": 2721,
+      "num": 2720,
       "nombre": "WEB_1220_020105_ref",
       "tipo": "Prueba",
       "serie": "",
@@ -5073,7 +5055,7 @@
       "no_arranca": false
     },
     {
-      "num": 2722,
+      "num": 2721,
       "nombre": "WEB_1220_020104_ref",
       "tipo": "Prueba",
       "serie": "",
@@ -5091,7 +5073,7 @@
       "no_arranca": false
     },
     {
-      "num": 2723,
+      "num": 2722,
       "nombre": "WEB_1220_020103_ref",
       "tipo": "Prueba",
       "serie": "",
@@ -5109,7 +5091,7 @@
       "no_arranca": false
     },
     {
-      "num": 2724,
+      "num": 2723,
       "nombre": "WEB_1220_020102_ref",
       "tipo": "Prueba",
       "serie": "",
@@ -5127,7 +5109,7 @@
       "no_arranca": false
     },
     {
-      "num": 2725,
+      "num": 2724,
       "nombre": "WEB_1206_depto_vuelta_pieza_f",
       "tipo": "Prueba",
       "serie": "",
@@ -5145,7 +5127,7 @@
       "seccion": "prioridad"
     },
     {
-      "num": 2726,
+      "num": 2725,
       "nombre": "WEB_1206_depto_vuelta_gamer_f",
       "tipo": "Prueba",
       "serie": "",
@@ -5163,7 +5145,7 @@
       "seccion": "prioridad"
     },
     {
-      "num": 2727,
+      "num": 2726,
       "nombre": "WEB_1217_sitcom17_toma1",
       "tipo": "Prueba",
       "serie": "",
@@ -5181,7 +5163,7 @@
       "no_arranca": false
     },
     {
-      "num": 2728,
+      "num": 2727,
       "nombre": "WEB_1217_sitcom17_toma2",
       "tipo": "Prueba",
       "serie": "",
@@ -5199,7 +5181,7 @@
       "no_arranca": false
     },
     {
-      "num": 2729,
+      "num": 2728,
       "nombre": "WEB_1217_sitcom17_toma3",
       "tipo": "Prueba",
       "serie": "",
@@ -5217,7 +5199,7 @@
       "no_arranca": false
     },
     {
-      "num": 2730,
+      "num": 2729,
       "nombre": "WEB_1217_sitcom17_toma4",
       "tipo": "Prueba",
       "serie": "",
@@ -5235,7 +5217,7 @@
       "no_arranca": false
     },
     {
-      "num": 2731,
+      "num": 2730,
       "nombre": "WEB_1217_sitcom17_toma5",
       "tipo": "Prueba",
       "serie": "",
@@ -5253,7 +5235,7 @@
       "no_arranca": false
     },
     {
-      "num": 2732,
+      "num": 2731,
       "nombre": "WEB_1217_sitcom17_toma6",
       "tipo": "Prueba",
       "serie": "",
@@ -5271,7 +5253,7 @@
       "no_arranca": false
     },
     {
-      "num": 2733,
+      "num": 2732,
       "nombre": "MONTAR_1217_sitcom17",
       "tipo": "Prueba",
       "serie": "",
@@ -5289,7 +5271,7 @@
       "no_arranca": false
     },
     {
-      "num": 2734,
+      "num": 2733,
       "nombre": "WEB_1217_clausula8_toma1",
       "tipo": "Prueba",
       "serie": "",
@@ -5307,7 +5289,7 @@
       "no_arranca": false
     },
     {
-      "num": 2735,
+      "num": 2734,
       "nombre": "WEB_1217_clausula8_toma2",
       "tipo": "Prueba",
       "serie": "",
@@ -5325,7 +5307,7 @@
       "no_arranca": false
     },
     {
-      "num": 2736,
+      "num": 2735,
       "nombre": "WEB_1217_clausula8_toma3",
       "tipo": "Prueba",
       "serie": "",
@@ -5343,7 +5325,7 @@
       "no_arranca": false
     },
     {
-      "num": 2737,
+      "num": 2736,
       "nombre": "WEB_1217_clausula8_toma4",
       "tipo": "Prueba",
       "serie": "",
@@ -5361,7 +5343,7 @@
       "no_arranca": false
     },
     {
-      "num": 2738,
+      "num": 2737,
       "nombre": "WEB_1217_clausula8_toma5",
       "tipo": "Prueba",
       "serie": "",
@@ -5379,7 +5361,7 @@
       "no_arranca": false
     },
     {
-      "num": 2739,
+      "num": 2738,
       "nombre": "MONTAR_1217_clausula8",
       "tipo": "Prueba",
       "serie": "",
@@ -5397,7 +5379,7 @@
       "no_arranca": false
     },
     {
-      "num": 2740,
+      "num": 2739,
       "nombre": "WEB_1217_clausula8b_toma1",
       "tipo": "Prueba",
       "serie": "",
@@ -5415,7 +5397,7 @@
       "no_arranca": false
     },
     {
-      "num": 2741,
+      "num": 2740,
       "nombre": "WEB_1217_clausula8b_toma2",
       "tipo": "Prueba",
       "serie": "",
@@ -5433,7 +5415,7 @@
       "no_arranca": false
     },
     {
-      "num": 2742,
+      "num": 2741,
       "nombre": "WEB_1217_clausula8b_toma3",
       "tipo": "Prueba",
       "serie": "",
@@ -5451,7 +5433,7 @@
       "no_arranca": false
     },
     {
-      "num": 2743,
+      "num": 2742,
       "nombre": "WEB_1217_clausula8b_toma4",
       "tipo": "Prueba",
       "serie": "",
@@ -5469,7 +5451,7 @@
       "no_arranca": false
     },
     {
-      "num": 2744,
+      "num": 2743,
       "nombre": "WEB_1217_clausula8b_toma5",
       "tipo": "Prueba",
       "serie": "",
@@ -5487,7 +5469,7 @@
       "no_arranca": false
     },
     {
-      "num": 2745,
+      "num": 2744,
       "nombre": "MONTAR_1217_clausula8b",
       "tipo": "Prueba",
       "serie": "",
@@ -5505,7 +5487,7 @@
       "no_arranca": false
     },
     {
-      "num": 2746,
+      "num": 2745,
       "nombre": "WEB_1213_darky_azafata_pov_v7_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -5523,7 +5505,7 @@
       "no_arranca": false
     },
     {
-      "num": 2747,
+      "num": 2746,
       "nombre": "WEB_1213_darky_azafata_pov_v7_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -5541,7 +5523,7 @@
       "no_arranca": false
     },
     {
-      "num": 2748,
+      "num": 2747,
       "nombre": "WEB_1214_nalgadas_perrito",
       "tipo": "Prueba",
       "serie": "",
@@ -5559,7 +5541,7 @@
       "no_arranca": false
     },
     {
-      "num": 2749,
+      "num": 2748,
       "nombre": "WEB_1214_nalgadas_boca_abajo",
       "tipo": "Prueba",
       "serie": "",
@@ -5577,7 +5559,7 @@
       "no_arranca": false
     },
     {
-      "num": 2750,
+      "num": 2749,
       "nombre": "WEB_1214_nalgadas_bajo_brazo",
       "tipo": "Prueba",
       "serie": "",
@@ -5595,7 +5577,7 @@
       "no_arranca": false
     },
     {
-      "num": 2751,
+      "num": 2750,
       "nombre": "WEB_1216_haul_camara_sigue_v2_sigue",
       "tipo": "Prueba",
       "serie": "",
@@ -5613,7 +5595,7 @@
       "no_arranca": false
     },
     {
-      "num": 2752,
+      "num": 2751,
       "nombre": "WEB_1216_haul_camara_sigue_v2_quieta",
       "tipo": "Prueba",
       "serie": "",
@@ -5631,7 +5613,7 @@
       "no_arranca": false
     },
     {
-      "num": 2753,
+      "num": 2752,
       "nombre": "MONTAR_ELEGIR_haul_camara_sigue_1216",
       "tipo": "Montaje",
       "serie": "",
@@ -5649,7 +5631,7 @@
       "no_arranca": false
     },
     {
-      "num": 4761,
+      "num": 4760,
       "nombre": "WEB_1207_haul_camara_sigue_sigue",
       "tipo": "Prueba",
       "serie": "",
@@ -5667,7 +5649,7 @@
       "no_arranca": false
     },
     {
-      "num": 4762,
+      "num": 4761,
       "nombre": "WEB_1207_haul_camara_sigue_quieta",
       "tipo": "Prueba",
       "serie": "",
@@ -5685,7 +5667,7 @@
       "no_arranca": false
     },
     {
-      "num": 4763,
+      "num": 4762,
       "nombre": "MONTAR_ELEGIR_haul_camara_sigue_1207",
       "tipo": "Montaje",
       "serie": "",
@@ -5703,7 +5685,7 @@
       "no_arranca": false
     },
     {
-      "num": 4767,
+      "num": 4766,
       "nombre": "WEB_1206_darky_restaurante_pov_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -5721,7 +5703,7 @@
       "no_arranca": false
     },
     {
-      "num": 4768,
+      "num": 4767,
       "nombre": "WEB_1206_darky_restaurante_pov_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -5739,7 +5721,7 @@
       "no_arranca": false
     },
     {
-      "num": 4769,
+      "num": 4768,
       "nombre": "WEB_1206_gancho_gimnasio_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -5757,7 +5739,7 @@
       "no_arranca": false
     },
     {
-      "num": 4770,
+      "num": 4769,
       "nombre": "WEB_1206_gancho_gimnasio_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -5775,7 +5757,7 @@
       "no_arranca": false
     },
     {
-      "num": 4771,
+      "num": 4770,
       "nombre": "WEB_1206_gancho_boda_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -5793,7 +5775,7 @@
       "no_arranca": false
     },
     {
-      "num": 4772,
+      "num": 4771,
       "nombre": "WEB_1206_gancho_boda_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -5811,7 +5793,7 @@
       "no_arranca": false
     },
     {
-      "num": 4773,
+      "num": 4772,
       "nombre": "WEB_1206_gancho_jefa_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -5829,7 +5811,7 @@
       "no_arranca": false
     },
     {
-      "num": 4774,
+      "num": 4773,
       "nombre": "WEB_1206_gancho_jefa_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -5847,7 +5829,7 @@
       "no_arranca": false
     },
     {
-      "num": 4775,
+      "num": 4774,
       "nombre": "WEB_1206_gancho_hotel_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -5865,7 +5847,7 @@
       "no_arranca": false
     },
     {
-      "num": 4776,
+      "num": 4775,
       "nombre": "WEB_1206_gancho_hotel_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -5883,7 +5865,7 @@
       "no_arranca": false
     },
     {
-      "num": 4777,
+      "num": 4776,
       "nombre": "WEB_1206_gancho_probador_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -5901,7 +5883,7 @@
       "no_arranca": false
     },
     {
-      "num": 4778,
+      "num": 4777,
       "nombre": "WEB_1206_gancho_probador_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -5919,7 +5901,7 @@
       "no_arranca": false
     },
     {
-      "num": 4779,
+      "num": 4778,
       "nombre": "WEB_1206_gancho_vecina_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -5937,7 +5919,7 @@
       "no_arranca": false
     },
     {
-      "num": 4780,
+      "num": 4779,
       "nombre": "WEB_1206_gancho_vecina_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -5955,7 +5937,7 @@
       "no_arranca": false
     },
     {
-      "num": 4781,
+      "num": 4780,
       "nombre": "WEB_1206_gancho_taxi_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -5973,15 +5955,15 @@
       "no_arranca": false
     },
     {
-      "num": 4782,
+      "num": 4781,
       "nombre": "WEB_1206_gancho_taxi_p2",
       "tipo": "Puntual",
       "serie": "",
       "episodio": null,
       "n_esl": 15,
-      "generados": 6,
+      "generados": 8,
       "horas": 1.9,
-      "eta_txt": "Termina: Dom 20/12 18:53",
+      "eta_txt": "Termina: Dom 20/12 18:48",
       "es_activa": true,
       "es_hecha": false,
       "es_fallo": false,
@@ -5992,7 +5974,7 @@
       "orden_real": 2
     },
     {
-      "num": 4783,
+      "num": 4782,
       "nombre": "WEB_1206_gancho_spa_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6000,7 +5982,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Dom 20/12 19:23",
+      "eta_txt": "Termina: Dom 20/12 19:19",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6011,7 +5993,7 @@
       "orden_real": 3
     },
     {
-      "num": 4784,
+      "num": 4783,
       "nombre": "WEB_1206_gancho_spa_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6019,7 +6001,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Dom 20/12 21:17",
+      "eta_txt": "Termina: Dom 20/12 21:13",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6030,7 +6012,7 @@
       "orden_real": 4
     },
     {
-      "num": 4785,
+      "num": 4784,
       "nombre": "WEB_1206_gancho_cosplay_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6038,7 +6020,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Dom 20/12 21:47",
+      "eta_txt": "Termina: Dom 20/12 21:43",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6049,7 +6031,7 @@
       "orden_real": 5
     },
     {
-      "num": 4786,
+      "num": 4785,
       "nombre": "WEB_1206_gancho_cosplay_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6057,7 +6039,7 @@
       "n_esl": 16,
       "generados": 0,
       "horas": 2.0266666666666664,
-      "eta_txt": "Termina: Dom 20/12 23:49",
+      "eta_txt": "Termina: Dom 20/12 23:45",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6068,7 +6050,7 @@
       "orden_real": 6
     },
     {
-      "num": 4787,
+      "num": 4786,
       "nombre": "WEB_1206_gancho_enfermera_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6076,7 +6058,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Lun 21/12 00:19",
+      "eta_txt": "Termina: Lun 21/12 00:15",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6087,7 +6069,7 @@
       "orden_real": 7
     },
     {
-      "num": 4788,
+      "num": 4787,
       "nombre": "WEB_1206_gancho_enfermera_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6095,7 +6077,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Lun 21/12 02:13",
+      "eta_txt": "Termina: Lun 21/12 02:09",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6106,7 +6088,7 @@
       "orden_real": 8
     },
     {
-      "num": 4789,
+      "num": 4788,
       "nombre": "WEB_1206_gancho_psicologa_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6114,7 +6096,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Lun 21/12 02:44",
+      "eta_txt": "Termina: Lun 21/12 02:39",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6125,7 +6107,7 @@
       "orden_real": 9
     },
     {
-      "num": 4790,
+      "num": 4789,
       "nombre": "WEB_1206_gancho_psicologa_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6133,7 +6115,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Lun 21/12 04:38",
+      "eta_txt": "Termina: Lun 21/12 04:33",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6144,7 +6126,7 @@
       "orden_real": 10
     },
     {
-      "num": 4791,
+      "num": 4790,
       "nombre": "WEB_1206_gancho_profesora_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6152,7 +6134,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Lun 21/12 05:08",
+      "eta_txt": "Termina: Lun 21/12 05:04",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6163,7 +6145,7 @@
       "orden_real": 11
     },
     {
-      "num": 4792,
+      "num": 4791,
       "nombre": "WEB_1206_gancho_profesora_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6171,7 +6153,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Lun 21/12 07:02",
+      "eta_txt": "Termina: Lun 21/12 06:58",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6182,7 +6164,7 @@
       "orden_real": 12
     },
     {
-      "num": 4793,
+      "num": 4792,
       "nombre": "WEB_1206_gancho_inmobiliaria_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6190,7 +6172,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Lun 21/12 07:25",
+      "eta_txt": "Termina: Lun 21/12 07:21",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6201,7 +6183,7 @@
       "orden_real": 13
     },
     {
-      "num": 4794,
+      "num": 4793,
       "nombre": "WEB_1206_gancho_inmobiliaria_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6209,7 +6191,7 @@
       "n_esl": 16,
       "generados": 0,
       "horas": 2.0266666666666664,
-      "eta_txt": "Termina: Lun 21/12 09:27",
+      "eta_txt": "Termina: Lun 21/12 09:22",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6220,7 +6202,7 @@
       "orden_real": 14
     },
     {
-      "num": 4795,
+      "num": 4794,
       "nombre": "WEB_1206_gancho_bartender_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6228,7 +6210,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Lun 21/12 09:57",
+      "eta_txt": "Termina: Lun 21/12 09:53",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6239,7 +6221,7 @@
       "orden_real": 15
     },
     {
-      "num": 4796,
+      "num": 4795,
       "nombre": "WEB_1206_gancho_bartender_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6247,7 +6229,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Lun 21/12 11:51",
+      "eta_txt": "Termina: Lun 21/12 11:47",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6258,7 +6240,7 @@
       "orden_real": 16
     },
     {
-      "num": 4797,
+      "num": 4796,
       "nombre": "WEB_1206_gancho_dentista_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6266,7 +6248,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Lun 21/12 12:21",
+      "eta_txt": "Termina: Lun 21/12 12:17",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6277,7 +6259,7 @@
       "orden_real": 17
     },
     {
-      "num": 4798,
+      "num": 4797,
       "nombre": "WEB_1206_gancho_dentista_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6285,7 +6267,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Lun 21/12 14:15",
+      "eta_txt": "Termina: Lun 21/12 14:11",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6296,7 +6278,7 @@
       "orden_real": 18
     },
     {
-      "num": 4799,
+      "num": 4798,
       "nombre": "WEB_1206_gancho_museo_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6304,7 +6286,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Lun 21/12 14:46",
+      "eta_txt": "Termina: Lun 21/12 14:41",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6315,7 +6297,7 @@
       "orden_real": 19
     },
     {
-      "num": 4800,
+      "num": 4799,
       "nombre": "WEB_1206_gancho_museo_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6323,7 +6305,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Lun 21/12 16:40",
+      "eta_txt": "Termina: Lun 21/12 16:35",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6334,7 +6316,7 @@
       "orden_real": 20
     },
     {
-      "num": 4801,
+      "num": 4800,
       "nombre": "WEB_1206_gancho_apuesta_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6342,7 +6324,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Lun 21/12 17:03",
+      "eta_txt": "Termina: Lun 21/12 16:58",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6353,7 +6335,7 @@
       "orden_real": 21
     },
     {
-      "num": 4802,
+      "num": 4801,
       "nombre": "WEB_1206_gancho_apuesta_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6361,7 +6343,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Lun 21/12 18:57",
+      "eta_txt": "Termina: Lun 21/12 18:52",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6372,7 +6354,7 @@
       "orden_real": 22
     },
     {
-      "num": 4803,
+      "num": 4802,
       "nombre": "WEB_1206_gancho_ladrona_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6380,7 +6362,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Lun 21/12 19:19",
+      "eta_txt": "Termina: Lun 21/12 19:15",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6391,7 +6373,7 @@
       "orden_real": 23
     },
     {
-      "num": 4804,
+      "num": 4803,
       "nombre": "WEB_1206_gancho_ladrona_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6399,7 +6381,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Lun 21/12 21:13",
+      "eta_txt": "Termina: Lun 21/12 21:09",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6410,7 +6392,7 @@
       "orden_real": 24
     },
     {
-      "num": 4805,
+      "num": 4804,
       "nombre": "WEB_1206_gancho_karaoke_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6418,7 +6400,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Lun 21/12 21:36",
+      "eta_txt": "Termina: Lun 21/12 21:32",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6429,7 +6411,7 @@
       "orden_real": 25
     },
     {
-      "num": 4806,
+      "num": 4805,
       "nombre": "WEB_1206_gancho_karaoke_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6437,7 +6419,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Lun 21/12 23:30",
+      "eta_txt": "Termina: Lun 21/12 23:26",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6448,7 +6430,7 @@
       "orden_real": 26
     },
     {
-      "num": 4807,
+      "num": 4806,
       "nombre": "WEB_1206_gancho_mecanica_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6456,7 +6438,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Lun 21/12 23:53",
+      "eta_txt": "Termina: Lun 21/12 23:49",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6467,7 +6449,7 @@
       "orden_real": 27
     },
     {
-      "num": 4808,
+      "num": 4807,
       "nombre": "WEB_1206_gancho_mecanica_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6475,7 +6457,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Mar 22/12 01:47",
+      "eta_txt": "Termina: Mar 22/12 01:43",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6486,7 +6468,7 @@
       "orden_real": 28
     },
     {
-      "num": 4809,
+      "num": 4808,
       "nombre": "WEB_1206_gancho_tren_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6494,7 +6476,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mar 22/12 02:10",
+      "eta_txt": "Termina: Mar 22/12 02:05",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6505,7 +6487,7 @@
       "orden_real": 29
     },
     {
-      "num": 4810,
+      "num": 4809,
       "nombre": "WEB_1206_gancho_tren_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6513,7 +6495,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Mar 22/12 04:04",
+      "eta_txt": "Termina: Mar 22/12 03:59",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6524,7 +6506,7 @@
       "orden_real": 30
     },
     {
-      "num": 4811,
+      "num": 4810,
       "nombre": "WEB_1206_gancho_salvavidas_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6532,7 +6514,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mar 22/12 04:27",
+      "eta_txt": "Termina: Mar 22/12 04:22",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6543,7 +6525,7 @@
       "orden_real": 31
     },
     {
-      "num": 4812,
+      "num": 4811,
       "nombre": "WEB_1206_gancho_salvavidas_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6551,7 +6533,7 @@
       "n_esl": 16,
       "generados": 0,
       "horas": 2.0266666666666664,
-      "eta_txt": "Termina: Mar 22/12 06:28",
+      "eta_txt": "Termina: Mar 22/12 06:24",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6562,7 +6544,7 @@
       "orden_real": 32
     },
     {
-      "num": 4813,
+      "num": 4812,
       "nombre": "WEB_1206_gancho_premio_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6570,7 +6552,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mar 22/12 06:51",
+      "eta_txt": "Termina: Mar 22/12 06:47",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6581,7 +6563,7 @@
       "orden_real": 33
     },
     {
-      "num": 4814,
+      "num": 4813,
       "nombre": "WEB_1206_gancho_premio_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6589,7 +6571,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Mar 22/12 08:45",
+      "eta_txt": "Termina: Mar 22/12 08:41",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6600,7 +6582,7 @@
       "orden_real": 34
     },
     {
-      "num": 4815,
+      "num": 4814,
       "nombre": "WEB_1206_gancho_policia_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6608,7 +6590,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mar 22/12 09:08",
+      "eta_txt": "Termina: Mar 22/12 09:03",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6619,7 +6601,7 @@
       "orden_real": 35
     },
     {
-      "num": 4816,
+      "num": 4815,
       "nombre": "WEB_1206_gancho_policia_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6627,7 +6609,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Mar 22/12 11:02",
+      "eta_txt": "Termina: Mar 22/12 10:57",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6638,7 +6620,7 @@
       "orden_real": 36
     },
     {
-      "num": 4817,
+      "num": 4816,
       "nombre": "WEB_1206_gancho_fotografa_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6646,7 +6628,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mar 22/12 11:25",
+      "eta_txt": "Termina: Mar 22/12 11:20",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6657,7 +6639,7 @@
       "orden_real": 37
     },
     {
-      "num": 4818,
+      "num": 4817,
       "nombre": "WEB_1206_gancho_fotografa_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6665,7 +6647,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Mar 22/12 13:19",
+      "eta_txt": "Termina: Mar 22/12 13:14",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6676,7 +6658,7 @@
       "orden_real": 38
     },
     {
-      "num": 4819,
+      "num": 4818,
       "nombre": "WEB_1206_gancho_yoga_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6684,7 +6666,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mar 22/12 13:41",
+      "eta_txt": "Termina: Mar 22/12 13:37",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6695,7 +6677,7 @@
       "orden_real": 39
     },
     {
-      "num": 4820,
+      "num": 4819,
       "nombre": "WEB_1206_gancho_yoga_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6703,7 +6685,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Mar 22/12 15:35",
+      "eta_txt": "Termina: Mar 22/12 15:31",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6714,7 +6696,7 @@
       "orden_real": 40
     },
     {
-      "num": 4821,
+      "num": 4820,
       "nombre": "WEB_1206_gancho_venganza_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6722,7 +6704,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mar 22/12 15:58",
+      "eta_txt": "Termina: Mar 22/12 15:54",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6733,7 +6715,7 @@
       "orden_real": 41
     },
     {
-      "num": 4822,
+      "num": 4821,
       "nombre": "WEB_1206_gancho_venganza_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6741,7 +6723,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Mar 22/12 17:52",
+      "eta_txt": "Termina: Mar 22/12 17:48",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6752,7 +6734,7 @@
       "orden_real": 42
     },
     {
-      "num": 4823,
+      "num": 4822,
       "nombre": "WEB_1206_gancho_biblioteca_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6760,7 +6742,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mar 22/12 18:15",
+      "eta_txt": "Termina: Mar 22/12 18:11",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6771,7 +6753,7 @@
       "orden_real": 43
     },
     {
-      "num": 4824,
+      "num": 4823,
       "nombre": "WEB_1206_gancho_biblioteca_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6779,7 +6761,7 @@
       "n_esl": 16,
       "generados": 0,
       "horas": 2.0266666666666664,
-      "eta_txt": "Termina: Mar 22/12 20:17",
+      "eta_txt": "Termina: Mar 22/12 20:12",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6790,7 +6772,7 @@
       "orden_real": 44
     },
     {
-      "num": 4825,
+      "num": 4824,
       "nombre": "WEB_1206_gancho_vinos_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6798,7 +6780,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mar 22/12 20:39",
+      "eta_txt": "Termina: Mar 22/12 20:35",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6809,7 +6791,7 @@
       "orden_real": 45
     },
     {
-      "num": 4826,
+      "num": 4825,
       "nombre": "WEB_1206_gancho_vinos_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6817,7 +6799,7 @@
       "n_esl": 16,
       "generados": 0,
       "horas": 2.0266666666666664,
-      "eta_txt": "Termina: Mar 22/12 22:41",
+      "eta_txt": "Termina: Mar 22/12 22:37",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6828,7 +6810,7 @@
       "orden_real": 46
     },
     {
-      "num": 4827,
+      "num": 4826,
       "nombre": "WEB_1206_gancho_barbera_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6836,7 +6818,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mar 22/12 23:04",
+      "eta_txt": "Termina: Mar 22/12 22:59",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6847,7 +6829,7 @@
       "orden_real": 47
     },
     {
-      "num": 4828,
+      "num": 4827,
       "nombre": "WEB_1206_gancho_barbera_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6855,7 +6837,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Mié 23/12 00:58",
+      "eta_txt": "Termina: Mié 23/12 00:53",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6866,7 +6848,7 @@
       "orden_real": 48
     },
     {
-      "num": 4829,
+      "num": 4828,
       "nombre": "WEB_1206_gancho_esqui_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6874,7 +6856,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mié 23/12 01:21",
+      "eta_txt": "Termina: Mié 23/12 01:16",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6885,7 +6867,7 @@
       "orden_real": 49
     },
     {
-      "num": 4830,
+      "num": 4829,
       "nombre": "WEB_1206_gancho_esqui_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6893,7 +6875,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Mié 23/12 03:15",
+      "eta_txt": "Termina: Mié 23/12 03:10",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6904,7 +6886,7 @@
       "orden_real": 50
     },
     {
-      "num": 4831,
+      "num": 4830,
       "nombre": "WEB_1206_gancho_cita_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6912,7 +6894,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mié 23/12 03:37",
+      "eta_txt": "Termina: Mié 23/12 03:33",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6923,7 +6905,7 @@
       "orden_real": 51
     },
     {
-      "num": 4832,
+      "num": 4831,
       "nombre": "WEB_1206_gancho_cita_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6931,7 +6913,7 @@
       "n_esl": 16,
       "generados": 0,
       "horas": 2.0266666666666664,
-      "eta_txt": "Termina: Mié 23/12 05:39",
+      "eta_txt": "Termina: Mié 23/12 05:35",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6942,7 +6924,7 @@
       "orden_real": 52
     },
     {
-      "num": 4833,
+      "num": 4832,
       "nombre": "WEB_1206_gancho_ascensor_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6950,7 +6932,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mié 23/12 06:02",
+      "eta_txt": "Termina: Mié 23/12 05:57",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6961,7 +6943,7 @@
       "orden_real": 53
     },
     {
-      "num": 4834,
+      "num": 4833,
       "nombre": "WEB_1206_gancho_ascensor_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -6969,7 +6951,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Mié 23/12 07:56",
+      "eta_txt": "Termina: Mié 23/12 07:51",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6980,7 +6962,7 @@
       "orden_real": 54
     },
     {
-      "num": 4835,
+      "num": 4834,
       "nombre": "WEB_1206_gancho_primera_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -6988,7 +6970,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mié 23/12 08:19",
+      "eta_txt": "Termina: Mié 23/12 08:14",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6999,7 +6981,7 @@
       "orden_real": 55
     },
     {
-      "num": 4836,
+      "num": 4835,
       "nombre": "WEB_1206_gancho_primera_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -7007,7 +6989,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Mié 23/12 10:13",
+      "eta_txt": "Termina: Mié 23/12 10:08",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7018,7 +7000,7 @@
       "orden_real": 56
     },
     {
-      "num": 4837,
+      "num": 4836,
       "nombre": "WEB_1206_gancho_baile_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -7026,7 +7008,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mié 23/12 10:35",
+      "eta_txt": "Termina: Mié 23/12 10:31",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7037,7 +7019,7 @@
       "orden_real": 57
     },
     {
-      "num": 4838,
+      "num": 4837,
       "nombre": "WEB_1206_gancho_baile_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -7045,7 +7027,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Mié 23/12 12:29",
+      "eta_txt": "Termina: Mié 23/12 12:25",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7056,7 +7038,7 @@
       "orden_real": 58
     },
     {
-      "num": 4839,
+      "num": 4838,
       "nombre": "WEB_1206_gancho_camping_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -7064,7 +7046,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mié 23/12 12:52",
+      "eta_txt": "Termina: Mié 23/12 12:48",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7075,7 +7057,7 @@
       "orden_real": 59
     },
     {
-      "num": 4840,
+      "num": 4839,
       "nombre": "WEB_1206_gancho_camping_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -7083,7 +7065,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Mié 23/12 14:46",
+      "eta_txt": "Termina: Mié 23/12 14:42",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7094,7 +7076,7 @@
       "orden_real": 60
     },
     {
-      "num": 4841,
+      "num": 4840,
       "nombre": "WEB_1206_gancho_streamer_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -7102,7 +7084,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mié 23/12 15:09",
+      "eta_txt": "Termina: Mié 23/12 15:05",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7113,7 +7095,7 @@
       "orden_real": 61
     },
     {
-      "num": 4842,
+      "num": 4841,
       "nombre": "WEB_1206_gancho_streamer_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -7121,7 +7103,7 @@
       "n_esl": 15,
       "generados": 0,
       "horas": 1.9,
-      "eta_txt": "Termina: Mié 23/12 17:03",
+      "eta_txt": "Termina: Mié 23/12 16:59",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7132,7 +7114,7 @@
       "orden_real": 62
     },
     {
-      "num": 4843,
+      "num": 4842,
       "nombre": "WEB_1206_gancho_playa_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -7140,7 +7122,7 @@
       "n_esl": 5,
       "generados": 0,
       "horas": 0.6333333333333333,
-      "eta_txt": "Termina: Mié 23/12 17:41",
+      "eta_txt": "Termina: Mié 23/12 17:37",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7151,7 +7133,7 @@
       "orden_real": 63
     },
     {
-      "num": 4844,
+      "num": 4843,
       "nombre": "WEB_1206_gancho_playa_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -7159,7 +7141,7 @@
       "n_esl": 16,
       "generados": 0,
       "horas": 2.0266666666666664,
-      "eta_txt": "Termina: Mié 23/12 19:43",
+      "eta_txt": "Termina: Mié 23/12 19:38",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7170,7 +7152,7 @@
       "orden_real": 64
     },
     {
-      "num": 4845,
+      "num": 4844,
       "nombre": "WEB_1206_gancho_disco_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -7178,7 +7160,7 @@
       "n_esl": 7,
       "generados": 0,
       "horas": 0.8866666666666666,
-      "eta_txt": "Termina: Mié 23/12 20:36",
+      "eta_txt": "Termina: Mié 23/12 20:31",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7189,7 +7171,7 @@
       "orden_real": 65
     },
     {
-      "num": 4846,
+      "num": 4845,
       "nombre": "WEB_1206_gancho_disco_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -7197,7 +7179,7 @@
       "n_esl": 10,
       "generados": 0,
       "horas": 1.2666666666666666,
-      "eta_txt": "Termina: Mié 23/12 21:52",
+      "eta_txt": "Termina: Mié 23/12 21:47",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7208,7 +7190,7 @@
       "orden_real": 66
     },
     {
-      "num": 4918,
+      "num": 4917,
       "nombre": "WEB_1206_depto_vuelta_pieza_e",
       "tipo": "Prueba",
       "serie": "",
@@ -7226,7 +7208,7 @@
       "no_arranca": false
     },
     {
-      "num": 4919,
+      "num": 4918,
       "nombre": "WEB_1206_depto_vuelta_gamer_e",
       "tipo": "Prueba",
       "serie": "",
@@ -7244,7 +7226,7 @@
       "no_arranca": false
     },
     {
-      "num": 4920,
+      "num": 4919,
       "nombre": "WEB_1206_darky_redes3_32_hamaca_receta_nueva_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7262,7 +7244,7 @@
       "no_arranca": false
     },
     {
-      "num": 4921,
+      "num": 4920,
       "nombre": "WEB_1206_darky_redes3_10_control_suelo_e_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7280,7 +7262,7 @@
       "no_arranca": false
     },
     {
-      "num": 4922,
+      "num": 4921,
       "nombre": "WEB_1206_darky_redes4_25_silla_estira_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7298,7 +7280,7 @@
       "no_arranca": false
     },
     {
-      "num": 4923,
+      "num": 4922,
       "nombre": "WEB_1206_darky_redes4_24_cama_gatea_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7316,7 +7298,7 @@
       "no_arranca": false
     },
     {
-      "num": 4924,
+      "num": 4923,
       "nombre": "WEB_1206_darky_redes4_14_estante_alto_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7334,7 +7316,7 @@
       "no_arranca": false
     },
     {
-      "num": 4925,
+      "num": 4924,
       "nombre": "WEB_1206_darky_redes4_09_escalera_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7352,7 +7334,7 @@
       "no_arranca": false
     },
     {
-      "num": 4926,
+      "num": 4925,
       "nombre": "WEB_1206_darky_redes4_04_espejo_empanado_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7370,7 +7352,7 @@
       "no_arranca": false
     },
     {
-      "num": 4927,
+      "num": 4926,
       "nombre": "WEB_1206_darky_redes4_02_oficina_pasillo_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7388,7 +7370,7 @@
       "no_arranca": false
     },
     {
-      "num": 4928,
+      "num": 4927,
       "nombre": "WEB_1206_darky_redes4_15_sentadillas_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7406,7 +7388,7 @@
       "no_arranca": false
     },
     {
-      "num": 4929,
+      "num": 4928,
       "nombre": "WEB_1206_mall8_fila3_frag_8_10_hkj_y_siguiente_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7424,7 +7406,7 @@
       "no_arranca": false
     },
     {
-      "num": 4930,
+      "num": 4929,
       "nombre": "WEB_1206_jin_depto_gemini_v3_frag_23_23_bjv3_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7442,7 +7424,7 @@
       "no_arranca": false
     },
     {
-      "num": 4931,
+      "num": 4930,
       "nombre": "WEB_1206_jin_departamento_pov_v3_frag_12_17_masca_y_mirada_cerca_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7460,7 +7442,7 @@
       "no_arranca": false
     },
     {
-      "num": 4932,
+      "num": 4931,
       "nombre": "WEB_1206_jin_departamento_pov_v3_frag_18_20_hkj_de_lado_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7478,7 +7460,7 @@
       "no_arranca": false
     },
     {
-      "num": 4933,
+      "num": 4932,
       "nombre": "WEB_1206_hipnosis4_show_gozo_frag_6_10_cuerpo_de_darky_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7496,7 +7478,7 @@
       "no_arranca": false
     },
     {
-      "num": 4934,
+      "num": 4933,
       "nombre": "WEB_1206_sitcom16_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7514,7 +7496,7 @@
       "no_arranca": false
     },
     {
-      "num": 4935,
+      "num": 4934,
       "nombre": "WEB_1206_sun6_viernes_reel_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7532,7 +7514,7 @@
       "no_arranca": false
     },
     {
-      "num": 4936,
+      "num": 4935,
       "nombre": "WEB_1206_sun6_martes_noche_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7550,7 +7532,7 @@
       "no_arranca": false
     },
     {
-      "num": 4937,
+      "num": 4936,
       "nombre": "WEB_1206_clausula7_frag_15_19_dos_de_perfil_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7568,7 +7550,7 @@
       "no_arranca": false
     },
     {
-      "num": 4938,
+      "num": 4937,
       "nombre": "WEB_1206_clausula7_frag_2_5_foto_de_cuerpo_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7586,7 +7568,7 @@
       "no_arranca": false
     },
     {
-      "num": 4939,
+      "num": 4938,
       "nombre": "WEB_1206_darky_servicio_matutino_pov2_frag_5_8_bjv3_lengua_y_cama_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7604,7 +7586,7 @@
       "no_arranca": false
     },
     {
-      "num": 4940,
+      "num": 4939,
       "nombre": "WEB_1206_jin_venoso4_frag_3_5_polera_quieta_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7622,7 +7604,7 @@
       "no_arranca": false
     },
     {
-      "num": 4941,
+      "num": 4940,
       "nombre": "WEB_1206_instaa_finger7_notas6_frag_36_38_sin_mano_extra_y_pechos_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7640,7 +7622,7 @@
       "no_arranca": false
     },
     {
-      "num": 4942,
+      "num": 4941,
       "nombre": "WEB_1206_tele7_frag_12_14_cara_mas_cerca_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7658,7 +7640,7 @@
       "no_arranca": false
     },
     {
-      "num": 4943,
+      "num": 4942,
       "nombre": "WEB_1206_auto8_frag_1_3_bjv3_postura_una_vez_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7676,7 +7658,7 @@
       "no_arranca": false
     },
     {
-      "num": 4944,
+      "num": 4943,
       "nombre": "WEB_1206_cena_jin_sun_v10_frag_6_6_se_toca_bien_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7694,7 +7676,7 @@
       "no_arranca": false
     },
     {
-      "num": 4945,
+      "num": 4944,
       "nombre": "WEB_1206_cena_jin_sun_v10_frag_10_11_hkj_y_luz_constante_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7712,7 +7694,7 @@
       "no_arranca": false
     },
     {
-      "num": 4946,
+      "num": 4945,
       "nombre": "WEB_1206_cena_jin_sun_v10_frag_16_16_cara_en_su_regazo_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7730,7 +7712,7 @@
       "no_arranca": false
     },
     {
-      "num": 4947,
+      "num": 4946,
       "nombre": "WEB_1206_jin_darky_psiquico_v5_frag_3_5_uniones_de_la_v3_y_cortes_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7748,7 +7730,7 @@
       "no_arranca": false
     },
     {
-      "num": 4948,
+      "num": 4947,
       "nombre": "WEB_1206_jin_darky_psiquico_v5_frag_11_11_misionero_lora_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7766,7 +7748,7 @@
       "no_arranca": false
     },
     {
-      "num": 4949,
+      "num": 4948,
       "nombre": "WEB_1206_mago17_frag_74_77_camarin_sun_moon_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7784,7 +7766,7 @@
       "no_arranca": false
     },
     {
-      "num": 4950,
+      "num": 4949,
       "nombre": "WEB_1206_secretaria12_frag_10_10_cara_de_lado_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7802,7 +7784,7 @@
       "no_arranca": false
     },
     {
-      "num": 4951,
+      "num": 4950,
       "nombre": "WEB_1206_secretaria12_frag_18_21_chorro_y_sin_primer_plano_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -7820,7 +7802,7 @@
       "no_arranca": false
     },
     {
-      "num": 4952,
+      "num": 4951,
       "nombre": "WEB_1206_contrato_v2h_p2_dos_jin_de_costado",
       "tipo": "Prueba",
       "serie": "",
@@ -7838,7 +7820,7 @@
       "no_arranca": false
     },
     {
-      "num": 4953,
+      "num": 4952,
       "nombre": "WEB_1206_darky_redes7_03_combini_fideos",
       "tipo": "Prueba",
       "serie": "",
@@ -7856,7 +7838,7 @@
       "no_arranca": false
     },
     {
-      "num": 4954,
+      "num": 4953,
       "nombre": "WEB_1206_cris_darky_manoseo5_frag_22_27",
       "tipo": "Prueba",
       "serie": "",
@@ -7874,7 +7856,7 @@
       "no_arranca": false
     },
     {
-      "num": 4955,
+      "num": 4954,
       "nombre": "WEB_1206_cris_darky_manoseo5_frag_10_12",
       "tipo": "Prueba",
       "serie": "",
@@ -7892,7 +7874,7 @@
       "no_arranca": false
     },
     {
-      "num": 4984,
+      "num": 4983,
       "nombre": "WEB_1205_ranma_cap2_ofuro_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -7910,7 +7892,7 @@
       "no_arranca": false
     },
     {
-      "num": 4985,
+      "num": 4984,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_74_75_giro_lento",
       "tipo": "Miniprueba",
       "serie": "",
@@ -7928,7 +7910,7 @@
       "no_arranca": false
     },
     {
-      "num": 4986,
+      "num": 4985,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_66_68_sentada_sin_girar",
       "tipo": "Miniprueba",
       "serie": "",
@@ -7946,7 +7928,7 @@
       "no_arranca": false
     },
     {
-      "num": 4987,
+      "num": 4986,
       "nombre": "WEB_1204_chasquido_metro6_muneca4_frag_45_46_rigida_lora06",
       "tipo": "Miniprueba",
       "serie": "",
@@ -7964,7 +7946,7 @@
       "no_arranca": false
     },
     {
-      "num": 4988,
+      "num": 4987,
       "nombre": "MONTAR_ELEGIR_chasquido_muneca4_1204",
       "tipo": "Montaje",
       "serie": "",
@@ -7982,7 +7964,7 @@
       "no_arranca": false
     },
     {
-      "num": 4989,
+      "num": 4988,
       "nombre": "WEB_1203_aeropuerto10_frag_28_30_frase_del_autor_y_sin_espuma",
       "tipo": "Miniprueba",
       "serie": "",
@@ -8000,7 +7982,7 @@
       "no_arranca": false
     },
     {
-      "num": 4990,
+      "num": 4989,
       "nombre": "WEB_1203_noche_fiesta7_frag_1_2_sin_corte",
       "tipo": "Miniprueba",
       "serie": "",
@@ -8018,7 +8000,7 @@
       "no_arranca": false
     },
     {
-      "num": 4991,
+      "num": 4990,
       "nombre": "WEB_1203_noche_fiesta7_frag_16_17_manos_que_se_mueven",
       "tipo": "Miniprueba",
       "serie": "",
@@ -8036,7 +8018,7 @@
       "no_arranca": false
     },
     {
-      "num": 4992,
+      "num": 4991,
       "nombre": "WEB_1203_plug_joya_chica2_frag_1_1_joya_diminuta",
       "tipo": "Miniprueba",
       "serie": "",
@@ -8054,7 +8036,7 @@
       "no_arranca": false
     },
     {
-      "num": 4993,
+      "num": 4992,
       "nombre": "WEB_1203_plug_joya_chica2_frag_2_2_de_lado_opuestas",
       "tipo": "Miniprueba",
       "serie": "",
@@ -8072,7 +8054,7 @@
       "no_arranca": false
     },
     {
-      "num": 4994,
+      "num": 4993,
       "nombre": "WEB_1203_fembot8_frag_53_54_vaquera_aprobada_y_labios",
       "tipo": "Miniprueba",
       "serie": "",
@@ -8090,7 +8072,7 @@
       "no_arranca": false
     },
     {
-      "num": 4995,
+      "num": 4994,
       "nombre": "WEB_1203_hipnosis3_epilogo2_frag_3_5_chasquido_de_lado_y_bjv3",
       "tipo": "Puntual",
       "serie": "",
@@ -8108,7 +8090,7 @@
       "no_arranca": false
     },
     {
-      "num": 4996,
+      "num": 4995,
       "nombre": "WEB_1202_sun_darky6_frag_1_2_las_dos_hablando",
       "tipo": "Pelicula",
       "serie": "",
@@ -8126,7 +8108,7 @@
       "no_arranca": false
     },
     {
-      "num": 4997,
+      "num": 4996,
       "nombre": "WEB_1202_sun_darky6_frag_15_18_mas_adentro_y_la_punta",
       "tipo": "Pelicula",
       "serie": "",
@@ -8144,7 +8126,7 @@
       "no_arranca": false
     },
     {
-      "num": 4998,
+      "num": 4997,
       "nombre": "WEB_1202_rockstar11_frag_17_19_perrito_y_sun_derecha",
       "tipo": "Pelicula",
       "serie": "",
@@ -8162,7 +8144,7 @@
       "no_arranca": false
     },
     {
-      "num": 4999,
+      "num": 4998,
       "nombre": "WEB_1202_pillada_entra_frag_2_4_entra_y_corte",
       "tipo": "Puntual",
       "serie": "",
@@ -8180,7 +8162,7 @@
       "no_arranca": false
     },
     {
-      "num": 5000,
+      "num": 4999,
       "nombre": "WEB_1202_mago16_frag_65_67_butaca_vacia",
       "tipo": "Miniprueba",
       "serie": "",
@@ -8198,7 +8180,7 @@
       "no_arranca": false
     },
     {
-      "num": 5001,
+      "num": 5000,
       "nombre": "WEB_1202_mago16_frag_42_43_chorro_real_y_turbio",
       "tipo": "Miniprueba",
       "serie": "",
@@ -8216,7 +8198,7 @@
       "no_arranca": false
     },
     {
-      "num": 5002,
+      "num": 5001,
       "nombre": "WEB_1202_mago16_frag_38_39_pene_con_plora",
       "tipo": "Miniprueba",
       "serie": "",
@@ -8234,7 +8216,7 @@
       "no_arranca": false
     },
     {
-      "num": 5003,
+      "num": 5002,
       "nombre": "WEB_1202_mago16_frag_14_15_cinta_entera_fuera",
       "tipo": "Miniprueba",
       "serie": "",
@@ -8252,7 +8234,7 @@
       "no_arranca": false
     },
     {
-      "num": 5004,
+      "num": 5003,
       "nombre": "WEB_1202_baile_ffiv_f3",
       "tipo": "Prueba",
       "serie": "",
@@ -8270,7 +8252,7 @@
       "no_arranca": false
     },
     {
-      "num": 5005,
+      "num": 5004,
       "nombre": "MONTAR_1202_h3image_elegidos",
       "tipo": "Prueba",
       "serie": "",
@@ -8288,7 +8270,7 @@
       "no_arranca": false
     },
     {
-      "num": 5006,
+      "num": 5005,
       "nombre": "WEB_1202_civitai_tiempo_a_v1",
       "tipo": "Prueba",
       "serie": "",
@@ -8306,7 +8288,7 @@
       "no_arranca": false
     },
     {
-      "num": 5007,
+      "num": 5006,
       "nombre": "WEB_1202_civitai_tiempo_b_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -8324,7 +8306,7 @@
       "no_arranca": false
     },
     {
-      "num": 5008,
+      "num": 5007,
       "nombre": "WEB_1201_hipnosis4_show_gozo_frag_22_25_gozo_y_hasta_la_base",
       "tipo": "Puntual",
       "serie": "",
@@ -8342,7 +8324,7 @@
       "no_arranca": false
     },
     {
-      "num": 5009,
+      "num": 5008,
       "nombre": "WEB_1201_aeropuerto9_hitachi_c3_frag_40_42_hitachi_05_en_el_3",
       "tipo": "Miniprueba",
       "serie": "",
@@ -8360,7 +8342,7 @@
       "no_arranca": false
     },
     {
-      "num": 5010,
+      "num": 5009,
       "nombre": "WEB_1201_i2v_salirdelt_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -8378,7 +8360,7 @@
       "no_arranca": false
     },
     {
-      "num": 5011,
+      "num": 5010,
       "nombre": "WEB_1201_plug_anatomia_b_pussy4nus",
       "tipo": "Prueba",
       "serie": "",
@@ -8396,7 +8378,7 @@
       "no_arranca": false
     },
     {
-      "num": 5012,
+      "num": 5011,
       "nombre": "WEB_1201_plug_anatomia_c_vagina_1",
       "tipo": "Prueba",
       "serie": "",
@@ -8414,7 +8396,7 @@
       "no_arranca": false
     },
     {
-      "num": 5013,
+      "num": 5012,
       "nombre": "WEB_1201_plug_anatomia_e_ano_descrito",
       "tipo": "Prueba",
       "serie": "",
@@ -8432,7 +8414,7 @@
       "no_arranca": false
     },
     {
-      "num": 5014,
+      "num": 5013,
       "nombre": "WEB_1201_plug_anatomia_d_hmpussy_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -8450,7 +8432,7 @@
       "no_arranca": false
     },
     {
-      "num": 5015,
+      "num": 5014,
       "nombre": "WEB_1201_plug_anatomia_f_pussy4nus_y_ano",
       "tipo": "Prueba",
       "serie": "",
@@ -8468,7 +8450,7 @@
       "no_arranca": false
     },
     {
-      "num": 5016,
+      "num": 5015,
       "nombre": "WEB_1130_pijamada_cuatro_p1",
       "tipo": "Pelicula",
       "serie": "",
@@ -8486,7 +8468,7 @@
       "seccion": "prueba"
     },
     {
-      "num": 5017,
+      "num": 5016,
       "nombre": "WEB_1130_pijamada_cuatro_p2",
       "tipo": "Pelicula",
       "serie": "",
@@ -8504,7 +8486,7 @@
       "seccion": "prueba"
     },
     {
-      "num": 5018,
+      "num": 5017,
       "nombre": "WEB_1130_pijamada_cuatro_p3",
       "tipo": "Pelicula",
       "serie": "",
@@ -8522,7 +8504,7 @@
       "seccion": "prueba"
     },
     {
-      "num": 5019,
+      "num": 5018,
       "nombre": "WEB_1130_pijamada_cuatro_p4",
       "tipo": "Pelicula",
       "serie": "",
@@ -8540,7 +8522,7 @@
       "seccion": "prueba"
     },
     {
-      "num": 5020,
+      "num": 5019,
       "nombre": "WEB_1130_pijamada_cuatro_p5",
       "tipo": "Pelicula",
       "serie": "",
@@ -8558,7 +8540,7 @@
       "seccion": "prueba"
     },
     {
-      "num": 5021,
+      "num": 5020,
       "nombre": "WEB_1130_pijamada_cuatro_p6",
       "tipo": "Pelicula",
       "serie": "",
@@ -8576,7 +8558,7 @@
       "seccion": "prueba"
     },
     {
-      "num": 5022,
+      "num": 5021,
       "nombre": "WEB_1130_pijamada_cuatro_p7",
       "tipo": "Pelicula",
       "serie": "",
@@ -8594,7 +8576,7 @@
       "seccion": "prueba"
     },
     {
-      "num": 5023,
+      "num": 5022,
       "nombre": "WEB_1130_pijamada_cuatro_p8",
       "tipo": "Pelicula",
       "serie": "",
@@ -8612,7 +8594,7 @@
       "seccion": "prueba"
     },
     {
-      "num": 5024,
+      "num": 5023,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_70_72_hombres_con_camisa",
       "tipo": "Miniprueba",
       "serie": "",
@@ -8630,7 +8612,7 @@
       "no_arranca": false
     },
     {
-      "num": 5025,
+      "num": 5024,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_56_58_guardia_pantalones_y_nalgas",
       "tipo": "Miniprueba",
       "serie": "",
@@ -8648,7 +8630,7 @@
       "no_arranca": false
     },
     {
-      "num": 5026,
+      "num": 5025,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_42_45_anden_conversan_y_mano",
       "tipo": "Miniprueba",
       "serie": "",
@@ -8666,7 +8648,7 @@
       "no_arranca": false
     },
     {
-      "num": 5027,
+      "num": 5026,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_61_61_solos_se_tocan",
       "tipo": "Miniprueba",
       "serie": "",
@@ -8684,7 +8666,7 @@
       "no_arranca": false
     },
     {
-      "num": 5028,
+      "num": 5027,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_19_22_congelar_v2_sin_ruido",
       "tipo": "Miniprueba",
       "serie": "",
@@ -8702,7 +8684,7 @@
       "no_arranca": false
     },
     {
-      "num": 5029,
+      "num": 5028,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_86_86_bjv3_con_escote",
       "tipo": "Miniprueba",
       "serie": "",
@@ -8720,7 +8702,7 @@
       "no_arranca": false
     },
     {
-      "num": 5030,
+      "num": 5029,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_59_64_sin_foto_de_cara_en_el_60",
       "tipo": "Miniprueba",
       "serie": "",
@@ -8738,7 +8720,7 @@
       "no_arranca": false
     },
     {
-      "num": 5031,
+      "num": 5030,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_34_38_atadura_aprobada_y_bola_chica",
       "tipo": "Miniprueba",
       "serie": "",
@@ -8756,7 +8738,7 @@
       "no_arranca": false
     },
     {
-      "num": 5032,
+      "num": 5031,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_25_25_encaje_negro_debajo",
       "tipo": "Miniprueba",
       "serie": "",
@@ -8774,7 +8756,7 @@
       "no_arranca": false
     },
     {
-      "num": 5033,
+      "num": 5032,
       "nombre": "WEB_1128_230508_i2v_i2vpluganali_v3",
       "tipo": "Prueba",
       "serie": "",
@@ -8792,7 +8774,7 @@
       "no_arranca": false
     },
     {
-      "num": 5034,
+      "num": 5033,
       "nombre": "WEB_1128_230507_i2v_i2vcumfacial_v3",
       "tipo": "Prueba",
       "serie": "",
@@ -8810,7 +8792,7 @@
       "no_arranca": false
     },
     {
-      "num": 5035,
+      "num": 5034,
       "nombre": "WEB_1128_230506_i2v_i2vgemidoscr_v3",
       "tipo": "Prueba",
       "serie": "",
@@ -8828,7 +8810,7 @@
       "no_arranca": false
     },
     {
-      "num": 5036,
+      "num": 5035,
       "nombre": "WEB_1125_darky_redes3_17_bloqueador_b_c_d",
       "tipo": "Puntual",
       "serie": "",
@@ -8846,7 +8828,7 @@
       "no_arranca": false
     },
     {
-      "num": 5037,
+      "num": 5036,
       "nombre": "MONTAR_1206_gancho_redes",
       "tipo": "Prueba",
       "serie": "",
@@ -8854,7 +8836,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.16666666666666666,
-      "eta_txt": "Termina: Mié 23/12 22:02",
+      "eta_txt": "Termina: Mié 23/12 21:57",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
