@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-22 15:51:13",
+  "timestamp": "2026-12-22 15:58:48",
   "corriendo": {
     "nombre": "WEB_1128_chasquido_metro6_notas_frag_66_68_sentada_sin_girar_n02",
     "hora": "15:29",
     "eslabon_actual": 3,
     "eslabon_total": 3,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 3,
       "tot_esl": 3,
-      "elapsed": 171,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 60,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 85,
-    "pendientes_clips": 140,
+    "pendientes_clips": 139,
     "hechos7_trabajos": 393,
     "hechos7_clips": 805,
     "hechos7_horas": 120.79999999999998,
-    "eslabones_hechos": 13634,
+    "eslabones_hechos": 13635,
     "eslabones_totales": 13783,
-    "horas_hechas": 1797.9816666667775,
-    "horas_restantes": 17.933333333333334,
+    "horas_hechas": 1798.108333333444,
+    "horas_restantes": 17.80666666666667,
     "fecha_fin_estimada": "Mié 23/12 09:47"
   },
   "items": [
@@ -4664,7 +4664,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 3,
-      "generados": 2,
+      "generados": 3,
       "horas": 0.37999999999999995,
       "eta_txt": "Termina: Mar 22/12 15:58",
       "es_activa": true,
