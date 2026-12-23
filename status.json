@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-23 11:15:15",
+  "timestamp": "2026-12-23 11:22:54",
   "corriendo": {
     "nombre": "WEB_1223_lo_invertida_busto",
-    "hora": "11:14",
+    "hora": "?",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
+    "horas_rest": 0.0,
     "suelto": true,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 68,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 0,
+      "paso_num": 6,
+      "paso_str": "Terminando: montaje y entrega",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 103,
-    "pendientes_clips": 162,
+    "pendientes_clips": 161,
     "hechos7_trabajos": 395,
     "hechos7_clips": 851,
     "hechos7_horas": 119.14333333333332,
-    "eslabones_hechos": 13735,
+    "eslabones_hechos": 13736,
     "eslabones_totales": 13903,
-    "horas_hechas": 1812.341666666778,
-    "horas_restantes": 20.803333333333335,
+    "horas_hechas": 1812.468333333445,
+    "horas_restantes": 20.676666666666666,
     "fecha_fin_estimada": "Jue 24/12 08:03"
   },
   "items": [
@@ -4574,7 +4574,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Mié 23/12 11:22",
       "es_activa": true,
