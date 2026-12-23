@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-23 00:14:55",
+  "timestamp": "2026-12-23 00:16:06",
   "corriendo": {
-    "nombre": "WEB_1221_lo_dedos_con",
-    "hora": "00:06",
-    "eslabon_actual": 1,
-    "eslabon_total": 1,
-    "horas_rest": 0.0,
+    "nombre": "SIN_ZIGMA_caminata_v29_pasada",
+    "hora": "00:15",
+    "eslabon_actual": 0,
+    "eslabon_total": null,
+    "horas_rest": 0.0978965236111111,
     "suelto": false,
     "clip_info": {
-      "num_esl": 1,
-      "tot_esl": 1,
-      "elapsed": 3,
-      "paso_num": 6,
-      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
-      "pct": 1.0,
+      "num_esl": null,
+      "tot_esl": null,
+      "elapsed": 5,
+      "paso_num": 1,
+      "paso_str": "Esperando hueco de GPU",
+      "pct": 0.05,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
-    "pendientes_trabajos": 65,
+    "pendientes_trabajos": 64,
     "pendientes_clips": 102,
-    "hechos7_trabajos": 398,
-    "hechos7_clips": 829,
-    "hechos7_horas": 120.38999999999999,
+    "hechos7_trabajos": 399,
+    "hechos7_clips": 830,
+    "hechos7_horas": 120.51666666666665,
     "eslabones_hechos": 13675,
     "eslabones_totales": 13783,
     "horas_hechas": 1804.1250000001107,
-    "horas_restantes": 13.236666666666666,
+    "horas_restantes": 13.217896523611111,
     "fecha_fin_estimada": "Mié 23/12 13:29"
   },
   "items": [
@@ -4271,7 +4271,7 @@
       "generados": 0,
       "horas": 0.11666666666666667,
       "eta_txt": "Termina: Mié 23/12 00:21",
-      "es_activa": false,
+      "es_activa": true,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
@@ -4794,15 +4794,14 @@
       "n_esl": 1,
       "generados": 1,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Mié 23/12 00:24",
-      "es_activa": true,
-      "es_hecha": false,
+      "eta_txt": "Terminó: Mié 23/12 00:15",
+      "es_activa": false,
+      "es_hecha": true,
       "es_fallo": false,
-      "es_reintento": null,
+      "es_reintento": false,
       "nombre_bonito": "Lo dedos con",
-      "no_arranca": false,
-      "seccion": "prioridad",
-      "orden_real": 3
+      "fin_ts": "2026-12-23 00:15",
+      "no_arranca": false
     },
     {
       "num": 2879,
@@ -4821,7 +4820,7 @@
       "nombre_bonito": "Lo dedos sin",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 4
+      "orden_real": 3
     },
     {
       "num": 2880,
@@ -4840,7 +4839,7 @@
       "nombre_bonito": "Lo gemidos con",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 5
+      "orden_real": 4
     },
     {
       "num": 2881,
@@ -4859,7 +4858,7 @@
       "nombre_bonito": "Lo gemidos sin",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 6
+      "orden_real": 5
     },
     {
       "num": 2882,
@@ -4878,7 +4877,7 @@
       "nombre_bonito": "Lo callada con",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 7
+      "orden_real": 6
     },
     {
       "num": 2883,
@@ -4897,7 +4896,7 @@
       "nombre_bonito": "Lo callada sin",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 8
+      "orden_real": 7
     },
     {
       "num": 2884,
@@ -4916,7 +4915,7 @@
       "nombre_bonito": "Lo caranat con",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 9
+      "orden_real": 8
     },
     {
       "num": 2885,
@@ -4935,7 +4934,7 @@
       "nombre_bonito": "Lo caranat sin",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 10
+      "orden_real": 9
     },
     {
       "num": 2886,
@@ -4954,7 +4953,7 @@
       "nombre_bonito": "Lo beso con",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 11
+      "orden_real": 10
     },
     {
       "num": 2887,
@@ -4973,7 +4972,7 @@
       "nombre_bonito": "Lo beso sin",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 12
+      "orden_real": 11
     },
     {
       "num": 2888,
@@ -4992,7 +4991,7 @@
       "nombre_bonito": "Lo besopov con",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 13
+      "orden_real": 12
     },
     {
       "num": 2889,
@@ -5011,7 +5010,7 @@
       "nombre_bonito": "Lo besopov sin",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 14
+      "orden_real": 13
     },
     {
       "num": 2890,
@@ -5030,7 +5029,7 @@
       "nombre_bonito": "Lo bajapant con",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 15
+      "orden_real": 14
     },
     {
       "num": 2891,
@@ -5049,7 +5048,7 @@
       "nombre_bonito": "Lo bajapant sin",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 16
+      "orden_real": 15
     },
     {
       "num": 2892,
@@ -5068,7 +5067,7 @@
       "nombre_bonito": "Lo instapic con",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 17
+      "orden_real": 16
     },
     {
       "num": 2893,
@@ -5087,7 +5086,7 @@
       "nombre_bonito": "Lo instapic sin",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 18
+      "orden_real": 17
     },
     {
       "num": 2894,
@@ -5106,7 +5105,7 @@
       "nombre_bonito": "Lo luxts con",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 19
+      "orden_real": 18
     },
     {
       "num": 2895,
@@ -5125,7 +5124,7 @@
       "nombre_bonito": "Lo luxts sin",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 20
+      "orden_real": 19
     },
     {
       "num": 2896,
@@ -5144,7 +5143,7 @@
       "nombre_bonito": "Montaje: Loras b",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 21
+      "orden_real": 20
     },
     {
       "num": 2897,
@@ -5163,7 +5162,7 @@
       "nombre_bonito": "Pelea favorita aonuk darky (parte 1)",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 22
+      "orden_real": 21
     },
     {
       "num": 2898,
@@ -5182,7 +5181,7 @@
       "nombre_bonito": "Pelea favorita aonuk darky (parte 2)",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 23
+      "orden_real": 22
     },
     {
       "num": 2899,
@@ -5201,7 +5200,7 @@
       "nombre_bonito": "Pelea favorita aonuk darky (parte 3)",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 24
+      "orden_real": 23
     },
     {
       "num": 2900,
@@ -5220,7 +5219,7 @@
       "nombre_bonito": "Pelea favorita aonuk darky (parte 4)",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 25
+      "orden_real": 24
     },
     {
       "num": 2901,
@@ -5239,7 +5238,7 @@
       "nombre_bonito": "Pelea favorita aonuk darky (parte 5)",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 26
+      "orden_real": 25
     },
     {
       "num": 2902,
@@ -5258,7 +5257,7 @@
       "nombre_bonito": "Pelea favorita aonuk darky (parte 6)",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 27
+      "orden_real": 26
     },
     {
       "num": 2903,
@@ -5277,7 +5276,7 @@
       "nombre_bonito": "Pelea favorita aonuk darky (parte 7)",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 28
+      "orden_real": 27
     },
     {
       "num": 2904,
@@ -5296,7 +5295,7 @@
       "nombre_bonito": "Pelea favorita aonuk darky (parte 8)",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 29
+      "orden_real": 28
     },
     {
       "num": 2905,
@@ -5369,7 +5368,7 @@
       "nombre_bonito": "Darky redes3 17 bloqueador b c d e",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 30
+      "orden_real": 29
     },
     {
       "num": 2909,
@@ -5388,7 +5387,7 @@
       "nombre_bonito": "230508 i2v i2vpluganali v4",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 31
+      "orden_real": 30
     },
     {
       "num": 2910,
@@ -5407,7 +5406,7 @@
       "nombre_bonito": "230506 i2v i2vgemidoscr v4",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 32
+      "orden_real": 31
     },
     {
       "num": 2911,
@@ -5426,7 +5425,7 @@
       "nombre_bonito": "Baile ffiv f4",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 33
+      "orden_real": 32
     },
     {
       "num": 2912,
@@ -5445,7 +5444,7 @@
       "nombre_bonito": "Sitcom17 toma1",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 34
+      "orden_real": 33
     },
     {
       "num": 2913,
@@ -5464,7 +5463,7 @@
       "nombre_bonito": "Sitcom17 toma2",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 35
+      "orden_real": 34
     },
     {
       "num": 2914,
@@ -5483,7 +5482,7 @@
       "nombre_bonito": "Sitcom17 toma3",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 36
+      "orden_real": 35
     },
     {
       "num": 2915,
@@ -5502,7 +5501,7 @@
       "nombre_bonito": "Sitcom17 toma4",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 37
+      "orden_real": 36
     },
     {
       "num": 2916,
@@ -5521,7 +5520,7 @@
       "nombre_bonito": "Sitcom17 toma5",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 38
+      "orden_real": 37
     },
     {
       "num": 2917,
@@ -5540,7 +5539,7 @@
       "nombre_bonito": "Sitcom17 toma6",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 39
+      "orden_real": 38
     },
     {
       "num": 2918,
@@ -5559,7 +5558,7 @@
       "nombre_bonito": "Montaje: Sitcom17",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 40
+      "orden_real": 39
     },
     {
       "num": 2919,
@@ -5578,7 +5577,7 @@
       "nombre_bonito": "Clausula8 toma1",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 41
+      "orden_real": 40
     },
     {
       "num": 2920,
@@ -5597,7 +5596,7 @@
       "nombre_bonito": "Clausula8 toma2",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 42
+      "orden_real": 41
     },
     {
       "num": 2921,
@@ -5616,7 +5615,7 @@
       "nombre_bonito": "Clausula8 toma3",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 43
+      "orden_real": 42
     },
     {
       "num": 2922,
@@ -5635,7 +5634,7 @@
       "nombre_bonito": "Clausula8 toma4",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 44
+      "orden_real": 43
     },
     {
       "num": 2923,
@@ -5654,7 +5653,7 @@
       "nombre_bonito": "Clausula8 toma5",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 45
+      "orden_real": 44
     },
     {
       "num": 2924,
@@ -5673,7 +5672,7 @@
       "nombre_bonito": "Montaje: Clausula8",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 46
+      "orden_real": 45
     },
     {
       "num": 2925,
@@ -5692,7 +5691,7 @@
       "nombre_bonito": "Clausula8b toma1",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 47
+      "orden_real": 46
     },
     {
       "num": 2926,
@@ -5711,7 +5710,7 @@
       "nombre_bonito": "Clausula8b toma2",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 48
+      "orden_real": 47
     },
     {
       "num": 2927,
@@ -5730,7 +5729,7 @@
       "nombre_bonito": "Clausula8b toma3",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 49
+      "orden_real": 48
     },
     {
       "num": 2928,
@@ -5749,7 +5748,7 @@
       "nombre_bonito": "Clausula8b toma4",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 50
+      "orden_real": 49
     },
     {
       "num": 2929,
@@ -5768,7 +5767,7 @@
       "nombre_bonito": "Clausula8b toma5",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 51
+      "orden_real": 50
     },
     {
       "num": 2930,
@@ -5787,7 +5786,7 @@
       "nombre_bonito": "Montaje: Clausula8b",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 52
+      "orden_real": 51
     },
     {
       "num": 2931,
@@ -6328,7 +6327,7 @@
       "nombre_bonito": "Jin crece limites2 (parte 1)",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 53
+      "orden_real": 52
     },
     {
       "num": 2961,
@@ -6347,7 +6346,7 @@
       "nombre_bonito": "Jin crece limites2 (parte 2)",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 54
+      "orden_real": 53
     },
     {
       "num": 2962,
@@ -6366,7 +6365,7 @@
       "nombre_bonito": "Fotoi2v mm cuatro2",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 55
+      "orden_real": 54
     },
     {
       "num": 2963,
@@ -6385,7 +6384,7 @@
       "nombre_bonito": "Provocadora v5 polera grande",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 56
+      "orden_real": 55
     },
     {
       "num": 2964,
@@ -6404,7 +6403,7 @@
       "nombre_bonito": "Provocadora v5 de lado",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 57
+      "orden_real": 56
     },
     {
       "num": 4972,
@@ -8097,7 +8096,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 1)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 58
+      "orden_real": 57
     },
     {
       "num": 5168,
@@ -8116,7 +8115,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 2)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 59
+      "orden_real": 58
     },
     {
       "num": 5169,
@@ -8135,7 +8134,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 3)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 60
+      "orden_real": 59
     },
     {
       "num": 5170,
@@ -8154,7 +8153,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 4)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 61
+      "orden_real": 60
     },
     {
       "num": 5171,
@@ -8173,7 +8172,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 5)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 62
+      "orden_real": 61
     },
     {
       "num": 5172,
@@ -8192,7 +8191,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 6)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 63
+      "orden_real": 62
     },
     {
       "num": 5173,
@@ -8211,7 +8210,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 7)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 64
+      "orden_real": 63
     },
     {
       "num": 5174,
@@ -8230,7 +8229,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 8)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 65
+      "orden_real": 64
     },
     {
       "num": 5175,
