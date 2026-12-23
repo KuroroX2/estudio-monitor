@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-23 01:19:21",
+  "timestamp": "2026-12-23 01:26:48",
   "corriendo": {
     "nombre": "WEB_1206_cena_jin_sun_v10_frag_10_11_hkj_y_luz_constante_n05a",
     "hora": "01:08",
     "eslabon_actual": 2,
     "eslabon_total": 2,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 2,
       "tot_esl": 2,
-      "elapsed": 117,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 12,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 106,
-    "pendientes_clips": 177,
+    "pendientes_clips": 176,
     "hechos7_trabajos": 399,
     "hechos7_clips": 831,
     "hechos7_horas": 120.15999999999998,
-    "eslabones_hechos": 13677,
+    "eslabones_hechos": 13678,
     "eslabones_totales": 13860,
-    "horas_hechas": 1804.5450000001106,
-    "horas_restantes": 22.67,
+    "horas_hechas": 1804.6716666667771,
+    "horas_restantes": 22.543333333333333,
     "fecha_fin_estimada": "Mié 23/12 23:59"
   },
   "items": [
@@ -4772,7 +4772,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 2,
-      "generados": 1,
+      "generados": 2,
       "horas": 0.2533333333333333,
       "eta_txt": "Termina: Mié 23/12 01:26",
       "es_activa": true,
