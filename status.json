@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-25 19:25:08",
+  "timestamp": "2026-12-25 19:32:44",
   "corriendo": {
     "nombre": "WEB_1225_junta_asado_p11",
     "hora": "19:24",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 15,
-      "paso_num": 1,
-      "paso_str": "Cargando modelos en VRAM (~40s)",
-      "pct": 0.1,
+      "elapsed": 11,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 44,
-    "pendientes_clips": 61,
+    "pendientes_clips": 60,
     "hechos7_trabajos": 393,
     "hechos7_clips": 886,
     "hechos7_horas": 114.46,
-    "eslabones_hechos": 14039,
+    "eslabones_hechos": 14040,
     "eslabones_totales": 14100,
-    "horas_hechas": 1851.2150000001175,
-    "horas_restantes": 7.826666666666667,
+    "horas_hechas": 1851.341666666784,
+    "horas_restantes": 7.7,
     "fecha_fin_estimada": "Sáb 26/12 03:14"
   },
   "items": [
@@ -218,7 +218,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Vie 25/12 19:32",
       "es_activa": true,
