@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-24 23:25:01",
+  "timestamp": "2026-12-24 23:32:36",
   "corriendo": {
     "nombre": "WEB_1203_hipnosis3_epilogo2_frag_3_5_chasquido_de_lado_y_bjv3_n02",
     "hora": "23:02",
     "eslabon_actual": 3,
     "eslabon_total": 3,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 3,
       "tot_esl": 3,
-      "elapsed": 194,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 12,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 32,
-    "pendientes_clips": 37,
+    "pendientes_clips": 36,
     "hechos7_trabajos": 381,
     "hechos7_clips": 895,
     "hechos7_horas": 116.78333333333332,
-    "eslabones_hechos": 13956,
+    "eslabones_hechos": 13957,
     "eslabones_totales": 13993,
-    "horas_hechas": 1840.6516666667835,
-    "horas_restantes": 4.72,
+    "horas_hechas": 1840.7783333334503,
+    "horas_restantes": 4.593333333333334,
     "fecha_fin_estimada": "Vie 25/12 04:08"
   },
   "items": [
@@ -7314,7 +7314,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 3,
-      "generados": 2,
+      "generados": 3,
       "horas": 0.37999999999999995,
       "eta_txt": "Termina: Jue 24/12 23:32",
       "es_activa": true,
