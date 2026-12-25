@@ -1,34 +1,34 @@
 {
-  "timestamp": "2026-12-25 00:46:13",
+  "timestamp": "2026-12-25 00:47:31",
   "corriendo": {
-    "nombre": "WEB_1128_chasquido_metro6_notas_frag_25_25_encaje_negro_debajo_n02",
-    "hora": "00:37",
+    "nombre": "WEB_1203_noche_fiesta7_frag_16_17_manos_que_se_mueven_n02",
+    "hora": "00:47",
     "eslabon_actual": 1,
-    "eslabon_total": 1,
-    "horas_rest": 0.0,
-    "suelto": false,
+    "eslabon_total": 2,
+    "horas_rest": 0.2533333333333333,
+    "suelto": true,
     "clip_info": {
       "num_esl": 1,
-      "tot_esl": 1,
-      "elapsed": 23,
-      "paso_num": 6,
-      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
-      "pct": 1.0,
+      "tot_esl": 2,
+      "elapsed": 31,
+      "paso_num": 1,
+      "paso_str": "Cargando modelos en VRAM (~40s)",
+      "pct": 0.1,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
-    "pendientes_trabajos": 28,
+    "pendientes_trabajos": 27,
     "pendientes_clips": 29,
-    "hechos7_trabajos": 382,
-    "hechos7_clips": 898,
-    "hechos7_horas": 117.16333333333333,
+    "hechos7_trabajos": 383,
+    "hechos7_clips": 899,
+    "hechos7_horas": 117.28999999999999,
     "eslabones_hechos": 13964,
     "eslabones_totales": 13993,
     "horas_hechas": 1841.6650000001173,
     "horas_restantes": 3.7066666666666666,
-    "fecha_fin_estimada": "Vie 25/12 04:28"
+    "fecha_fin_estimada": "Vie 25/12 04:29"
   },
   "items": [
     {
@@ -6034,7 +6034,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 01:54",
+      "eta_txt": "Termina: Vie 25/12 01:55",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6042,7 +6042,7 @@
       "nombre_bonito": "Fotoi2v mm cuatro2",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 7
+      "orden_real": 6
     },
     {
       "num": 3052,
@@ -6053,7 +6053,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 02:02",
+      "eta_txt": "Termina: Vie 25/12 02:03",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6061,7 +6061,7 @@
       "nombre_bonito": "Provocadora v5 polera grande",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 8
+      "orden_real": 7
     },
     {
       "num": 3053,
@@ -6072,7 +6072,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 02:09",
+      "eta_txt": "Termina: Vie 25/12 02:11",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6080,7 +6080,7 @@
       "nombre_bonito": "Provocadora v5 de lado",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 9
+      "orden_real": 8
     },
     {
       "num": 3054,
@@ -6091,7 +6091,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 02:17",
+      "eta_txt": "Termina: Vie 25/12 02:18",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6099,7 +6099,7 @@
       "nombre_bonito": "Lo arcada2 con",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 10
+      "orden_real": 9
     },
     {
       "num": 3055,
@@ -6110,7 +6110,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 02:25",
+      "eta_txt": "Termina: Vie 25/12 02:26",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6118,7 +6118,7 @@
       "nombre_bonito": "Lo arcada2 sin",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 11
+      "orden_real": 10
     },
     {
       "num": 3056,
@@ -6129,7 +6129,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 02:32",
+      "eta_txt": "Termina: Vie 25/12 02:33",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6137,7 +6137,7 @@
       "nombre_bonito": "Lo bjface2 con",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 12
+      "orden_real": 11
     },
     {
       "num": 3057,
@@ -6148,7 +6148,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 02:40",
+      "eta_txt": "Termina: Vie 25/12 02:41",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6156,7 +6156,7 @@
       "nombre_bonito": "Lo bjface2 sin",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 13
+      "orden_real": 12
     },
     {
       "num": 3058,
@@ -6167,7 +6167,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 02:47",
+      "eta_txt": "Termina: Vie 25/12 02:49",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6175,7 +6175,7 @@
       "nombre_bonito": "Lo cumpov2 con",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 14
+      "orden_real": 13
     },
     {
       "num": 3059,
@@ -6186,7 +6186,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 02:55",
+      "eta_txt": "Termina: Vie 25/12 02:56",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6194,7 +6194,7 @@
       "nombre_bonito": "Lo cumpov2 sin",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 15
+      "orden_real": 14
     },
     {
       "num": 3060,
@@ -6205,7 +6205,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 03:03",
+      "eta_txt": "Termina: Vie 25/12 03:04",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6213,7 +6213,7 @@
       "nombre_bonito": "Lo bjsonido2 con",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 16
+      "orden_real": 15
     },
     {
       "num": 3061,
@@ -6224,7 +6224,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 03:10",
+      "eta_txt": "Termina: Vie 25/12 03:11",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6232,7 +6232,7 @@
       "nombre_bonito": "Lo bjsonido2 sin",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 17
+      "orden_real": 16
     },
     {
       "num": 3062,
@@ -6243,7 +6243,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 03:18",
+      "eta_txt": "Termina: Vie 25/12 03:19",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6251,7 +6251,7 @@
       "nombre_bonito": "Lo facefuck2 con",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 18
+      "orden_real": 17
     },
     {
       "num": 3063,
@@ -6262,7 +6262,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 03:25",
+      "eta_txt": "Termina: Vie 25/12 03:27",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6270,7 +6270,7 @@
       "nombre_bonito": "Lo facefuck2 sin",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 19
+      "orden_real": 18
     },
     {
       "num": 3064,
@@ -6281,7 +6281,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.03333333333333333,
-      "eta_txt": "Termina: Vie 25/12 03:27",
+      "eta_txt": "Termina: Vie 25/12 03:29",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6289,7 +6289,7 @@
       "nombre_bonito": "Montaje: Loras civitai 1221 v2",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 20
+      "orden_real": 19
     },
     {
       "num": 5078,
@@ -6876,7 +6876,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 03:35",
+      "eta_txt": "Termina: Vie 25/12 03:36",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6884,7 +6884,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 1)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 21
+      "orden_real": 20
     },
     {
       "num": 5268,
@@ -6895,7 +6895,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 03:43",
+      "eta_txt": "Termina: Vie 25/12 03:44",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6903,7 +6903,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 2)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 22
+      "orden_real": 21
     },
     {
       "num": 5269,
@@ -6914,7 +6914,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 03:50",
+      "eta_txt": "Termina: Vie 25/12 03:51",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6922,7 +6922,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 3)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 23
+      "orden_real": 22
     },
     {
       "num": 5270,
@@ -6933,7 +6933,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 03:58",
+      "eta_txt": "Termina: Vie 25/12 03:59",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6941,7 +6941,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 4)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 24
+      "orden_real": 23
     },
     {
       "num": 5271,
@@ -6952,7 +6952,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 04:05",
+      "eta_txt": "Termina: Vie 25/12 04:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6960,7 +6960,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 5)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 25
+      "orden_real": 24
     },
     {
       "num": 5272,
@@ -6971,7 +6971,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 04:13",
+      "eta_txt": "Termina: Vie 25/12 04:14",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6979,7 +6979,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 6)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 26
+      "orden_real": 25
     },
     {
       "num": 5273,
@@ -6990,7 +6990,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 04:21",
+      "eta_txt": "Termina: Vie 25/12 04:22",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -6998,7 +6998,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 7)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 27
+      "orden_real": 26
     },
     {
       "num": 5274,
@@ -7009,7 +7009,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 04:28",
+      "eta_txt": "Termina: Vie 25/12 04:29",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7017,7 +7017,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 8)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 28
+      "orden_real": 27
     },
     {
       "num": 5275,
@@ -7334,15 +7334,14 @@
       "n_esl": 1,
       "generados": 1,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 00:46",
-      "es_activa": true,
-      "es_hecha": false,
+      "eta_txt": "Terminó: Vie 25/12 00:46",
+      "es_activa": false,
+      "es_hecha": true,
       "es_fallo": false,
-      "es_reintento": null,
+      "es_reintento": false,
       "nombre_bonito": "Chasquido metro6 notas · trozo 25 25 encaje negro debajo n02",
-      "no_arranca": false,
-      "seccion": "prioridad",
-      "orden_real": 1
+      "fin_ts": "2026-12-25 00:46",
+      "no_arranca": false
     },
     {
       "num": 5293,
@@ -7353,15 +7352,15 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Vie 25/12 01:01",
-      "es_activa": false,
+      "eta_txt": "Termina: Vie 25/12 01:02",
+      "es_activa": true,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "nombre_bonito": "Noche fiesta7 · trozo 16 17 manos que se mueven n02",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 2
+      "orden_real": 1
     },
     {
       "num": 5294,
@@ -7372,7 +7371,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Vie 25/12 01:24",
+      "eta_txt": "Termina: Vie 25/12 01:25",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7380,7 +7379,7 @@
       "nombre_bonito": "Chasquido metro6 notas · trozo 56 58 guardia pantalones y nalgas n02",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 3
+      "orden_real": 2
     },
     {
       "num": 5295,
@@ -7391,7 +7390,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 01:31",
+      "eta_txt": "Termina: Vie 25/12 01:33",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7399,7 +7398,7 @@
       "nombre_bonito": "Nalgadas perrito2",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 4
+      "orden_real": 3
     },
     {
       "num": 5296,
@@ -7410,7 +7409,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 01:39",
+      "eta_txt": "Termina: Vie 25/12 01:40",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7418,7 +7417,7 @@
       "nombre_bonito": "Nalgadas boca abajo2",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 5
+      "orden_real": 4
     },
     {
       "num": 5297,
@@ -7429,7 +7428,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Vie 25/12 01:47",
+      "eta_txt": "Termina: Vie 25/12 01:48",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7437,7 +7436,7 @@
       "nombre_bonito": "Nalgadas regazo sentado",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 6
+      "orden_real": 5
     }
   ],
   "espera": [
