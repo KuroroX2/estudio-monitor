@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-25 08:26:25",
+  "timestamp": "2026-12-25 08:34:07",
   "corriendo": {
     "nombre": "WEB_1206_jin_depto_gemini_v3_frag_23_23_bjv3_n07",
     "hora": "08:26",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
       "elapsed": 20,
-      "paso_num": 1,
-      "paso_str": "Cargando modelos en VRAM (~40s)",
-      "pct": 0.1,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 42,
-    "pendientes_clips": 66,
+    "pendientes_clips": 65,
     "hechos7_trabajos": 396,
     "hechos7_clips": 923,
     "hechos7_horas": 119.39666666666665,
-    "eslabones_hechos": 14019,
+    "eslabones_hechos": 14020,
     "eslabones_totales": 14085,
-    "horas_hechas": 1848.681666666784,
-    "horas_restantes": 8.393333333333333,
+    "horas_hechas": 1848.8083333334507,
+    "horas_restantes": 8.266666666666667,
     "fecha_fin_estimada": "Vie 25/12 16:50"
   },
   "items": [
@@ -506,7 +506,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Vie 25/12 08:34",
       "es_activa": true,
