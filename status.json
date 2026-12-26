@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-26 08:34:46",
+  "timestamp": "2026-12-26 08:36:00",
   "corriendo": null,
   "dias_hechas": 7,
   "global": {
-    "pendientes_trabajos": 23,
+    "pendientes_trabajos": 22,
     "pendientes_clips": 21,
-    "hechos7_trabajos": 413,
+    "hechos7_trabajos": 414,
     "hechos7_clips": 873,
-    "hechos7_horas": 112.81333333333332,
+    "hechos7_horas": 112.84666666666665,
     "eslabones_hechos": 14105,
     "eslabones_totales": 14126,
-    "horas_hechas": 1859.6416666667858,
-    "horas_restantes": 2.7266666666666666,
-    "fecha_fin_estimada": "Sáb 26/12 11:18"
+    "horas_hechas": 1859.6750000001193,
+    "horas_restantes": 2.6933333333333334,
+    "fecha_fin_estimada": "Sáb 26/12 11:17"
   },
   "items": [
     {
@@ -618,15 +618,14 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.03333333333333333,
-      "eta_txt": "Termina: Sáb 26/12 08:36",
+      "eta_txt": "Terminó: Sáb 26/12 08:34",
       "es_activa": null,
-      "es_hecha": false,
+      "es_hecha": true,
       "es_fallo": false,
       "es_reintento": false,
       "nombre_bonito": "Montaje: Plano cadena",
-      "no_arranca": false,
-      "seccion": "prueba",
-      "orden_real": 1
+      "fin_ts": "2026-12-26 08:34",
+      "no_arranca": false
     },
     {
       "num": 35,
@@ -6991,7 +6990,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 08:44",
+      "eta_txt": "Termina: Sáb 26/12 08:43",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -6999,7 +6998,7 @@
       "nombre_bonito": "Fotoi2v mm cuatro2",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 2
+      "orden_real": 1
     },
     {
       "num": 3127,
@@ -7018,7 +7017,7 @@
       "nombre_bonito": "Provocadora v5 polera grande",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 3
+      "orden_real": 2
     },
     {
       "num": 3128,
@@ -7029,7 +7028,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 08:59",
+      "eta_txt": "Termina: Sáb 26/12 08:58",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -7037,7 +7036,7 @@
       "nombre_bonito": "Provocadora v5 de lado",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 4
+      "orden_real": 3
     },
     {
       "num": 3129,
@@ -7048,7 +7047,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 09:07",
+      "eta_txt": "Termina: Sáb 26/12 09:06",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -7056,7 +7055,7 @@
       "nombre_bonito": "Lo arcada2 con",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 5
+      "orden_real": 4
     },
     {
       "num": 3130,
@@ -7075,7 +7074,7 @@
       "nombre_bonito": "Lo arcada2 sin",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 6
+      "orden_real": 5
     },
     {
       "num": 3131,
@@ -7086,7 +7085,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 09:22",
+      "eta_txt": "Termina: Sáb 26/12 09:21",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -7094,7 +7093,7 @@
       "nombre_bonito": "Lo bjface2 con",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 7
+      "orden_real": 6
     },
     {
       "num": 3132,
@@ -7113,7 +7112,7 @@
       "nombre_bonito": "Lo bjface2 sin",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 8
+      "orden_real": 7
     },
     {
       "num": 3133,
@@ -7124,7 +7123,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 09:37",
+      "eta_txt": "Termina: Sáb 26/12 09:36",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -7132,7 +7131,7 @@
       "nombre_bonito": "Lo cumpov2 con",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 9
+      "orden_real": 8
     },
     {
       "num": 3134,
@@ -7143,7 +7142,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 09:45",
+      "eta_txt": "Termina: Sáb 26/12 09:44",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -7151,7 +7150,7 @@
       "nombre_bonito": "Lo cumpov2 sin",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 10
+      "orden_real": 9
     },
     {
       "num": 3135,
@@ -7170,7 +7169,7 @@
       "nombre_bonito": "Lo bjsonido2 con",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 11
+      "orden_real": 10
     },
     {
       "num": 3136,
@@ -7181,7 +7180,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 10:00",
+      "eta_txt": "Termina: Sáb 26/12 09:59",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -7189,7 +7188,7 @@
       "nombre_bonito": "Lo bjsonido2 sin",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 12
+      "orden_real": 11
     },
     {
       "num": 3137,
@@ -7208,7 +7207,7 @@
       "nombre_bonito": "Lo facefuck2 con",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 13
+      "orden_real": 12
     },
     {
       "num": 3138,
@@ -7219,7 +7218,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 10:15",
+      "eta_txt": "Termina: Sáb 26/12 10:14",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -7227,7 +7226,7 @@
       "nombre_bonito": "Lo facefuck2 sin",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 14
+      "orden_real": 13
     },
     {
       "num": 3139,
@@ -7238,7 +7237,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.03333333333333333,
-      "eta_txt": "Termina: Sáb 26/12 10:17",
+      "eta_txt": "Termina: Sáb 26/12 10:16",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -7246,7 +7245,7 @@
       "nombre_bonito": "Montaje: Loras civitai 1221 v2",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 15
+      "orden_real": 14
     },
     {
       "num": 5156,
@@ -7563,7 +7562,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 10:25",
+      "eta_txt": "Termina: Sáb 26/12 10:24",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -7571,7 +7570,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 1)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 16
+      "orden_real": 15
     },
     {
       "num": 5343,
@@ -7590,7 +7589,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 2)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 17
+      "orden_real": 16
     },
     {
       "num": 5344,
@@ -7601,7 +7600,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 10:40",
+      "eta_txt": "Termina: Sáb 26/12 10:39",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -7609,7 +7608,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 3)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 18
+      "orden_real": 17
     },
     {
       "num": 5345,
@@ -7628,7 +7627,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 4)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 19
+      "orden_real": 18
     },
     {
       "num": 5346,
@@ -7639,7 +7638,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 10:55",
+      "eta_txt": "Termina: Sáb 26/12 10:54",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -7647,7 +7646,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 5)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 20
+      "orden_real": 19
     },
     {
       "num": 5347,
@@ -7658,7 +7657,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 11:03",
+      "eta_txt": "Termina: Sáb 26/12 11:02",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -7666,7 +7665,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 6)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 21
+      "orden_real": 20
     },
     {
       "num": 5348,
@@ -7685,7 +7684,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 7)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 22
+      "orden_real": 21
     },
     {
       "num": 5349,
@@ -7696,7 +7695,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 11:18",
+      "eta_txt": "Termina: Sáb 26/12 11:17",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -7704,7 +7703,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 8)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 23
+      "orden_real": 22
     },
     {
       "num": 5363,
