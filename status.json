@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-26 15:09:58",
+  "timestamp": "2026-12-26 15:11:20",
   "corriendo": null,
   "dias_hechas": 7,
   "global": {
-    "pendientes_trabajos": 13,
-    "pendientes_clips": 31,
-    "hechos7_trabajos": 436,
-    "hechos7_clips": 857,
-    "hechos7_horas": 112.35333333333332,
-    "eslabones_hechos": 14128,
+    "pendientes_trabajos": 12,
+    "pendientes_clips": 28,
+    "hechos7_trabajos": 437,
+    "hechos7_clips": 860,
+    "hechos7_horas": 112.73333333333332,
+    "eslabones_hechos": 14131,
     "eslabones_totales": 14159,
-    "horas_hechas": 1864.1216666667879,
-    "horas_restantes": 4.176666666666667,
-    "fecha_fin_estimada": "Sáb 26/12 19:20"
+    "horas_hechas": 1864.501666666788,
+    "horas_restantes": 3.796666666666667,
+    "fecha_fin_estimada": "Sáb 26/12 18:59"
   },
   "items": [
     {
@@ -7870,17 +7870,16 @@
       "serie": "",
       "episodio": null,
       "n_esl": 3,
-      "generados": 0,
+      "generados": 3,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Sáb 26/12 15:32",
+      "eta_txt": "Terminó: Sáb 26/12 15:09",
       "es_activa": null,
-      "es_hecha": false,
+      "es_hecha": true,
       "es_fallo": false,
-      "es_reintento": null,
+      "es_reintento": false,
       "nombre_bonito": "Aeropuerto9 hitachi c3 · trozo 40 42 hitachi 05 en el 3 n02",
-      "no_arranca": false,
-      "seccion": "prioridad",
-      "orden_real": 1
+      "fin_ts": "2026-12-26 15:09",
+      "no_arranca": false
     },
     {
       "num": 5377,
@@ -7891,7 +7890,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.25,
-      "eta_txt": "Termina: Sáb 26/12 15:47",
+      "eta_txt": "Termina: Sáb 26/12 15:26",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -7899,7 +7898,7 @@
       "nombre_bonito": "VFX 1226 NUDIF VFX",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 2
+      "orden_real": 1
     },
     {
       "num": 5378,
@@ -7910,7 +7909,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Sáb 26/12 16:10",
+      "eta_txt": "Termina: Sáb 26/12 15:49",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -7918,7 +7917,7 @@
       "nombre_bonito": "Auto8 · trozo 1 3 bjv3 postura una vez n09",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 3
+      "orden_real": 2
     },
     {
       "num": 5379,
@@ -7929,7 +7928,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Sáb 26/12 16:25",
+      "eta_txt": "Termina: Sáb 26/12 16:04",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -7937,7 +7936,7 @@
       "nombre_bonito": "Mago16 · trozo 14 15 cinta entera fuera n07",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 4
+      "orden_real": 3
     },
     {
       "num": 5380,
@@ -7948,7 +7947,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 16:33",
+      "eta_txt": "Termina: Sáb 26/12 16:11",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -7956,7 +7955,7 @@
       "nombre_bonito": "Cena jin sun v10 · trozo 16 16 cara en su regazo n09",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 5
+      "orden_real": 4
     },
     {
       "num": 5381,
@@ -7967,7 +7966,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Sáb 26/12 17:03",
+      "eta_txt": "Termina: Sáb 26/12 16:42",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -7975,7 +7974,7 @@
       "nombre_bonito": "Darky servicio matutino pov2 · trozo 5 8 bjv3 lengua y cama n10",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 6
+      "orden_real": 5
     },
     {
       "num": 5382,
@@ -7986,7 +7985,7 @@
       "n_esl": 6,
       "generados": 0,
       "horas": 0.7599999999999999,
-      "eta_txt": "Termina: Sáb 26/12 17:49",
+      "eta_txt": "Termina: Sáb 26/12 17:27",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -7994,7 +7993,7 @@
       "nombre_bonito": "Jin departamento pov v3 · trozo 12 17 masca y mirada cerca n10",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 7
+      "orden_real": 6
     },
     {
       "num": 5383,
@@ -8005,7 +8004,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 17:56",
+      "eta_txt": "Termina: Sáb 26/12 17:35",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -8013,7 +8012,7 @@
       "nombre_bonito": "Jin depto gemini v3 · trozo 23 23 bjv3 n08",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 8
+      "orden_real": 7
     },
     {
       "num": 5384,
@@ -8024,7 +8023,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 18:04",
+      "eta_txt": "Termina: Sáb 26/12 17:43",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -8032,7 +8031,7 @@
       "nombre_bonito": "Jin darky psiquico v5 · trozo 11 11 misionero lora n08",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 9
+      "orden_real": 8
     },
     {
       "num": 5385,
@@ -8043,7 +8042,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 18:12",
+      "eta_txt": "Termina: Sáb 26/12 17:50",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -8051,7 +8050,7 @@
       "nombre_bonito": "Secretaria12 · trozo 10 10 cara de lado n08",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 10
+      "orden_real": 9
     },
     {
       "num": 5386,
@@ -8062,7 +8061,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Sáb 26/12 18:27",
+      "eta_txt": "Termina: Sáb 26/12 18:05",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -8070,7 +8069,7 @@
       "nombre_bonito": "Noche fiesta7 · trozo 16 17 manos que se mueven n03",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 11
+      "orden_real": 10
     },
     {
       "num": 5387,
@@ -8081,7 +8080,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 18:34",
+      "eta_txt": "Termina: Sáb 26/12 18:13",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -8089,7 +8088,7 @@
       "nombre_bonito": "Bjtec bolas v11",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 12
+      "orden_real": 11
     },
     {
       "num": 5388,
@@ -8100,7 +8099,7 @@
       "n_esl": 6,
       "generados": 0,
       "horas": 0.7599999999999999,
-      "eta_txt": "Termina: Sáb 26/12 19:20",
+      "eta_txt": "Termina: Sáb 26/12 18:59",
       "es_activa": null,
       "es_hecha": false,
       "es_fallo": false,
@@ -8108,7 +8107,7 @@
       "nombre_bonito": "Cris darky manoseo5 · trozo 22 27 n02",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 13
+      "orden_real": 12
     }
   ],
   "espera": [
