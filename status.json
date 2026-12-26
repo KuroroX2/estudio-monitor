@@ -1,34 +1,34 @@
 {
-  "timestamp": "2026-12-26 12:49:20",
+  "timestamp": "2026-12-26 12:50:36",
   "corriendo": {
-    "nombre": "WEB_1130_pijamada_cuatro_p3",
-    "hora": "12:40",
+    "nombre": "WEB_1130_pijamada_cuatro_p4",
+    "hora": "12:50",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.0,
+    "horas_rest": 0.12666666666666665,
     "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 3,
+      "elapsed": 0,
       "paso_num": 6,
-      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "paso_str": "Terminando: montaje y entrega",
       "pct": 1.0,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
-    "pendientes_trabajos": 6,
+    "pendientes_trabajos": 5,
     "pendientes_clips": 5,
-    "hechos7_trabajos": 432,
-    "hechos7_clips": 871,
-    "hechos7_horas": 114.12666666666665,
+    "hechos7_trabajos": 433,
+    "hechos7_clips": 872,
+    "hechos7_horas": 114.25333333333332,
     "eslabones_hechos": 14123,
     "eslabones_totales": 14128,
     "horas_hechas": 1863.488333333454,
     "horas_restantes": 0.6333333333333333,
-    "fecha_fin_estimada": "Sáb 26/12 13:27"
+    "fecha_fin_estimada": "Sáb 26/12 13:28"
   },
   "items": [
     {
@@ -7636,15 +7636,14 @@
       "n_esl": 1,
       "generados": 1,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 12:49",
-      "es_activa": true,
-      "es_hecha": false,
+      "eta_txt": "Terminó: Sáb 26/12 12:50",
+      "es_activa": false,
+      "es_hecha": true,
       "es_fallo": false,
       "es_reintento": false,
       "nombre_bonito": "Pijamada cuatro (parte 3)",
-      "no_arranca": false,
-      "seccion": "prueba",
-      "orden_real": 1
+      "fin_ts": "2026-12-26 12:50",
+      "no_arranca": false
     },
     {
       "num": 5349,
@@ -7655,15 +7654,15 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 12:56",
-      "es_activa": false,
+      "eta_txt": "Termina: Sáb 26/12 12:58",
+      "es_activa": true,
       "es_hecha": false,
       "es_fallo": false,
-      "es_reintento": true,
+      "es_reintento": false,
       "nombre_bonito": "Pijamada cuatro (parte 4)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 2
+      "orden_real": 1
     },
     {
       "num": 5350,
@@ -7674,7 +7673,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 13:04",
+      "eta_txt": "Termina: Sáb 26/12 13:05",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7682,7 +7681,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 5)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 3
+      "orden_real": 2
     },
     {
       "num": 5351,
@@ -7693,7 +7692,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 13:12",
+      "eta_txt": "Termina: Sáb 26/12 13:13",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7701,7 +7700,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 6)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 4
+      "orden_real": 3
     },
     {
       "num": 5352,
@@ -7712,7 +7711,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 13:19",
+      "eta_txt": "Termina: Sáb 26/12 13:21",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7720,7 +7719,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 7)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 5
+      "orden_real": 4
     },
     {
       "num": 5353,
@@ -7731,7 +7730,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Sáb 26/12 13:27",
+      "eta_txt": "Termina: Sáb 26/12 13:28",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7739,7 +7738,7 @@
       "nombre_bonito": "Pijamada cuatro (parte 8)",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 6
+      "orden_real": 5
     },
     {
       "num": 5367,
