@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-26 11:12:33",
+  "timestamp": "2026-12-26 11:22:47",
   "corriendo": {
     "nombre": "WEB_1226_nudificacion_dos",
     "hora": "11:12",
     "eslabon_actual": 0,
     "eslabon_total": null,
-    "horas_rest": 0.7403188302777778,
+    "horas_rest": 0.5698927580555555,
     "suelto": false,
     "clip_info": {
       "num_esl": null,
       "tot_esl": null,
-      "elapsed": 26,
+      "elapsed": 640,
       "paso_num": 1,
-      "paso_str": "Cargando modelos en VRAM (~40s)",
-      "pct": 0.1,
+      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
+      "pct": 0.15,
       "trozos": null
     }
   },
@@ -21,13 +21,13 @@
   "global": {
     "pendientes_trabajos": 7,
     "pendientes_clips": 6,
-    "hechos7_trabajos": 431,
-    "hechos7_clips": 874,
-    "hechos7_horas": 113.00666666666666,
+    "hechos7_trabajos": 430,
+    "hechos7_clips": 871,
+    "hechos7_horas": 112.62666666666665,
     "eslabones_hechos": 14122,
     "eslabones_totales": 14128,
     "horas_hechas": 1861.861666666787,
-    "horas_restantes": 1.5003188302777777,
+    "horas_restantes": 1.3298927580555555,
     "fecha_fin_estimada": "Sáb 26/12 12:42"
   },
   "items": [
@@ -7302,24 +7302,6 @@
       "es_reintento": false,
       "nombre_bonito": "Montaje: Loras civitai 1221 v2",
       "fin_ts": "2026-12-26 10:32",
-      "no_arranca": false
-    },
-    {
-      "num": 5160,
-      "nombre": "WEB_1206_gancho_boda_p1",
-      "tipo": "Puntual",
-      "serie": "",
-      "episodio": null,
-      "n_esl": 3,
-      "generados": 3,
-      "horas": 0.37999999999999995,
-      "eta_txt": "Terminó: Sáb 19/12 11:19",
-      "es_activa": false,
-      "es_hecha": true,
-      "es_fallo": false,
-      "es_reintento": false,
-      "nombre_bonito": "Gancho boda (parte 1)",
-      "fin_ts": "2026-12-19 11:19",
       "no_arranca": false
     },
     {
