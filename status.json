@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-26 13:31:24",
+  "timestamp": "2026-12-26 13:39:59",
   "corriendo": {
     "nombre": "WEB_1130_pijamada_cuatro_p8",
     "hora": "13:30",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 52,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 2,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 1,
-    "pendientes_clips": 1,
+    "pendientes_clips": 0,
     "hechos7_trabajos": 437,
     "hechos7_clips": 876,
     "hechos7_horas": 114.75999999999999,
-    "eslabones_hechos": 14127,
+    "eslabones_hechos": 14128,
     "eslabones_totales": 14128,
-    "horas_hechas": 1863.995000000121,
-    "horas_restantes": 0.12666666666666668,
+    "horas_hechas": 1864.1216666667879,
+    "horas_restantes": 0.0,
     "fecha_fin_estimada": "Sáb 26/12 13:39"
   },
   "items": [
@@ -7724,7 +7724,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Sáb 26/12 13:39",
       "es_activa": true,
