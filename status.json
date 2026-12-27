@@ -1,34 +1,34 @@
 {
-  "timestamp": "2026-12-27 00:11:49",
+  "timestamp": "2026-12-27 00:19:37",
   "corriendo": {
-    "nombre": "WEB_1206_jin_departamento_pov_v3_frag_12_17_masca_y_mirada_cerca_n10",
-    "hora": "23:16",
-    "eslabon_actual": 6,
-    "eslabon_total": 6,
-    "horas_rest": 0.0,
-    "suelto": false,
+    "nombre": "WEB_1206_jin_depto_gemini_v3_frag_23_23_bjv3_n08",
+    "hora": "00:18",
+    "eslabon_actual": 1,
+    "eslabon_total": 1,
+    "horas_rest": 0.12666666666666665,
+    "suelto": true,
     "clip_info": {
-      "num_esl": 6,
-      "tot_esl": 6,
-      "elapsed": 18,
-      "paso_num": 6,
-      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
-      "pct": 1.0,
+      "num_esl": 1,
+      "tot_esl": 1,
+      "elapsed": 69,
+      "paso_num": 1,
+      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
+      "pct": 0.15,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
-    "pendientes_trabajos": 8,
+    "pendientes_trabajos": 7,
     "pendientes_clips": 12,
-    "hechos7_trabajos": 450,
-    "hechos7_clips": 866,
-    "hechos7_horas": 113.74333333333333,
+    "hechos7_trabajos": 451,
+    "hechos7_clips": 872,
+    "hechos7_horas": 114.50333333333332,
     "eslabones_hechos": 14181,
     "eslabones_totales": 14193,
     "horas_hechas": 1871.0850000001224,
     "horas_restantes": 1.5366666666666666,
-    "fecha_fin_estimada": "Dom 27/12 01:44"
+    "fecha_fin_estimada": "Dom 27/12 01:51"
   },
   "items": [
     {
@@ -8140,15 +8140,14 @@
       "n_esl": 6,
       "generados": 6,
       "horas": 0.7599999999999999,
-      "eta_txt": "Termina: Dom 27/12 00:11",
-      "es_activa": true,
-      "es_hecha": false,
+      "eta_txt": "Terminó: Dom 27/12 00:17",
+      "es_activa": false,
+      "es_hecha": true,
       "es_fallo": false,
-      "es_reintento": null,
+      "es_reintento": false,
       "nombre_bonito": "Jin departamento pov v3 · trozo 12 17 masca y mirada cerca n10",
-      "no_arranca": false,
-      "seccion": "prioridad",
-      "orden_real": 1
+      "fin_ts": "2026-12-27 00:17",
+      "no_arranca": false
     },
     {
       "num": 5395,
@@ -8159,38 +8158,19 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 00:19",
-      "es_activa": false,
+      "eta_txt": "Termina: Dom 27/12 00:27",
+      "es_activa": true,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "nombre_bonito": "Jin depto gemini v3 · trozo 23 23 bjv3 n08",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 2
+      "orden_real": 1
     },
     {
       "num": 5396,
       "nombre": "WEB_1206_jin_darky_psiquico_v5_frag_11_11_misionero_lora_n08",
-      "tipo": "Prueba",
-      "serie": "",
-      "episodio": null,
-      "n_esl": 1,
-      "generados": 0,
-      "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 00:27",
-      "es_activa": false,
-      "es_hecha": false,
-      "es_fallo": false,
-      "es_reintento": null,
-      "nombre_bonito": "Jin darky psiquico v5 · trozo 11 11 misionero lora n08",
-      "no_arranca": false,
-      "seccion": "prioridad",
-      "orden_real": 3
-    },
-    {
-      "num": 5397,
-      "nombre": "WEB_1206_secretaria12_frag_10_10_cara_de_lado_n08",
       "tipo": "Prueba",
       "serie": "",
       "episodio": null,
@@ -8202,10 +8182,29 @@
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
+      "nombre_bonito": "Jin darky psiquico v5 · trozo 11 11 misionero lora n08",
+      "no_arranca": false,
+      "seccion": "prioridad",
+      "orden_real": 2
+    },
+    {
+      "num": 5397,
+      "nombre": "WEB_1206_secretaria12_frag_10_10_cara_de_lado_n08",
+      "tipo": "Prueba",
+      "serie": "",
+      "episodio": null,
+      "n_esl": 1,
+      "generados": 0,
+      "horas": 0.12666666666666665,
+      "eta_txt": "Termina: Dom 27/12 00:42",
+      "es_activa": false,
+      "es_hecha": false,
+      "es_fallo": false,
+      "es_reintento": null,
       "nombre_bonito": "Secretaria12 · trozo 10 10 cara de lado n08",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 4
+      "orden_real": 3
     },
     {
       "num": 5398,
@@ -8216,7 +8215,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Dom 27/12 00:49",
+      "eta_txt": "Termina: Dom 27/12 00:57",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8224,7 +8223,7 @@
       "nombre_bonito": "Noche fiesta7 · trozo 16 17 manos que se mueven n03",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 5
+      "orden_real": 4
     },
     {
       "num": 5399,
@@ -8235,7 +8234,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 00:57",
+      "eta_txt": "Termina: Dom 27/12 01:05",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8243,7 +8242,7 @@
       "nombre_bonito": "Bjtec bolas v11",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 6
+      "orden_real": 5
     },
     {
       "num": 5400,
@@ -8254,7 +8253,7 @@
       "n_esl": 6,
       "generados": 0,
       "horas": 0.7599999999999999,
-      "eta_txt": "Termina: Dom 27/12 01:43",
+      "eta_txt": "Termina: Dom 27/12 01:50",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8262,7 +8261,7 @@
       "nombre_bonito": "Cris darky manoseo5 · trozo 22 27 n02",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 7
+      "orden_real": 6
     },
     {
       "num": 5401,
@@ -8273,7 +8272,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.016666666666666666,
-      "eta_txt": "Termina: Dom 27/12 01:44",
+      "eta_txt": "Termina: Dom 27/12 01:51",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8281,7 +8280,7 @@
       "nombre_bonito": "Montaje: 1226b",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 8
+      "orden_real": 7
     }
   ],
   "espera": [
