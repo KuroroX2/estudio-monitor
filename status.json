@@ -1,34 +1,34 @@
 {
-  "timestamp": "2026-12-27 20:17:33",
+  "timestamp": "2026-12-27 20:19:33",
   "corriendo": {
-    "nombre": "WEB_1206_auto8_frag_1_3_bjv3_postura_una_vez_n10",
-    "hora": "?",
-    "eslabon_actual": 3,
+    "nombre": "WEB_1203_hipnosis3_epilogo2_frag_3_5_chasquido_de_lado_y_bjv3_n05",
+    "hora": "20:19",
+    "eslabon_actual": 1,
     "eslabon_total": 3,
-    "horas_rest": 0.0,
+    "horas_rest": 0.37999999999999995,
     "suelto": true,
     "clip_info": {
-      "num_esl": 3,
+      "num_esl": 1,
       "tot_esl": 3,
-      "elapsed": 1,
-      "paso_num": 6,
-      "paso_str": "Terminando: montaje y entrega",
-      "pct": 1.0,
+      "elapsed": 33,
+      "paso_num": 1,
+      "paso_str": "Cargando modelos en VRAM (~40s)",
+      "pct": 0.1,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
-    "pendientes_trabajos": 22,
+    "pendientes_trabajos": 21,
     "pendientes_clips": 85,
-    "hechos7_trabajos": 487,
-    "hechos7_clips": 864,
-    "hechos7_horas": 114.17333333333332,
+    "hechos7_trabajos": 488,
+    "hechos7_clips": 867,
+    "hechos7_horas": 114.55333333333331,
     "eslabones_hechos": 14291,
     "eslabones_totales": 14376,
     "horas_hechas": 1885.7016666667928,
     "horas_restantes": 10.766666666666667,
-    "fecha_fin_estimada": "Lun 28/12 07:03"
+    "fecha_fin_estimada": "Lun 28/12 07:05"
   },
   "items": [
     {
@@ -8356,7 +8356,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Dom 27/12 23:12",
+      "eta_txt": "Termina: Dom 27/12 23:14",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8364,7 +8364,7 @@
       "nombre_bonito": "Montaje: Asado maestra2",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 12
+      "orden_real": 11
     },
     {
       "num": 5426,
@@ -8555,7 +8555,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Dom 27/12 23:12",
+      "eta_txt": "Termina: Dom 27/12 23:14",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8563,7 +8563,7 @@
       "nombre_bonito": "Montaje: Bolas i2v",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 13
+      "orden_real": 12
     },
     {
       "num": 5437,
@@ -8718,7 +8718,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Dom 27/12 23:12",
+      "eta_txt": "Termina: Dom 27/12 23:14",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8726,7 +8726,7 @@
       "nombre_bonito": "Montaje: Arranque",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 14
+      "orden_real": 13
     },
     {
       "num": 5446,
@@ -8737,7 +8737,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Dom 27/12 23:27",
+      "eta_txt": "Termina: Dom 27/12 23:29",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8745,7 +8745,7 @@
       "nombre_bonito": "Darky azafata pov v8 · trozo 3 4 de pie sin corte",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 15
+      "orden_real": 14
     },
     {
       "num": 5447,
@@ -8756,7 +8756,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Dom 27/12 23:42",
+      "eta_txt": "Termina: Dom 27/12 23:44",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8764,7 +8764,7 @@
       "nombre_bonito": "Darky azafata pov v8 · trozo 11 12 cara final",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 16
+      "orden_real": 15
     },
     {
       "num": 5448,
@@ -8901,15 +8901,14 @@
       "n_esl": 3,
       "generados": 3,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Dom 27/12 20:17",
-      "es_activa": true,
-      "es_hecha": false,
+      "eta_txt": "Terminó: Dom 27/12 20:18",
+      "es_activa": false,
+      "es_hecha": true,
       "es_fallo": false,
-      "es_reintento": null,
+      "es_reintento": false,
       "nombre_bonito": "Auto8 · trozo 1 3 bjv3 postura una vez n10",
-      "no_arranca": false,
-      "seccion": "prioridad",
-      "orden_real": 1
+      "fin_ts": "2026-12-27 20:18",
+      "no_arranca": false
     },
     {
       "num": 5456,
@@ -8920,15 +8919,15 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Dom 27/12 20:40",
-      "es_activa": false,
+      "eta_txt": "Termina: Dom 27/12 20:42",
+      "es_activa": true,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "nombre_bonito": "Hipnosis3 epilogo2 · trozo 3 5 chasquido de lado y bjv3 n05",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 2
+      "orden_real": 1
     },
     {
       "num": 5457,
@@ -8939,7 +8938,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 20:47",
+      "eta_txt": "Termina: Dom 27/12 20:49",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8947,7 +8946,7 @@
       "nombre_bonito": "Cena jin sun v10 · trozo 16 16 cara en su regazo n10",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 3
+      "orden_real": 2
     },
     {
       "num": 5458,
@@ -8958,7 +8957,7 @@
       "n_esl": 6,
       "generados": 0,
       "horas": 0.7599999999999999,
-      "eta_txt": "Termina: Dom 27/12 21:33",
+      "eta_txt": "Termina: Dom 27/12 21:35",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8966,7 +8965,7 @@
       "nombre_bonito": "Jin departamento pov v3 · trozo 12 17 masca y mirada cerca n11",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 4
+      "orden_real": 3
     },
     {
       "num": 5459,
@@ -8977,7 +8976,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 21:41",
+      "eta_txt": "Termina: Dom 27/12 21:43",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8985,7 +8984,7 @@
       "nombre_bonito": "Secretaria12 · trozo 10 10 cara de lado n09",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 5
+      "orden_real": 4
     },
     {
       "num": 5460,
@@ -8996,7 +8995,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Dom 27/12 21:56",
+      "eta_txt": "Termina: Dom 27/12 21:58",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9004,7 +9003,7 @@
       "nombre_bonito": "Noche fiesta7 · trozo 16 17 manos que se mueven n04",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 6
+      "orden_real": 5
     },
     {
       "num": 5461,
@@ -9015,7 +9014,7 @@
       "n_esl": 6,
       "generados": 0,
       "horas": 0.7599999999999999,
-      "eta_txt": "Termina: Dom 27/12 22:41",
+      "eta_txt": "Termina: Dom 27/12 22:43",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9023,7 +9022,7 @@
       "nombre_bonito": "Cris darky manoseo5 · trozo 22 27 n03",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 7
+      "orden_real": 6
     },
     {
       "num": 5462,
@@ -9034,7 +9033,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 22:49",
+      "eta_txt": "Termina: Dom 27/12 22:51",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9042,7 +9041,7 @@
       "nombre_bonito": "Nalgadas perrito3",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 8
+      "orden_real": 7
     },
     {
       "num": 5463,
@@ -9053,7 +9052,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 22:57",
+      "eta_txt": "Termina: Dom 27/12 22:59",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9061,7 +9060,7 @@
       "nombre_bonito": "Nalgadas boca abajo3",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 9
+      "orden_real": 8
     },
     {
       "num": 5464,
@@ -9072,7 +9071,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 23:04",
+      "eta_txt": "Termina: Dom 27/12 23:06",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9080,7 +9079,7 @@
       "nombre_bonito": "Nalgadas regazo sentado2",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 10
+      "orden_real": 9
     },
     {
       "num": 5465,
@@ -9091,7 +9090,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 23:12",
+      "eta_txt": "Termina: Dom 27/12 23:14",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9099,7 +9098,7 @@
       "nombre_bonito": "105039 i2v nalgadai2vsp2",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 11
+      "orden_real": 10
     },
     {
       "num": 5466,
@@ -9110,7 +9109,7 @@
       "n_esl": 10,
       "generados": 0,
       "horas": 1.2666666666666666,
-      "eta_txt": "Termina: Lun 28/12 00:58",
+      "eta_txt": "Termina: Lun 28/12 01:00",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9118,7 +9117,7 @@
       "nombre_bonito": "Paja rusa (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 17
+      "orden_real": 16
     },
     {
       "num": 5467,
@@ -9129,7 +9128,7 @@
       "n_esl": 9,
       "generados": 0,
       "horas": 1.14,
-      "eta_txt": "Termina: Lun 28/12 02:07",
+      "eta_txt": "Termina: Lun 28/12 02:09",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9137,7 +9136,7 @@
       "nombre_bonito": "Paja rusa (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 18
+      "orden_real": 17
     },
     {
       "num": 5468,
@@ -9148,7 +9147,7 @@
       "n_esl": 10,
       "generados": 0,
       "horas": 1.2666666666666666,
-      "eta_txt": "Termina: Lun 28/12 03:23",
+      "eta_txt": "Termina: Lun 28/12 03:25",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9156,7 +9155,7 @@
       "nombre_bonito": "Edificio deseos (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 19
+      "orden_real": 18
     },
     {
       "num": 5469,
@@ -9167,7 +9166,7 @@
       "n_esl": 9,
       "generados": 0,
       "horas": 1.14,
-      "eta_txt": "Termina: Lun 28/12 04:31",
+      "eta_txt": "Termina: Lun 28/12 04:33",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9175,7 +9174,7 @@
       "nombre_bonito": "Edificio deseos (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 20
+      "orden_real": 19
     },
     {
       "num": 5470,
@@ -9186,7 +9185,7 @@
       "n_esl": 11,
       "generados": 0,
       "horas": 1.3933333333333333,
-      "eta_txt": "Termina: Lun 28/12 05:55",
+      "eta_txt": "Termina: Lun 28/12 05:57",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9194,7 +9193,7 @@
       "nombre_bonito": "Edificio deseos (parte 3)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 21
+      "orden_real": 20
     },
     {
       "num": 5471,
@@ -9205,7 +9204,7 @@
       "n_esl": 9,
       "generados": 0,
       "horas": 1.14,
-      "eta_txt": "Termina: Lun 28/12 07:03",
+      "eta_txt": "Termina: Lun 28/12 07:05",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9213,7 +9212,7 @@
       "nombre_bonito": "Edificio deseos (parte 4)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 22
+      "orden_real": 21
     }
   ],
   "espera": [
