@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-27 00:19:37",
+  "timestamp": "2026-12-27 00:27:10",
   "corriendo": {
     "nombre": "WEB_1206_jin_depto_gemini_v3_frag_23_23_bjv3_n08",
-    "hora": "00:18",
+    "hora": "?",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
+    "horas_rest": 0.0,
     "suelto": true,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 69,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 0,
+      "paso_num": 6,
+      "paso_str": "Terminando: montaje y entrega",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 7,
-    "pendientes_clips": 12,
+    "pendientes_clips": 11,
     "hechos7_trabajos": 451,
     "hechos7_clips": 872,
     "hechos7_horas": 114.50333333333332,
-    "eslabones_hechos": 14181,
+    "eslabones_hechos": 14182,
     "eslabones_totales": 14193,
-    "horas_hechas": 1871.0850000001224,
-    "horas_restantes": 1.5366666666666666,
+    "horas_hechas": 1871.2116666667891,
+    "horas_restantes": 1.41,
     "fecha_fin_estimada": "Dom 27/12 01:51"
   },
   "items": [
@@ -8156,7 +8156,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Dom 27/12 00:27",
       "es_activa": true,
