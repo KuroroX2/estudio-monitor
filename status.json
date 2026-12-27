@@ -1,18 +1,18 @@
 {
-  "timestamp": "2026-12-27 02:38:44",
+  "timestamp": "2026-12-27 02:50:34",
   "corriendo": null,
   "dias_hechas": 7,
   "global": {
-    "pendientes_trabajos": 1,
+    "pendientes_trabajos": 0,
     "pendientes_clips": 0,
-    "hechos7_trabajos": 455,
+    "hechos7_trabajos": 456,
     "hechos7_clips": 864,
-    "hechos7_horas": 113.48999999999998,
+    "hechos7_horas": 113.50666666666665,
     "eslabones_hechos": 14193,
     "eslabones_totales": 14193,
-    "horas_hechas": 1872.6050000001228,
-    "horas_restantes": 0.016666666666666666,
-    "fecha_fin_estimada": "Dom 27/12 02:39"
+    "horas_hechas": 1872.6216666667895,
+    "horas_restantes": 0.0,
+    "fecha_fin_estimada": "Dom 27/12 02:50"
   },
   "items": [
     {
@@ -8214,15 +8214,14 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.016666666666666666,
-      "eta_txt": "Termina: Dom 27/12 02:39",
+      "eta_txt": "Terminó: Dom 27/12 02:39",
       "es_activa": null,
-      "es_hecha": false,
+      "es_hecha": true,
       "es_fallo": false,
-      "es_reintento": null,
+      "es_reintento": false,
       "nombre_bonito": "Montaje: 1226b",
-      "no_arranca": false,
-      "seccion": "prueba",
-      "orden_real": 1
+      "fin_ts": "2026-12-27 02:39",
+      "no_arranca": false
     }
   ],
   "espera": [
