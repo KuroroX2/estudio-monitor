@@ -1,34 +1,34 @@
 {
-  "timestamp": "2026-12-27 10:48:53",
+  "timestamp": "2026-12-27 10:51:54",
   "corriendo": {
-    "nombre": "WEB_1128_chasquido_metro6_guardia_jin_darky_v2",
-    "hora": "10:21",
-    "eslabon_actual": 3,
-    "eslabon_total": 3,
-    "horas_rest": 0.0,
+    "nombre": "WEB_1227_asado_maestra_p4",
+    "hora": "10:51",
+    "eslabon_actual": 0,
+    "eslabon_total": 1,
+    "horas_rest": 0.12666666666666665,
     "suelto": false,
     "clip_info": {
-      "num_esl": 3,
-      "tot_esl": 3,
-      "elapsed": 14,
-      "paso_num": 6,
-      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
-      "pct": 1.0,
+      "num_esl": null,
+      "tot_esl": null,
+      "elapsed": 1,
+      "paso_num": 1,
+      "paso_str": "Esperando hueco de GPU",
+      "pct": 0.05,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
-    "pendientes_trabajos": 42,
+    "pendientes_trabajos": 41,
     "pendientes_clips": 65,
-    "hechos7_trabajos": 462,
-    "hechos7_clips": 859,
-    "hechos7_horas": 112.87333333333332,
+    "hechos7_trabajos": 463,
+    "hechos7_clips": 862,
+    "hechos7_horas": 113.25333333333332,
     "eslabones_hechos": 14233,
     "eslabones_totales": 14298,
     "horas_hechas": 1877.6883333334574,
     "horas_restantes": 8.9,
-    "fecha_fin_estimada": "Dom 27/12 19:42"
+    "fecha_fin_estimada": "Dom 27/12 19:45"
   },
   "items": [
     {
@@ -8158,8 +8158,8 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 10:56",
-      "es_activa": false,
+      "eta_txt": "Termina: Dom 27/12 10:59",
+      "es_activa": true,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
@@ -8177,7 +8177,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 11:04",
+      "eta_txt": "Termina: Dom 27/12 11:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8196,7 +8196,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 11:11",
+      "eta_txt": "Termina: Dom 27/12 11:14",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8215,7 +8215,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 11:19",
+      "eta_txt": "Termina: Dom 27/12 11:22",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8234,7 +8234,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 11:26",
+      "eta_txt": "Termina: Dom 27/12 11:29",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8253,7 +8253,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 11:34",
+      "eta_txt": "Termina: Dom 27/12 11:37",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8272,7 +8272,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Dom 27/12 18:32",
+      "eta_txt": "Termina: Dom 27/12 18:35",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8280,7 +8280,7 @@
       "nombre_bonito": "Montaje: Asado maestra",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 32
+      "orden_real": 31
     },
     {
       "num": 5414,
@@ -8291,7 +8291,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Dom 27/12 11:57",
+      "eta_txt": "Termina: Dom 27/12 12:00",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8310,7 +8310,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Dom 27/12 12:27",
+      "eta_txt": "Termina: Dom 27/12 12:30",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8329,7 +8329,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Dom 27/12 12:58",
+      "eta_txt": "Termina: Dom 27/12 13:01",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8348,7 +8348,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Dom 27/12 13:13",
+      "eta_txt": "Termina: Dom 27/12 13:16",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8367,7 +8367,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 13:20",
+      "eta_txt": "Termina: Dom 27/12 13:23",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8386,7 +8386,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Dom 27/12 13:51",
+      "eta_txt": "Termina: Dom 27/12 13:54",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8405,7 +8405,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Dom 27/12 14:14",
+      "eta_txt": "Termina: Dom 27/12 14:17",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8424,7 +8424,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 14:21",
+      "eta_txt": "Termina: Dom 27/12 14:24",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8443,7 +8443,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 14:29",
+      "eta_txt": "Termina: Dom 27/12 14:32",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8462,7 +8462,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 14:36",
+      "eta_txt": "Termina: Dom 27/12 14:39",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8481,7 +8481,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Dom 27/12 18:32",
+      "eta_txt": "Termina: Dom 27/12 18:35",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8489,7 +8489,7 @@
       "nombre_bonito": "Montaje: Chuspitas",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 33
+      "orden_real": 32
     },
     {
       "num": 5425,
@@ -8500,7 +8500,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Dom 27/12 18:32",
+      "eta_txt": "Termina: Dom 27/12 18:35",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8508,7 +8508,7 @@
       "nombre_bonito": "Montaje: Bolas i2v",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 34
+      "orden_real": 33
     },
     {
       "num": 5426,
@@ -8519,7 +8519,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 14:44",
+      "eta_txt": "Termina: Dom 27/12 14:47",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8538,7 +8538,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 14:52",
+      "eta_txt": "Termina: Dom 27/12 14:55",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8665,7 +8665,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Dom 27/12 18:32",
+      "eta_txt": "Termina: Dom 27/12 18:35",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8673,7 +8673,7 @@
       "nombre_bonito": "Montaje: Arranque",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 35
+      "orden_real": 34
     },
     {
       "num": 5435,
@@ -8684,7 +8684,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Dom 27/12 18:47",
+      "eta_txt": "Termina: Dom 27/12 18:50",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8692,7 +8692,7 @@
       "nombre_bonito": "Darky azafata pov v8 · trozo 3 4 de pie sin corte",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 36
+      "orden_real": 35
     },
     {
       "num": 5436,
@@ -8703,7 +8703,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Dom 27/12 19:02",
+      "eta_txt": "Termina: Dom 27/12 19:05",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8711,7 +8711,7 @@
       "nombre_bonito": "Darky azafata pov v8 · trozo 11 12 cara final",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 37
+      "orden_real": 36
     },
     {
       "num": 5437,
@@ -8812,15 +8812,14 @@
       "n_esl": 3,
       "generados": 3,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Dom 27/12 14:52",
-      "es_activa": true,
-      "es_hecha": false,
+      "eta_txt": "Terminó: Dom 27/12 10:51",
+      "es_activa": false,
+      "es_hecha": true,
       "es_fallo": false,
-      "es_reintento": null,
+      "es_reintento": false,
       "nombre_bonito": "Chasquido metro6 guardia jin darky v2",
-      "no_arranca": false,
-      "seccion": "prioridad",
-      "orden_real": 19
+      "fin_ts": "2026-12-27 10:51",
+      "no_arranca": false
     },
     {
       "num": 5443,
@@ -8831,7 +8830,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Dom 27/12 15:14",
+      "eta_txt": "Termina: Dom 27/12 15:17",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8839,7 +8838,7 @@
       "nombre_bonito": "Aeropuerto9 hitachi c3 · trozo 40 42 hitachi 05 en el 3 n03",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 20
+      "orden_real": 19
     },
     {
       "num": 5444,
@@ -8850,7 +8849,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Dom 27/12 15:37",
+      "eta_txt": "Termina: Dom 27/12 15:40",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8858,7 +8857,7 @@
       "nombre_bonito": "Auto8 · trozo 1 3 bjv3 postura una vez n10",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 21
+      "orden_real": 20
     },
     {
       "num": 5445,
@@ -8869,7 +8868,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Dom 27/12 16:00",
+      "eta_txt": "Termina: Dom 27/12 16:03",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8877,7 +8876,7 @@
       "nombre_bonito": "Hipnosis3 epilogo2 · trozo 3 5 chasquido de lado y bjv3 n05",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 22
+      "orden_real": 21
     },
     {
       "num": 5446,
@@ -8888,7 +8887,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 16:08",
+      "eta_txt": "Termina: Dom 27/12 16:11",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8896,7 +8895,7 @@
       "nombre_bonito": "Cena jin sun v10 · trozo 16 16 cara en su regazo n10",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 23
+      "orden_real": 22
     },
     {
       "num": 5447,
@@ -8907,7 +8906,7 @@
       "n_esl": 6,
       "generados": 0,
       "horas": 0.7599999999999999,
-      "eta_txt": "Termina: Dom 27/12 16:53",
+      "eta_txt": "Termina: Dom 27/12 16:56",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8915,7 +8914,7 @@
       "nombre_bonito": "Jin departamento pov v3 · trozo 12 17 masca y mirada cerca n11",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 24
+      "orden_real": 23
     },
     {
       "num": 5448,
@@ -8926,7 +8925,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 17:01",
+      "eta_txt": "Termina: Dom 27/12 17:04",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8934,7 +8933,7 @@
       "nombre_bonito": "Secretaria12 · trozo 10 10 cara de lado n09",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 25
+      "orden_real": 24
     },
     {
       "num": 5449,
@@ -8945,7 +8944,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Dom 27/12 17:16",
+      "eta_txt": "Termina: Dom 27/12 17:19",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8953,7 +8952,7 @@
       "nombre_bonito": "Noche fiesta7 · trozo 16 17 manos que se mueven n04",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 26
+      "orden_real": 25
     },
     {
       "num": 5450,
@@ -8964,7 +8963,7 @@
       "n_esl": 6,
       "generados": 0,
       "horas": 0.7599999999999999,
-      "eta_txt": "Termina: Dom 27/12 18:02",
+      "eta_txt": "Termina: Dom 27/12 18:05",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8972,7 +8971,7 @@
       "nombre_bonito": "Cris darky manoseo5 · trozo 22 27 n03",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 27
+      "orden_real": 26
     },
     {
       "num": 5451,
@@ -8983,7 +8982,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 18:09",
+      "eta_txt": "Termina: Dom 27/12 18:12",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8991,7 +8990,7 @@
       "nombre_bonito": "Nalgadas perrito3",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 28
+      "orden_real": 27
     },
     {
       "num": 5452,
@@ -9002,7 +9001,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 18:17",
+      "eta_txt": "Termina: Dom 27/12 18:20",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9010,7 +9009,7 @@
       "nombre_bonito": "Nalgadas boca abajo3",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 29
+      "orden_real": 28
     },
     {
       "num": 5453,
@@ -9021,7 +9020,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 18:24",
+      "eta_txt": "Termina: Dom 27/12 18:27",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9029,7 +9028,7 @@
       "nombre_bonito": "Nalgadas regazo sentado2",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 30
+      "orden_real": 29
     },
     {
       "num": 5454,
@@ -9040,7 +9039,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Dom 27/12 18:32",
+      "eta_txt": "Termina: Dom 27/12 18:35",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9048,7 +9047,7 @@
       "nombre_bonito": "105039 i2v nalgadai2vsp2",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 31
+      "orden_real": 30
     },
     {
       "num": 5455,
@@ -9059,7 +9058,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.13333333333333333,
-      "eta_txt": "Termina: Dom 27/12 19:10",
+      "eta_txt": "Termina: Dom 27/12 19:13",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9067,7 +9066,7 @@
       "nombre_bonito": "MUSICA NOVELA TELEFONO",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 38
+      "orden_real": 37
     },
     {
       "num": 5456,
@@ -9078,7 +9077,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.13333333333333333,
-      "eta_txt": "Termina: Dom 27/12 19:18",
+      "eta_txt": "Termina: Dom 27/12 19:21",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9086,7 +9085,7 @@
       "nombre_bonito": "MUSICA NOVELA BAR",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 39
+      "orden_real": 38
     },
     {
       "num": 5457,
@@ -9097,7 +9096,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.13333333333333333,
-      "eta_txt": "Termina: Dom 27/12 19:26",
+      "eta_txt": "Termina: Dom 27/12 19:29",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9105,7 +9104,7 @@
       "nombre_bonito": "MUSICA NOVELA TARDE",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 40
+      "orden_real": 39
     },
     {
       "num": 5458,
@@ -9116,7 +9115,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.13333333333333333,
-      "eta_txt": "Termina: Dom 27/12 19:34",
+      "eta_txt": "Termina: Dom 27/12 19:37",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9124,7 +9123,7 @@
       "nombre_bonito": "MUSICA NOVELA CALLE",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 41
+      "orden_real": 40
     },
     {
       "num": 5459,
@@ -9135,7 +9134,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.13333333333333333,
-      "eta_txt": "Termina: Dom 27/12 19:42",
+      "eta_txt": "Termina: Dom 27/12 19:45",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9143,7 +9142,7 @@
       "nombre_bonito": "MUSICA NOVELA INQUIETUD",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 42
+      "orden_real": 41
     }
   ],
   "espera": [
