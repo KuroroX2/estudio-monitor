@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-27 14:21:57",
+  "timestamp": "2026-12-27 14:29:28",
   "corriendo": {
     "nombre": "WEB_1227_bolas_i2v_autor2",
     "hora": "14:20",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 67,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 19,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 26,
-    "pendientes_clips": 46,
+    "pendientes_clips": 45,
     "hechos7_trabajos": 476,
     "hechos7_clips": 867,
     "hechos7_horas": 114.55333333333331,
-    "eslabones_hechos": 14252,
+    "eslabones_hechos": 14253,
     "eslabones_totales": 14298,
-    "horas_hechas": 1880.7616666667914,
-    "horas_restantes": 5.826666666666667,
+    "horas_hechas": 1880.8883333334581,
+    "horas_restantes": 5.7,
     "fecha_fin_estimada": "Dom 27/12 20:11"
   },
   "items": [
@@ -8409,7 +8409,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Dom 27/12 14:29",
       "es_activa": true,
