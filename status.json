@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-27 02:04:34",
+  "timestamp": "2026-12-27 02:15:12",
   "corriendo": {
     "nombre": "WEB_1206_cris_darky_manoseo5_frag_22_27_n02",
     "hora": "01:30",
-    "eslabon_actual": 4,
+    "eslabon_actual": 5,
     "eslabon_total": 6,
-    "horas_rest": 0.37999999999999995,
+    "horas_rest": 0.2533333333333333,
     "suelto": true,
     "clip_info": {
-      "num_esl": 4,
+      "num_esl": 5,
       "tot_esl": 6,
-      "elapsed": 409,
+      "elapsed": 494,
       "paso_num": 1,
       "paso_str": "Generando (ComfyUI aun no reporta el paso)",
       "pct": 0.15,
@@ -20,15 +20,15 @@
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 2,
-    "pendientes_clips": 3,
+    "pendientes_clips": 2,
     "hechos7_trabajos": 454,
     "hechos7_clips": 858,
     "hechos7_horas": 112.72999999999999,
-    "eslabones_hechos": 14190,
+    "eslabones_hechos": 14191,
     "eslabones_totales": 14193,
-    "horas_hechas": 1872.225000000123,
-    "horas_restantes": 0.39666666666666667,
-    "fecha_fin_estimada": "Dom 27/12 02:28"
+    "horas_hechas": 1872.3516666667895,
+    "horas_restantes": 0.27,
+    "fecha_fin_estimada": "Dom 27/12 02:31"
   },
   "items": [
     {
@@ -8210,9 +8210,9 @@
       "serie": "",
       "episodio": null,
       "n_esl": 6,
-      "generados": 3,
+      "generados": 4,
       "horas": 0.7599999999999999,
-      "eta_txt": "Termina: Dom 27/12 02:27",
+      "eta_txt": "Termina: Dom 27/12 02:30",
       "es_activa": true,
       "es_hecha": false,
       "es_fallo": false,
@@ -8231,7 +8231,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.016666666666666666,
-      "eta_txt": "Termina: Dom 27/12 02:28",
+      "eta_txt": "Termina: Dom 27/12 02:31",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
