@@ -1,34 +1,34 @@
 {
-  "timestamp": "2026-12-28 12:55:25",
+  "timestamp": "2026-12-28 12:56:35",
   "corriendo": {
-    "nombre": "WEB_1228_freeze_original_i2v3",
-    "hora": "12:45",
+    "nombre": "WEB_1228_freeze_darky_foto",
+    "hora": "12:56",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.0,
-    "suelto": false,
+    "horas_rest": 0.12666666666666665,
+    "suelto": true,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 6,
-      "paso_num": 6,
-      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
-      "pct": 1.0,
+      "elapsed": 31,
+      "paso_num": 1,
+      "paso_str": "Cargando modelos en VRAM (~40s)",
+      "pct": 0.1,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
-    "pendientes_trabajos": 28,
+    "pendientes_trabajos": 27,
     "pendientes_clips": 58,
     "hechos7_trabajos": 503,
-    "hechos7_clips": 914,
-    "hechos7_horas": 120.32333333333332,
+    "hechos7_clips": 911,
+    "hechos7_horas": 119.94333333333331,
     "eslabones_hechos": 14382,
     "eslabones_totales": 14440,
     "horas_hechas": 1897.2283333334613,
     "horas_restantes": 7.346666666666667,
-    "fecha_fin_estimada": "Lun 28/12 20:16"
+    "fecha_fin_estimada": "Lun 28/12 20:17"
   },
   "items": [
     {
@@ -5612,24 +5612,6 @@
       "no_arranca": false
     },
     {
-      "num": 3042,
-      "nombre": "WEB_1206_darky_servicio_matutino_pov2_frag_5_8_bjv3_lengua_y_cama_n04",
-      "tipo": "Prueba",
-      "serie": "",
-      "episodio": null,
-      "n_esl": 4,
-      "generados": 4,
-      "horas": 0.5066666666666666,
-      "eta_txt": "Terminó: Lun 21/12 12:55",
-      "es_activa": false,
-      "es_hecha": true,
-      "es_fallo": false,
-      "es_reintento": false,
-      "nombre_bonito": "Darky servicio matutino pov2 · trozo 5 8 bjv3 lengua y cama n04",
-      "fin_ts": "2026-12-21 12:55",
-      "no_arranca": false
-    },
-    {
       "num": 3043,
       "nombre": "WEB_1206_jin_departamento_pov_v3_frag_12_17_masca_y_mirada_cerca_n05",
       "tipo": "Prueba",
@@ -9058,15 +9040,14 @@
       "n_esl": 1,
       "generados": 1,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 12:55",
-      "es_activa": true,
-      "es_hecha": false,
+      "eta_txt": "Terminó: Lun 28/12 12:55",
+      "es_activa": false,
+      "es_hecha": true,
       "es_fallo": false,
-      "es_reintento": null,
+      "es_reintento": false,
       "nombre_bonito": "Freeze original i2v3",
-      "no_arranca": false,
-      "seccion": "prioridad",
-      "orden_real": 1
+      "fin_ts": "2026-12-28 12:55",
+      "no_arranca": false
     },
     {
       "num": 5476,
@@ -9077,15 +9058,15 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 13:03",
-      "es_activa": false,
+      "eta_txt": "Termina: Lun 28/12 13:04",
+      "es_activa": true,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "nombre_bonito": "Freeze darky foto",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 2
+      "orden_real": 1
     },
     {
       "num": 5477,
@@ -9096,7 +9077,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Lun 28/12 17:51",
+      "eta_txt": "Termina: Lun 28/12 17:52",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9104,7 +9085,7 @@
       "nombre_bonito": "FOTO 1228 freeze darky",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 24
+      "orden_real": 23
     },
     {
       "num": 5478,
@@ -9115,7 +9096,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 13:10",
+      "eta_txt": "Termina: Lun 28/12 13:11",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9123,7 +9104,7 @@
       "nombre_bonito": "Freeze darky i2v",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 3
+      "orden_real": 2
     },
     {
       "num": 5479,
@@ -9134,7 +9115,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 13:18",
+      "eta_txt": "Termina: Lun 28/12 13:19",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9142,7 +9123,7 @@
       "nombre_bonito": "Freeze bukkake",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 4
+      "orden_real": 3
     },
     {
       "num": 5480,
@@ -9171,7 +9152,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 13:25",
+      "eta_txt": "Termina: Lun 28/12 13:26",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9179,7 +9160,7 @@
       "nombre_bonito": "Icy nalgada spank",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 5
+      "orden_real": 4
     },
     {
       "num": 5482,
@@ -9190,7 +9171,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 13:33",
+      "eta_txt": "Termina: Lun 28/12 13:34",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9198,7 +9179,7 @@
       "nombre_bonito": "Icy nalgada icy",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 6
+      "orden_real": 5
     },
     {
       "num": 5483,
@@ -9209,7 +9190,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Lun 28/12 17:51",
+      "eta_txt": "Termina: Lun 28/12 17:52",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9217,7 +9198,7 @@
       "nombre_bonito": "Montaje: Icy nalgada",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 25
+      "orden_real": 24
     },
     {
       "num": 5484,
@@ -9228,7 +9209,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 13:41",
+      "eta_txt": "Termina: Lun 28/12 13:42",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9236,7 +9217,7 @@
       "nombre_bonito": "Icy receta a sola",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 7
+      "orden_real": 6
     },
     {
       "num": 5485,
@@ -9247,7 +9228,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 13:48",
+      "eta_txt": "Termina: Lun 28/12 13:49",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9255,7 +9236,7 @@
       "nombre_bonito": "Icy receta b mesa",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 8
+      "orden_real": 7
     },
     {
       "num": 5486,
@@ -9266,7 +9247,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 13:56",
+      "eta_txt": "Termina: Lun 28/12 13:57",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9274,7 +9255,7 @@
       "nombre_bonito": "Icy receta c club",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 9
+      "orden_real": 8
     },
     {
       "num": 5487,
@@ -9285,7 +9266,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 14:03",
+      "eta_txt": "Termina: Lun 28/12 14:04",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9293,7 +9274,7 @@
       "nombre_bonito": "Icy receta d cama atada",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 10
+      "orden_real": 9
     },
     {
       "num": 5488,
@@ -9304,7 +9285,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 14:11",
+      "eta_txt": "Termina: Lun 28/12 14:12",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9312,7 +9293,7 @@
       "nombre_bonito": "Icy receta a todos",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 11
+      "orden_real": 10
     },
     {
       "num": 5489,
@@ -9323,7 +9304,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 14:19",
+      "eta_txt": "Termina: Lun 28/12 14:20",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9331,7 +9312,7 @@
       "nombre_bonito": "Icy receta c todos",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 12
+      "orden_real": 11
     },
     {
       "num": 5490,
@@ -9342,7 +9323,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Lun 28/12 17:51",
+      "eta_txt": "Termina: Lun 28/12 17:52",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9350,7 +9331,7 @@
       "nombre_bonito": "Montaje: Icy todos",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 26
+      "orden_real": 25
     },
     {
       "num": 5491,
@@ -9361,7 +9342,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Lun 28/12 14:41",
+      "eta_txt": "Termina: Lun 28/12 14:42",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9369,7 +9350,7 @@
       "nombre_bonito": "Aeropuerto9 hitachi c3 · trozo 40 42 hitachi 05 en el 3 n04",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 13
+      "orden_real": 12
     },
     {
       "num": 5492,
@@ -9380,7 +9361,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 14:49",
+      "eta_txt": "Termina: Lun 28/12 14:50",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9388,7 +9369,7 @@
       "nombre_bonito": "Cena jin sun v10 · trozo 16 16 cara en su regazo n11",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 14
+      "orden_real": 13
     },
     {
       "num": 5493,
@@ -9399,7 +9380,7 @@
       "n_esl": 6,
       "generados": 0,
       "horas": 0.7599999999999999,
-      "eta_txt": "Termina: Lun 28/12 15:35",
+      "eta_txt": "Termina: Lun 28/12 15:36",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9407,7 +9388,7 @@
       "nombre_bonito": "Jin departamento pov v3 · trozo 12 17 masca y mirada cerca n12",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 15
+      "orden_real": 14
     },
     {
       "num": 5494,
@@ -9418,7 +9399,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 15:42",
+      "eta_txt": "Termina: Lun 28/12 15:43",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9426,7 +9407,7 @@
       "nombre_bonito": "Secretaria12 · trozo 10 10 cara de lado n10",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 16
+      "orden_real": 15
     },
     {
       "num": 5495,
@@ -9437,7 +9418,7 @@
       "n_esl": 6,
       "generados": 0,
       "horas": 0.7599999999999999,
-      "eta_txt": "Termina: Lun 28/12 16:28",
+      "eta_txt": "Termina: Lun 28/12 16:29",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9445,7 +9426,7 @@
       "nombre_bonito": "Cris darky manoseo5 · trozo 22 27 n04",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 17
+      "orden_real": 16
     },
     {
       "num": 5496,
@@ -9456,7 +9437,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Lun 28/12 16:43",
+      "eta_txt": "Termina: Lun 28/12 16:44",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9464,7 +9445,7 @@
       "nombre_bonito": "Darky azafata pov v8 · trozo 3 4 de pie sin corte n02",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 18
+      "orden_real": 17
     },
     {
       "num": 5497,
@@ -9475,7 +9456,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Lun 28/12 16:58",
+      "eta_txt": "Termina: Lun 28/12 16:59",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9483,7 +9464,7 @@
       "nombre_bonito": "Darky azafata pov v8 · trozo 11 12 cara final n02",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 19
+      "orden_real": 18
     },
     {
       "num": 5498,
@@ -9494,7 +9475,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Lun 28/12 17:29",
+      "eta_txt": "Termina: Lun 28/12 17:30",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9502,7 +9483,7 @@
       "nombre_bonito": "Chasquido metro6 notas · trozo 42 45 anden conversan y mano n10",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 20
+      "orden_real": 19
     },
     {
       "num": 5499,
@@ -9513,7 +9494,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 17:36",
+      "eta_txt": "Termina: Lun 28/12 17:37",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9521,7 +9502,7 @@
       "nombre_bonito": "Bolas i2v plora",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 21
+      "orden_real": 20
     },
     {
       "num": 5500,
@@ -9532,7 +9513,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 17:44",
+      "eta_txt": "Termina: Lun 28/12 17:45",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9540,7 +9521,7 @@
       "nombre_bonito": "Tijeras autor2",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 22
+      "orden_real": 21
     },
     {
       "num": 5501,
@@ -9551,7 +9532,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 17:51",
+      "eta_txt": "Termina: Lun 28/12 17:52",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9559,7 +9540,7 @@
       "nombre_bonito": "Fotoi2v mm cuatro4",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 23
+      "orden_real": 22
     },
     {
       "num": 5502,
@@ -9570,7 +9551,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Lun 28/12 17:51",
+      "eta_txt": "Termina: Lun 28/12 17:52",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9578,7 +9559,7 @@
       "nombre_bonito": "Montaje: Notas",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 27
+      "orden_real": 26
     },
     {
       "num": 5503,
@@ -9607,7 +9588,7 @@
       "n_esl": 19,
       "generados": 0,
       "horas": 2.4066666666666667,
-      "eta_txt": "Termina: Lun 28/12 20:16",
+      "eta_txt": "Termina: Lun 28/12 20:17",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9615,7 +9596,7 @@
       "nombre_bonito": "Paja rusa v2",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 28
+      "orden_real": 27
     }
   ],
   "espera": [
