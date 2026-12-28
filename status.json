@@ -1,34 +1,34 @@
 {
-  "timestamp": "2026-12-28 14:07:38",
+  "timestamp": "2026-12-28 14:08:55",
   "corriendo": {
-    "nombre": "WEB_1228_icy_receta_c_club",
-    "hora": "13:58",
+    "nombre": "WEB_1228_icy_receta_d_cama_atada",
+    "hora": "14:07",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.0,
-    "suelto": false,
+    "horas_rest": 0.12666666666666665,
+    "suelto": true,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 26,
-      "paso_num": 6,
-      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
-      "pct": 1.0,
+      "elapsed": 61,
+      "paso_num": 1,
+      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
+      "pct": 0.15,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
-    "pendientes_trabajos": 20,
+    "pendientes_trabajos": 19,
     "pendientes_clips": 50,
     "hechos7_trabajos": 508,
-    "hechos7_clips": 916,
-    "hechos7_horas": 120.57666666666665,
+    "hechos7_clips": 911,
+    "hechos7_horas": 119.94333333333331,
     "eslabones_hechos": 14389,
     "eslabones_totales": 14440,
     "horas_hechas": 1898.1150000001287,
     "horas_restantes": 6.333333333333333,
-    "fecha_fin_estimada": "Lun 28/12 20:27"
+    "fecha_fin_estimada": "Lun 28/12 20:28"
   },
   "items": [
     {
@@ -5594,24 +5594,6 @@
       "no_arranca": false
     },
     {
-      "num": 3043,
-      "nombre": "WEB_1206_jin_departamento_pov_v3_frag_12_17_masca_y_mirada_cerca_n05",
-      "tipo": "Prueba",
-      "serie": "",
-      "episodio": null,
-      "n_esl": 6,
-      "generados": 6,
-      "horas": 0.7599999999999999,
-      "eta_txt": "Terminó: Lun 21/12 14:07",
-      "es_activa": false,
-      "es_hecha": true,
-      "es_fallo": false,
-      "es_reintento": false,
-      "nombre_bonito": "Jin departamento pov v3 · trozo 12 17 masca y mirada cerca n05",
-      "fin_ts": "2026-12-21 14:07",
-      "no_arranca": false
-    },
-    {
       "num": 3044,
       "nombre": "WEB_1206_tele7_frag_12_14_cara_mas_cerca_n04",
       "tipo": "Prueba",
@@ -9058,7 +9040,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Lun 28/12 18:03",
+      "eta_txt": "Termina: Lun 28/12 18:04",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9066,7 +9048,7 @@
       "nombre_bonito": "FOTO 1228 freeze darky",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 16
+      "orden_real": 15
     },
     {
       "num": 5478,
@@ -9167,7 +9149,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Lun 28/12 18:03",
+      "eta_txt": "Termina: Lun 28/12 18:04",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9175,7 +9157,7 @@
       "nombre_bonito": "Montaje: Icy nalgada",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 17
+      "orden_real": 16
     },
     {
       "num": 5484,
@@ -9222,15 +9204,14 @@
       "n_esl": 1,
       "generados": 1,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 14:07",
-      "es_activa": true,
-      "es_hecha": false,
+      "eta_txt": "Terminó: Lun 28/12 14:07",
+      "es_activa": false,
+      "es_hecha": true,
       "es_fallo": false,
-      "es_reintento": null,
+      "es_reintento": false,
       "nombre_bonito": "Icy receta c club",
-      "no_arranca": false,
-      "seccion": "prioridad",
-      "orden_real": 1
+      "fin_ts": "2026-12-28 14:07",
+      "no_arranca": false
     },
     {
       "num": 5487,
@@ -9241,15 +9222,15 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 14:15",
-      "es_activa": false,
+      "eta_txt": "Termina: Lun 28/12 14:16",
+      "es_activa": true,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "nombre_bonito": "Icy receta d cama atada",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 2
+      "orden_real": 1
     },
     {
       "num": 5488,
@@ -9260,7 +9241,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 14:22",
+      "eta_txt": "Termina: Lun 28/12 14:24",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9268,7 +9249,7 @@
       "nombre_bonito": "Icy receta a todos",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 3
+      "orden_real": 2
     },
     {
       "num": 5489,
@@ -9279,7 +9260,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 14:30",
+      "eta_txt": "Termina: Lun 28/12 14:31",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9287,7 +9268,7 @@
       "nombre_bonito": "Icy receta c todos",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 4
+      "orden_real": 3
     },
     {
       "num": 5490,
@@ -9298,7 +9279,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Lun 28/12 18:03",
+      "eta_txt": "Termina: Lun 28/12 18:04",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9306,7 +9287,7 @@
       "nombre_bonito": "Montaje: Icy todos",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 18
+      "orden_real": 17
     },
     {
       "num": 5491,
@@ -9317,7 +9298,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Lun 28/12 14:53",
+      "eta_txt": "Termina: Lun 28/12 14:54",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9325,7 +9306,7 @@
       "nombre_bonito": "Aeropuerto9 hitachi c3 · trozo 40 42 hitachi 05 en el 3 n04",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 5
+      "orden_real": 4
     },
     {
       "num": 5492,
@@ -9336,7 +9317,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 15:00",
+      "eta_txt": "Termina: Lun 28/12 15:02",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9344,7 +9325,7 @@
       "nombre_bonito": "Cena jin sun v10 · trozo 16 16 cara en su regazo n11",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 6
+      "orden_real": 5
     },
     {
       "num": 5493,
@@ -9355,7 +9336,7 @@
       "n_esl": 6,
       "generados": 0,
       "horas": 0.7599999999999999,
-      "eta_txt": "Termina: Lun 28/12 15:46",
+      "eta_txt": "Termina: Lun 28/12 15:47",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9363,7 +9344,7 @@
       "nombre_bonito": "Jin departamento pov v3 · trozo 12 17 masca y mirada cerca n12",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 7
+      "orden_real": 6
     },
     {
       "num": 5494,
@@ -9374,7 +9355,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 15:54",
+      "eta_txt": "Termina: Lun 28/12 15:55",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9382,7 +9363,7 @@
       "nombre_bonito": "Secretaria12 · trozo 10 10 cara de lado n10",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 8
+      "orden_real": 7
     },
     {
       "num": 5495,
@@ -9393,7 +9374,7 @@
       "n_esl": 6,
       "generados": 0,
       "horas": 0.7599999999999999,
-      "eta_txt": "Termina: Lun 28/12 16:39",
+      "eta_txt": "Termina: Lun 28/12 16:40",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9401,7 +9382,7 @@
       "nombre_bonito": "Cris darky manoseo5 · trozo 22 27 n04",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 9
+      "orden_real": 8
     },
     {
       "num": 5496,
@@ -9412,7 +9393,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Lun 28/12 16:54",
+      "eta_txt": "Termina: Lun 28/12 16:56",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9420,7 +9401,7 @@
       "nombre_bonito": "Darky azafata pov v8 · trozo 3 4 de pie sin corte n02",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 10
+      "orden_real": 9
     },
     {
       "num": 5497,
@@ -9431,7 +9412,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Lun 28/12 17:10",
+      "eta_txt": "Termina: Lun 28/12 17:11",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9439,7 +9420,7 @@
       "nombre_bonito": "Darky azafata pov v8 · trozo 11 12 cara final n02",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 11
+      "orden_real": 10
     },
     {
       "num": 5498,
@@ -9450,7 +9431,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Lun 28/12 17:40",
+      "eta_txt": "Termina: Lun 28/12 17:41",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9458,7 +9439,7 @@
       "nombre_bonito": "Chasquido metro6 notas · trozo 42 45 anden conversan y mano n10",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 12
+      "orden_real": 11
     },
     {
       "num": 5499,
@@ -9469,7 +9450,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 17:48",
+      "eta_txt": "Termina: Lun 28/12 17:49",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9477,7 +9458,7 @@
       "nombre_bonito": "Bolas i2v plora",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 13
+      "orden_real": 12
     },
     {
       "num": 5500,
@@ -9488,7 +9469,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 17:55",
+      "eta_txt": "Termina: Lun 28/12 17:56",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9496,7 +9477,7 @@
       "nombre_bonito": "Tijeras autor2",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 14
+      "orden_real": 13
     },
     {
       "num": 5501,
@@ -9507,7 +9488,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Lun 28/12 18:03",
+      "eta_txt": "Termina: Lun 28/12 18:04",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9515,7 +9496,7 @@
       "nombre_bonito": "Fotoi2v mm cuatro4",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 15
+      "orden_real": 14
     },
     {
       "num": 5502,
@@ -9526,7 +9507,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Lun 28/12 18:03",
+      "eta_txt": "Termina: Lun 28/12 18:04",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9534,7 +9515,7 @@
       "nombre_bonito": "Montaje: Notas",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 19
+      "orden_real": 18
     },
     {
       "num": 5503,
@@ -9563,7 +9544,7 @@
       "n_esl": 19,
       "generados": 0,
       "horas": 2.4066666666666667,
-      "eta_txt": "Termina: Lun 28/12 20:27",
+      "eta_txt": "Termina: Lun 28/12 20:28",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -9571,7 +9552,7 @@
       "nombre_bonito": "Paja rusa v2",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 20
+      "orden_real": 19
     }
   ],
   "espera": [
