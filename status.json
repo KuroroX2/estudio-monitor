@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-28 08:52:51",
+  "timestamp": "2026-12-28 09:03:10",
   "corriendo": {
     "nombre": "WEB_1227_edificio_deseos_p3",
     "hora": "08:26",
-    "eslabon_actual": 4,
+    "eslabon_actual": 5,
     "eslabon_total": 11,
-    "horas_rest": 1.0133333333333332,
+    "horas_rest": 0.8866666666666666,
     "suelto": true,
     "clip_info": {
-      "num_esl": 4,
+      "num_esl": 5,
       "tot_esl": 11,
-      "elapsed": 66,
+      "elapsed": 176,
       "paso_num": 1,
       "paso_str": "Generando (ComfyUI aun no reporta el paso)",
       "pct": 0.15,
@@ -20,15 +20,15 @@
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 2,
-    "pendientes_clips": 17,
+    "pendientes_clips": 16,
     "hechos7_trabajos": 505,
     "hechos7_clips": 913,
     "hechos7_horas": 120.37999999999998,
-    "eslabones_hechos": 14359,
+    "eslabones_hechos": 14360,
     "eslabones_totales": 14376,
-    "horas_hechas": 1894.3150000001272,
-    "horas_restantes": 2.1533333333333333,
-    "fecha_fin_estimada": "Lun 28/12 11:02"
+    "horas_hechas": 1894.4416666667937,
+    "horas_restantes": 2.026666666666667,
+    "fecha_fin_estimada": "Lun 28/12 11:04"
   },
   "items": [
     {
@@ -9128,9 +9128,9 @@
       "serie": "",
       "episodio": null,
       "n_esl": 11,
-      "generados": 3,
+      "generados": 4,
       "horas": 1.3933333333333333,
-      "eta_txt": "Termina: Lun 28/12 09:53",
+      "eta_txt": "Termina: Lun 28/12 09:56",
       "es_activa": true,
       "es_hecha": false,
       "es_fallo": false,
@@ -9149,7 +9149,7 @@
       "n_esl": 9,
       "generados": 0,
       "horas": 1.14,
-      "eta_txt": "Termina: Lun 28/12 11:02",
+      "eta_txt": "Termina: Lun 28/12 11:04",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
