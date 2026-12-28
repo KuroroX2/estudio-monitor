@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-28 07:35:24",
+  "timestamp": "2026-12-28 07:43:12",
   "corriendo": {
     "nombre": "WEB_1227_edificio_deseos_p2",
     "hora": "07:01",
-    "eslabon_actual": 5,
+    "eslabon_actual": 6,
     "eslabon_total": 9,
-    "horas_rest": 0.6333333333333333,
+    "horas_rest": 0.5066666666666666,
     "suelto": true,
     "clip_info": {
-      "num_esl": 5,
+      "num_esl": 6,
       "tot_esl": 9,
-      "elapsed": 65,
+      "elapsed": 3,
       "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "paso_str": "Esperando hueco de GPU",
+      "pct": 0.05,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 3,
-    "pendientes_clips": 25,
+    "pendientes_clips": 24,
     "hechos7_trabajos": 504,
     "hechos7_clips": 904,
     "hechos7_horas": 119.23999999999998,
-    "eslabones_hechos": 14351,
+    "eslabones_hechos": 14352,
     "eslabones_totales": 14376,
-    "horas_hechas": 1893.3016666667936,
-    "horas_restantes": 3.1666666666666665,
+    "horas_hechas": 1893.4283333334604,
+    "horas_restantes": 3.04,
     "fecha_fin_estimada": "Lun 28/12 10:45"
   },
   "items": [
@@ -9110,7 +9110,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 9,
-      "generados": 4,
+      "generados": 5,
       "horas": 1.14,
       "eta_txt": "Termina: Lun 28/12 08:13",
       "es_activa": true,
