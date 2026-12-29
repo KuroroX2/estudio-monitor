@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-29 14:37:25",
+  "timestamp": "2026-12-29 14:45:03",
   "corriendo": {
     "nombre": "WEB_1229_la_mas_puta_p2",
     "hora": "14:17",
-    "eslabon_actual": 3,
+    "eslabon_actual": 4,
     "eslabon_total": 10,
-    "horas_rest": 1.0133333333333332,
+    "horas_rest": 0.8866666666666666,
     "suelto": true,
     "clip_info": {
-      "num_esl": 3,
+      "num_esl": 4,
       "tot_esl": 10,
-      "elapsed": 122,
+      "elapsed": 1,
       "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "paso_str": "Esperando hueco de GPU",
+      "pct": 0.05,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 29,
-    "pendientes_clips": 303,
+    "pendientes_clips": 302,
     "hechos7_trabajos": 466,
     "hechos7_clips": 876,
     "hechos7_horas": 115.45999999999998,
-    "eslabones_hechos": 14502,
+    "eslabones_hechos": 14503,
     "eslabones_totales": 14805,
-    "horas_hechas": 1912.4283333334658,
-    "horas_restantes": 38.38,
+    "horas_hechas": 1912.5550000001326,
+    "horas_restantes": 38.25333333333333,
     "fecha_fin_estimada": "Jue 31/12 05:00"
   },
   "items": [
@@ -5276,7 +5276,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 10,
-      "generados": 2,
+      "generados": 3,
       "horas": 1.2666666666666666,
       "eta_txt": "Termina: Mar 29/12 15:38",
       "es_activa": true,
