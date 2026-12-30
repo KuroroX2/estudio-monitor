@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-30 00:39:25",
+  "timestamp": "2026-12-30 00:49:53",
   "corriendo": {
     "nombre": "WEB_1206_darky_servicio_matutino_pov2_p1",
     "hora": "00:37",
@@ -10,7 +10,7 @@
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 4,
-      "elapsed": 86,
+      "elapsed": 714,
       "paso_num": 1,
       "paso_str": "Generando (ComfyUI aun no reporta el paso)",
       "pct": 0.15,
@@ -19,16 +19,16 @@
   },
   "dias_hechas": 7,
   "global": {
-    "pendientes_trabajos": 28,
-    "pendientes_clips": 279,
-    "hechos7_trabajos": 429,
-    "hechos7_clips": 881,
-    "hechos7_horas": 114.97666666666666,
+    "pendientes_trabajos": 30,
+    "pendientes_clips": 281,
+    "hechos7_trabajos": 428,
+    "hechos7_clips": 880,
+    "hechos7_horas": 114.84999999999998,
     "eslabones_hechos": 14554,
-    "eslabones_totales": 14833,
+    "eslabones_totales": 14835,
     "horas_hechas": 1919.0150000001336,
-    "horas_restantes": 35.34,
-    "fecha_fin_estimada": "Jue 31/12 11:59"
+    "horas_restantes": 35.593333333333334,
+    "fecha_fin_estimada": "Jue 31/12 12:25"
   },
   "items": [
     {
@@ -1721,24 +1721,6 @@
       "es_reintento": false,
       "nombre_bonito": "Montaje: Zigma camina v30",
       "fin_ts": "2026-12-23 02:11",
-      "no_arranca": false
-    },
-    {
-      "num": 2971,
-      "nombre": "WEB_1221_lo_gemidos_con",
-      "tipo": "Prueba",
-      "serie": "",
-      "episodio": null,
-      "n_esl": 1,
-      "generados": 1,
-      "horas": 0.12666666666666665,
-      "eta_txt": "Terminó: Mié 23/12 00:48",
-      "es_activa": false,
-      "es_hecha": true,
-      "es_fallo": false,
-      "es_reintento": false,
-      "nombre_bonito": "Lo gemidos con",
-      "fin_ts": "2026-12-23 00:48",
       "no_arranca": false
     },
     {
@@ -4684,7 +4666,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Mié 30/12 01:40",
+      "eta_txt": "Termina: Mié 30/12 02:05",
       "es_activa": true,
       "es_hecha": false,
       "es_fallo": false,
@@ -4692,7 +4674,7 @@
       "nombre_bonito": "Darky servicio matutino pov2 (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 2
+      "orden_real": 4
     },
     {
       "num": 3166,
@@ -4703,7 +4685,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Mié 30/12 02:10",
+      "eta_txt": "Termina: Mié 30/12 02:36",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4711,7 +4693,7 @@
       "nombre_bonito": "Darky servicio matutino pov2 (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 3
+      "orden_real": 5
     },
     {
       "num": 3167,
@@ -4722,7 +4704,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Mié 30/12 02:41",
+      "eta_txt": "Termina: Mié 30/12 03:06",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4730,10 +4712,48 @@
       "nombre_bonito": "Darky servicio matutino pov2 (parte 3)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 4
+      "orden_real": 6
     },
     {
       "num": 3168,
+      "nombre": "WEB_1230_semilla_igual_a",
+      "tipo": "Prueba",
+      "serie": "",
+      "episodio": null,
+      "n_esl": 1,
+      "generados": 0,
+      "horas": 0.12666666666666665,
+      "eta_txt": "Termina: Mié 30/12 00:57",
+      "es_activa": false,
+      "es_hecha": false,
+      "es_fallo": false,
+      "es_reintento": null,
+      "nombre_bonito": "Semilla igual a",
+      "no_arranca": false,
+      "seccion": "prioridad",
+      "orden_real": 1
+    },
+    {
+      "num": 3169,
+      "nombre": "WEB_1230_semilla_igual_b",
+      "tipo": "Prueba",
+      "serie": "",
+      "episodio": null,
+      "n_esl": 1,
+      "generados": 0,
+      "horas": 0.12666666666666665,
+      "eta_txt": "Termina: Mié 30/12 01:05",
+      "es_activa": false,
+      "es_hecha": false,
+      "es_fallo": false,
+      "es_reintento": null,
+      "nombre_bonito": "Semilla igual b",
+      "no_arranca": false,
+      "seccion": "prioridad",
+      "orden_real": 2
+    },
+    {
+      "num": 3170,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_42_45_anden_conversan_y_mano_n11",
       "tipo": "Prueba",
       "serie": "",
@@ -4741,7 +4761,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Mié 30/12 01:09",
+      "eta_txt": "Termina: Mié 30/12 01:35",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4749,10 +4769,10 @@
       "nombre_bonito": "Chasquido metro6 notas · trozo 42 45 anden conversan y mano n11",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 1
+      "orden_real": 3
     },
     {
-      "num": 3169,
+      "num": 3171,
       "nombre": "WEB_1206_jin_darky_psiquico_v5",
       "tipo": "Pelicula",
       "serie": "",
@@ -4760,7 +4780,7 @@
       "n_esl": 14,
       "generados": 0,
       "horas": 1.7733333333333332,
-      "eta_txt": "Termina: Mié 30/12 04:27",
+      "eta_txt": "Termina: Mié 30/12 04:53",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4768,10 +4788,10 @@
       "nombre_bonito": "Jin darky psiquico v5",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 5
+      "orden_real": 7
     },
     {
-      "num": 3170,
+      "num": 3172,
       "nombre": "WEB_1206_tele7",
       "tipo": "Minipelicula",
       "serie": "",
@@ -4779,7 +4799,7 @@
       "n_esl": 14,
       "generados": 0,
       "horas": 1.7733333333333332,
-      "eta_txt": "Termina: Mié 30/12 06:13",
+      "eta_txt": "Termina: Mié 30/12 06:39",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4787,10 +4807,10 @@
       "nombre_bonito": "Tele7",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 6
+      "orden_real": 8
     },
     {
-      "num": 3171,
+      "num": 3173,
       "nombre": "WEB_1203_noche_fiesta7_p1",
       "tipo": "Pelicula",
       "serie": "",
@@ -4798,7 +4818,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mié 30/12 06:36",
+      "eta_txt": "Termina: Mié 30/12 07:02",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4806,10 +4826,10 @@
       "nombre_bonito": "Noche fiesta7 (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 7
+      "orden_real": 9
     },
     {
-      "num": 3172,
+      "num": 3174,
       "nombre": "WEB_1203_noche_fiesta7_p2",
       "tipo": "Pelicula",
       "serie": "",
@@ -4817,7 +4837,7 @@
       "n_esl": 9,
       "generados": 0,
       "horas": 1.14,
-      "eta_txt": "Termina: Mié 30/12 07:45",
+      "eta_txt": "Termina: Mié 30/12 08:10",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4825,10 +4845,10 @@
       "nombre_bonito": "Noche fiesta7 (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 8
+      "orden_real": 10
     },
     {
-      "num": 3173,
+      "num": 3175,
       "nombre": "WEB_1203_noche_fiesta7_p3",
       "tipo": "Pelicula",
       "serie": "",
@@ -4836,7 +4856,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mié 30/12 08:07",
+      "eta_txt": "Termina: Mié 30/12 08:33",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4844,10 +4864,10 @@
       "nombre_bonito": "Noche fiesta7 (parte 3)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 9
+      "orden_real": 11
     },
     {
-      "num": 3174,
+      "num": 3176,
       "nombre": "WEB_1203_noche_fiesta7_p4",
       "tipo": "Pelicula",
       "serie": "",
@@ -4855,7 +4875,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Mié 30/12 08:30",
+      "eta_txt": "Termina: Mié 30/12 08:56",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4863,10 +4883,10 @@
       "nombre_bonito": "Noche fiesta7 (parte 4)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 10
+      "orden_real": 12
     },
     {
-      "num": 3175,
+      "num": 3177,
       "nombre": "WEB_1203_noche_fiesta7_p5",
       "tipo": "Pelicula",
       "serie": "",
@@ -4874,7 +4894,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Mié 30/12 08:45",
+      "eta_txt": "Termina: Mié 30/12 09:11",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4882,10 +4902,10 @@
       "nombre_bonito": "Noche fiesta7 (parte 5)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 11
+      "orden_real": 13
     },
     {
-      "num": 3176,
+      "num": 3178,
       "nombre": "WEB_1203_noche_fiesta7_p6",
       "tipo": "Pelicula",
       "serie": "",
@@ -4893,7 +4913,7 @@
       "n_esl": 10,
       "generados": 0,
       "horas": 1.2666666666666666,
-      "eta_txt": "Termina: Mié 30/12 10:01",
+      "eta_txt": "Termina: Mié 30/12 10:27",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4901,10 +4921,10 @@
       "nombre_bonito": "Noche fiesta7 (parte 6)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 12
+      "orden_real": 14
     },
     {
-      "num": 3177,
+      "num": 3179,
       "nombre": "WEB_1202_sun_darky6_p1",
       "tipo": "Pelicula",
       "serie": "",
@@ -4912,7 +4932,7 @@
       "n_esl": 10,
       "generados": 0,
       "horas": 1.2666666666666666,
-      "eta_txt": "Termina: Mié 30/12 11:17",
+      "eta_txt": "Termina: Mié 30/12 11:43",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4920,10 +4940,10 @@
       "nombre_bonito": "Sun darky6 (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 13
+      "orden_real": 15
     },
     {
-      "num": 3178,
+      "num": 3180,
       "nombre": "WEB_1202_sun_darky6_p2",
       "tipo": "Pelicula",
       "serie": "",
@@ -4931,7 +4951,7 @@
       "n_esl": 12,
       "generados": 0,
       "horas": 1.5199999999999998,
-      "eta_txt": "Termina: Mié 30/12 12:49",
+      "eta_txt": "Termina: Mié 30/12 13:14",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4939,10 +4959,10 @@
       "nombre_bonito": "Sun darky6 (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 14
+      "orden_real": 16
     },
     {
-      "num": 3179,
+      "num": 3181,
       "nombre": "WEB_1202_rockstar11_p1",
       "tipo": "Pelicula",
       "serie": "",
@@ -4950,7 +4970,7 @@
       "n_esl": 8,
       "generados": 0,
       "horas": 1.0133333333333332,
-      "eta_txt": "Termina: Mié 30/12 13:49",
+      "eta_txt": "Termina: Mié 30/12 14:15",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4958,10 +4978,10 @@
       "nombre_bonito": "Rockstar11 (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 15
+      "orden_real": 17
     },
     {
-      "num": 3180,
+      "num": 3182,
       "nombre": "WEB_1202_rockstar11_p2",
       "tipo": "Pelicula",
       "serie": "",
@@ -4969,7 +4989,7 @@
       "n_esl": 14,
       "generados": 0,
       "horas": 1.7733333333333332,
-      "eta_txt": "Termina: Mié 30/12 15:36",
+      "eta_txt": "Termina: Mié 30/12 16:01",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4977,10 +4997,10 @@
       "nombre_bonito": "Rockstar11 (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 16
+      "orden_real": 18
     },
     {
-      "num": 3181,
+      "num": 3183,
       "nombre": "WEB_1203_aeropuerto10_p1",
       "tipo": "Pelicula",
       "serie": "",
@@ -4988,7 +5008,7 @@
       "n_esl": 13,
       "generados": 0,
       "horas": 1.6466666666666667,
-      "eta_txt": "Termina: Mié 30/12 17:15",
+      "eta_txt": "Termina: Mié 30/12 17:40",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4996,10 +5016,10 @@
       "nombre_bonito": "Aeropuerto10 (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 17
+      "orden_real": 19
     },
     {
-      "num": 3182,
+      "num": 3184,
       "nombre": "WEB_1203_aeropuerto10_p2",
       "tipo": "Pelicula",
       "serie": "",
@@ -5007,7 +5027,7 @@
       "n_esl": 20,
       "generados": 0,
       "horas": 2.533333333333333,
-      "eta_txt": "Termina: Mié 30/12 19:47",
+      "eta_txt": "Termina: Mié 30/12 20:12",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -5015,10 +5035,10 @@
       "nombre_bonito": "Aeropuerto10 (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 18
+      "orden_real": 20
     },
     {
-      "num": 3183,
+      "num": 3185,
       "nombre": "WEB_1203_aeropuerto10_p3",
       "tipo": "Pelicula",
       "serie": "",
@@ -5026,7 +5046,7 @@
       "n_esl": 18,
       "generados": 0,
       "horas": 2.28,
-      "eta_txt": "Termina: Mié 30/12 22:03",
+      "eta_txt": "Termina: Mié 30/12 22:29",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -5034,10 +5054,10 @@
       "nombre_bonito": "Aeropuerto10 (parte 3)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 19
+      "orden_real": 21
     },
     {
-      "num": 3184,
+      "num": 3186,
       "nombre": "WEB_1203_aeropuerto10_p4",
       "tipo": "Pelicula",
       "serie": "",
@@ -5045,7 +5065,7 @@
       "n_esl": 6,
       "generados": 0,
       "horas": 0.7599999999999999,
-      "eta_txt": "Termina: Mié 30/12 22:49",
+      "eta_txt": "Termina: Mié 30/12 23:15",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -5053,10 +5073,10 @@
       "nombre_bonito": "Aeropuerto10 (parte 4)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 20
+      "orden_real": 22
     },
     {
-      "num": 3185,
+      "num": 3187,
       "nombre": "WEB_1203_fembot8_p1",
       "tipo": "Pelicula",
       "serie": "",
@@ -5064,7 +5084,7 @@
       "n_esl": 13,
       "generados": 0,
       "horas": 1.6466666666666667,
-      "eta_txt": "Termina: Jue 31/12 00:28",
+      "eta_txt": "Termina: Jue 31/12 00:53",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -5072,10 +5092,10 @@
       "nombre_bonito": "Fembot8 (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 21
+      "orden_real": 23
     },
     {
-      "num": 3186,
+      "num": 3188,
       "nombre": "WEB_1203_fembot8_p2",
       "tipo": "Pelicula",
       "serie": "",
@@ -5083,7 +5103,7 @@
       "n_esl": 8,
       "generados": 0,
       "horas": 1.0133333333333332,
-      "eta_txt": "Termina: Jue 31/12 01:29",
+      "eta_txt": "Termina: Jue 31/12 01:54",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -5091,10 +5111,10 @@
       "nombre_bonito": "Fembot8 (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 22
+      "orden_real": 24
     },
     {
-      "num": 3187,
+      "num": 3189,
       "nombre": "WEB_1203_fembot8_p3",
       "tipo": "Pelicula",
       "serie": "",
@@ -5102,7 +5122,7 @@
       "n_esl": 19,
       "generados": 0,
       "horas": 2.4066666666666667,
-      "eta_txt": "Termina: Jue 31/12 03:53",
+      "eta_txt": "Termina: Jue 31/12 04:19",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -5110,10 +5130,10 @@
       "nombre_bonito": "Fembot8 (parte 3)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 23
+      "orden_real": 25
     },
     {
-      "num": 3188,
+      "num": 3190,
       "nombre": "WEB_1203_fembot8_p4",
       "tipo": "Pelicula",
       "serie": "",
@@ -5121,7 +5141,7 @@
       "n_esl": 7,
       "generados": 0,
       "horas": 0.8866666666666666,
-      "eta_txt": "Termina: Jue 31/12 04:46",
+      "eta_txt": "Termina: Jue 31/12 05:12",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -5129,10 +5149,10 @@
       "nombre_bonito": "Fembot8 (parte 4)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 24
+      "orden_real": 26
     },
     {
-      "num": 3189,
+      "num": 3191,
       "nombre": "WEB_1203_fembot8_p5",
       "tipo": "Pelicula",
       "serie": "",
@@ -5140,7 +5160,7 @@
       "n_esl": 14,
       "generados": 0,
       "horas": 1.7733333333333332,
-      "eta_txt": "Termina: Jue 31/12 06:33",
+      "eta_txt": "Termina: Jue 31/12 06:58",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -5148,10 +5168,10 @@
       "nombre_bonito": "Fembot8 (parte 5)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 25
+      "orden_real": 27
     },
     {
-      "num": 3190,
+      "num": 3192,
       "nombre": "WEB_1230_pillada_espejo_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -5159,7 +5179,7 @@
       "n_esl": 7,
       "generados": 0,
       "horas": 0.8866666666666666,
-      "eta_txt": "Termina: Jue 31/12 07:26",
+      "eta_txt": "Termina: Jue 31/12 07:51",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -5167,10 +5187,10 @@
       "nombre_bonito": "Pillada espejo (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 26
+      "orden_real": 28
     },
     {
-      "num": 3191,
+      "num": 3193,
       "nombre": "WEB_1230_pillada_espejo_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -5178,7 +5198,7 @@
       "n_esl": 17,
       "generados": 0,
       "horas": 2.1533333333333333,
-      "eta_txt": "Termina: Jue 31/12 09:35",
+      "eta_txt": "Termina: Jue 31/12 10:01",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -5186,10 +5206,10 @@
       "nombre_bonito": "Pillada espejo (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 27
+      "orden_real": 29
     },
     {
-      "num": 5394,
+      "num": 5396,
       "nombre": "WEB_1130_pijamada_cuatro_p1",
       "tipo": "Pelicula",
       "serie": "",
@@ -5207,7 +5227,7 @@
       "no_arranca": false
     },
     {
-      "num": 5395,
+      "num": 5397,
       "nombre": "WEB_1130_pijamada_cuatro_p2",
       "tipo": "Pelicula",
       "serie": "",
@@ -5225,7 +5245,7 @@
       "no_arranca": false
     },
     {
-      "num": 5396,
+      "num": 5398,
       "nombre": "WEB_1130_pijamada_cuatro_p3",
       "tipo": "Pelicula",
       "serie": "",
@@ -5243,7 +5263,7 @@
       "no_arranca": false
     },
     {
-      "num": 5397,
+      "num": 5399,
       "nombre": "WEB_1130_pijamada_cuatro_p4",
       "tipo": "Pelicula",
       "serie": "",
@@ -5261,7 +5281,7 @@
       "no_arranca": false
     },
     {
-      "num": 5398,
+      "num": 5400,
       "nombre": "WEB_1130_pijamada_cuatro_p5",
       "tipo": "Pelicula",
       "serie": "",
@@ -5279,7 +5299,7 @@
       "no_arranca": false
     },
     {
-      "num": 5399,
+      "num": 5401,
       "nombre": "WEB_1130_pijamada_cuatro_p6",
       "tipo": "Pelicula",
       "serie": "",
@@ -5297,7 +5317,7 @@
       "no_arranca": false
     },
     {
-      "num": 5400,
+      "num": 5402,
       "nombre": "WEB_1130_pijamada_cuatro_p7",
       "tipo": "Pelicula",
       "serie": "",
@@ -5315,7 +5335,7 @@
       "no_arranca": false
     },
     {
-      "num": 5401,
+      "num": 5403,
       "nombre": "WEB_1130_pijamada_cuatro_p8",
       "tipo": "Pelicula",
       "serie": "",
@@ -5333,7 +5353,7 @@
       "no_arranca": false
     },
     {
-      "num": 5415,
+      "num": 5417,
       "nombre": "WEB_1203_hipnosis3_epilogo2_frag_3_5_chasquido_de_lado_y_bjv3_n02",
       "tipo": "Prueba",
       "serie": "",
@@ -5351,7 +5371,7 @@
       "no_arranca": false
     },
     {
-      "num": 5416,
+      "num": 5418,
       "nombre": "WEB_1221_bjtec2_succion_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -5369,7 +5389,7 @@
       "no_arranca": false
     },
     {
-      "num": 5417,
+      "num": 5419,
       "nombre": "WEB_1221_bjtec_bolas_v10",
       "tipo": "Prueba",
       "serie": "",
@@ -5387,7 +5407,7 @@
       "no_arranca": false
     },
     {
-      "num": 5418,
+      "num": 5420,
       "nombre": "WEB_1206_secretaria12_frag_18_21_chorro_y_sin_primer_plano_n04",
       "tipo": "Prueba",
       "serie": "",
@@ -5405,7 +5425,7 @@
       "no_arranca": false
     },
     {
-      "num": 5419,
+      "num": 5421,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_25_25_encaje_negro_debajo_n02",
       "tipo": "Prueba",
       "serie": "",
@@ -5423,7 +5443,7 @@
       "no_arranca": false
     },
     {
-      "num": 5420,
+      "num": 5422,
       "nombre": "WEB_1203_noche_fiesta7_frag_16_17_manos_que_se_mueven_n02",
       "tipo": "Prueba",
       "serie": "",
@@ -5441,7 +5461,7 @@
       "no_arranca": false
     },
     {
-      "num": 5421,
+      "num": 5423,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_56_58_guardia_pantalones_y_nalgas_n02",
       "tipo": "Prueba",
       "serie": "",
@@ -5459,7 +5479,7 @@
       "no_arranca": false
     },
     {
-      "num": 5422,
+      "num": 5424,
       "nombre": "WEB_1221_nalgadas_perrito2",
       "tipo": "Prueba",
       "serie": "",
@@ -5477,7 +5497,7 @@
       "no_arranca": false
     },
     {
-      "num": 5423,
+      "num": 5425,
       "nombre": "WEB_1221_nalgadas_boca_abajo2",
       "tipo": "Prueba",
       "serie": "",
@@ -5495,7 +5515,7 @@
       "no_arranca": false
     },
     {
-      "num": 5424,
+      "num": 5426,
       "nombre": "WEB_1221_nalgadas_regazo_sentado",
       "tipo": "Prueba",
       "serie": "",
@@ -5513,7 +5533,7 @@
       "no_arranca": false
     },
     {
-      "num": 5425,
+      "num": 5427,
       "nombre": "WEB_1201_aeropuerto9_hitachi_c3_frag_40_42_hitachi_05_en_el_3_n02",
       "tipo": "Prueba",
       "serie": "",
@@ -5531,7 +5551,7 @@
       "no_arranca": false
     },
     {
-      "num": 5426,
+      "num": 5428,
       "nombre": "VFX_1226_NUDIF_VFX",
       "tipo": "Prueba",
       "serie": "",
@@ -5549,7 +5569,7 @@
       "no_arranca": false
     },
     {
-      "num": 5427,
+      "num": 5429,
       "nombre": "WEB_1206_auto8_frag_1_3_bjv3_postura_una_vez_n09",
       "tipo": "Prueba",
       "serie": "",
@@ -5567,7 +5587,7 @@
       "no_arranca": false
     },
     {
-      "num": 5428,
+      "num": 5430,
       "nombre": "WEB_1202_mago16_frag_14_15_cinta_entera_fuera_n07",
       "tipo": "Prueba",
       "serie": "",
@@ -5585,7 +5605,7 @@
       "no_arranca": false
     },
     {
-      "num": 5429,
+      "num": 5431,
       "nombre": "WEB_1201_hipnosis4_show_gozo_frag_22_25_gozo_y_hasta_la_base_n06",
       "tipo": "Prueba",
       "serie": "",
@@ -5603,7 +5623,7 @@
       "no_arranca": false
     },
     {
-      "num": 5430,
+      "num": 5432,
       "nombre": "WEB_1128_chasquido_metro6_guardia_jin_darky_v1",
       "tipo": "Prueba",
       "serie": "",
@@ -5621,7 +5641,7 @@
       "no_arranca": false
     },
     {
-      "num": 5431,
+      "num": 5433,
       "nombre": "WEB_1206_secretaria12_frag_18_21_chorro_y_sin_primer_plano_n06",
       "tipo": "Prueba",
       "serie": "",
@@ -5639,7 +5659,7 @@
       "no_arranca": false
     },
     {
-      "num": 5432,
+      "num": 5434,
       "nombre": "WEB_1221_chasquido_metro6_frag_19_22_congelar_v7",
       "tipo": "Prueba",
       "serie": "",
@@ -5657,7 +5677,7 @@
       "no_arranca": false
     },
     {
-      "num": 5433,
+      "num": 5435,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_74_75_giro_lento_n06",
       "tipo": "Prueba",
       "serie": "",
@@ -5675,7 +5695,7 @@
       "no_arranca": false
     },
     {
-      "num": 5434,
+      "num": 5436,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_42_45_anden_conversan_y_mano_n06",
       "tipo": "Prueba",
       "serie": "",
@@ -5693,7 +5713,7 @@
       "no_arranca": false
     },
     {
-      "num": 5435,
+      "num": 5437,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_56_58_guardia_pantalones_y_nalgas_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -5711,7 +5731,7 @@
       "no_arranca": false
     },
     {
-      "num": 5436,
+      "num": 5438,
       "nombre": "WEB_1203_hipnosis3_epilogo2_frag_3_5_chasquido_de_lado_y_bjv3_n04",
       "tipo": "Prueba",
       "serie": "",
@@ -5729,7 +5749,7 @@
       "no_arranca": false
     },
     {
-      "num": 5437,
+      "num": 5439,
       "nombre": "WEB_1221_bjtec2_succion_v4a",
       "tipo": "Prueba",
       "serie": "",
@@ -5747,7 +5767,7 @@
       "no_arranca": false
     },
     {
-      "num": 5438,
+      "num": 5440,
       "nombre": "WEB_1221_bjtec2_succion_v4b",
       "tipo": "Prueba",
       "serie": "",
@@ -5765,7 +5785,7 @@
       "no_arranca": false
     },
     {
-      "num": 5439,
+      "num": 5441,
       "nombre": "WEB_1128_230508_i2v_i2vpluganali_v7",
       "tipo": "Prueba",
       "serie": "",
@@ -5783,7 +5803,7 @@
       "no_arranca": false
     },
     {
-      "num": 5440,
+      "num": 5442,
       "nombre": "WEB_1206_cena_jin_sun_v10_frag_16_16_cara_en_su_regazo_n09",
       "tipo": "Prueba",
       "serie": "",
@@ -5801,7 +5821,7 @@
       "no_arranca": false
     },
     {
-      "num": 5441,
+      "num": 5443,
       "nombre": "WEB_1206_darky_servicio_matutino_pov2_frag_5_8_bjv3_lengua_y_cama_n10",
       "tipo": "Prueba",
       "serie": "",
@@ -5819,7 +5839,7 @@
       "no_arranca": false
     },
     {
-      "num": 5442,
+      "num": 5444,
       "nombre": "WEB_1206_jin_departamento_pov_v3_frag_12_17_masca_y_mirada_cerca_n10",
       "tipo": "Prueba",
       "serie": "",
@@ -5837,7 +5857,7 @@
       "no_arranca": false
     },
     {
-      "num": 5443,
+      "num": 5445,
       "nombre": "WEB_1206_jin_depto_gemini_v3_frag_23_23_bjv3_n08",
       "tipo": "Prueba",
       "serie": "",
@@ -5855,7 +5875,7 @@
       "no_arranca": false
     },
     {
-      "num": 5444,
+      "num": 5446,
       "nombre": "WEB_1206_jin_darky_psiquico_v5_frag_11_11_misionero_lora_n08",
       "tipo": "Prueba",
       "serie": "",
@@ -5873,7 +5893,7 @@
       "no_arranca": false
     },
     {
-      "num": 5445,
+      "num": 5447,
       "nombre": "WEB_1206_secretaria12_frag_10_10_cara_de_lado_n08",
       "tipo": "Prueba",
       "serie": "",
@@ -5891,7 +5911,7 @@
       "no_arranca": false
     },
     {
-      "num": 5446,
+      "num": 5448,
       "nombre": "WEB_1203_noche_fiesta7_frag_16_17_manos_que_se_mueven_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -5909,7 +5929,7 @@
       "no_arranca": false
     },
     {
-      "num": 5447,
+      "num": 5449,
       "nombre": "WEB_1221_bjtec_bolas_v11",
       "tipo": "Prueba",
       "serie": "",
@@ -5927,7 +5947,7 @@
       "no_arranca": false
     },
     {
-      "num": 5448,
+      "num": 5450,
       "nombre": "WEB_1206_cris_darky_manoseo5_frag_22_27_n02",
       "tipo": "Prueba",
       "serie": "",
@@ -5945,7 +5965,7 @@
       "no_arranca": false
     },
     {
-      "num": 5449,
+      "num": 5451,
       "nombre": "MONTAR_1226b",
       "tipo": "Prueba",
       "serie": "",
@@ -5963,7 +5983,7 @@
       "no_arranca": false
     },
     {
-      "num": 5450,
+      "num": 5452,
       "nombre": "WEB_1227_031248_ref",
       "tipo": "Prueba",
       "serie": "",
@@ -5981,7 +6001,7 @@
       "no_arranca": false
     },
     {
-      "num": 5451,
+      "num": 5453,
       "nombre": "WEB_1221_fotoi2v_mm_cuatro3",
       "tipo": "Prueba",
       "serie": "",
@@ -5999,7 +6019,7 @@
       "no_arranca": false
     },
     {
-      "num": 5452,
+      "num": 5454,
       "nombre": "WEB_1202_mago16_frag_14_15_n08",
       "tipo": "Prueba",
       "serie": "",
@@ -6017,7 +6037,7 @@
       "no_arranca": false
     },
     {
-      "num": 5453,
+      "num": 5455,
       "nombre": "WEB_1227_bolas_i2v_autor",
       "tipo": "Prueba",
       "serie": "",
@@ -6035,7 +6055,7 @@
       "no_arranca": false
     },
     {
-      "num": 5454,
+      "num": 5456,
       "nombre": "WEB_1227_bolas_i2v_ctl",
       "tipo": "Prueba",
       "serie": "",
@@ -6053,7 +6073,7 @@
       "no_arranca": false
     },
     {
-      "num": 5455,
+      "num": 5457,
       "nombre": "WEB_1227_asado_maestra_p4",
       "tipo": "Prueba",
       "serie": "",
@@ -6071,7 +6091,7 @@
       "no_arranca": false
     },
     {
-      "num": 5456,
+      "num": 5458,
       "nombre": "WEB_1227_asado_maestra_p5",
       "tipo": "Prueba",
       "serie": "",
@@ -6089,7 +6109,7 @@
       "no_arranca": false
     },
     {
-      "num": 5457,
+      "num": 5459,
       "nombre": "WEB_1227_asado_maestra_p6",
       "tipo": "Prueba",
       "serie": "",
@@ -6107,7 +6127,7 @@
       "no_arranca": false
     },
     {
-      "num": 5458,
+      "num": 5460,
       "nombre": "WEB_1227_asado_mapa_p4",
       "tipo": "Prueba",
       "serie": "",
@@ -6125,7 +6145,7 @@
       "no_arranca": false
     },
     {
-      "num": 5459,
+      "num": 5461,
       "nombre": "WEB_1227_asado_mapa_p5",
       "tipo": "Prueba",
       "serie": "",
@@ -6143,7 +6163,7 @@
       "no_arranca": false
     },
     {
-      "num": 5460,
+      "num": 5462,
       "nombre": "WEB_1227_asado_mapa_p6",
       "tipo": "Prueba",
       "serie": "",
@@ -6161,7 +6181,7 @@
       "no_arranca": false
     },
     {
-      "num": 5461,
+      "num": 5463,
       "nombre": "WEB_1227_asado_maestra2_p4",
       "tipo": "Prueba",
       "serie": "",
@@ -6179,7 +6199,7 @@
       "no_arranca": false
     },
     {
-      "num": 5462,
+      "num": 5464,
       "nombre": "WEB_1227_asado_maestra2_p5",
       "tipo": "Prueba",
       "serie": "",
@@ -6197,7 +6217,7 @@
       "no_arranca": false
     },
     {
-      "num": 5463,
+      "num": 5465,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_56_58_guardia_pantalones_y_nalgas_n06",
       "tipo": "Prueba",
       "serie": "",
@@ -6215,7 +6235,7 @@
       "no_arranca": false
     },
     {
-      "num": 5464,
+      "num": 5466,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_42_45_anden_conversan_y_mano_n09",
       "tipo": "Prueba",
       "serie": "",
@@ -6233,7 +6253,7 @@
       "no_arranca": false
     },
     {
-      "num": 5465,
+      "num": 5467,
       "nombre": "WEB_1201_hipnosis4_show_gozo_frag_22_25_gozo_y_hasta_la_base_n09",
       "tipo": "Prueba",
       "serie": "",
@@ -6251,7 +6271,7 @@
       "no_arranca": false
     },
     {
-      "num": 5466,
+      "num": 5468,
       "nombre": "WEB_1206_secretaria12_frag_18_21_chorro_y_sin_primer_plano_n09",
       "tipo": "Prueba",
       "serie": "",
@@ -6269,7 +6289,7 @@
       "no_arranca": false
     },
     {
-      "num": 5467,
+      "num": 5469,
       "nombre": "WEB_1221_chasquido_metro6_frag_19_22_congelar_v10",
       "tipo": "Prueba",
       "serie": "",
@@ -6287,7 +6307,7 @@
       "no_arranca": false
     },
     {
-      "num": 5468,
+      "num": 5470,
       "nombre": "MONTAR_1227_asado_maestra2",
       "tipo": "Montaje",
       "serie": "",
@@ -6305,7 +6325,7 @@
       "no_arranca": false
     },
     {
-      "num": 5469,
+      "num": 5471,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_56_58_guardia_pantalones_y_nalgas_n05",
       "tipo": "Prueba",
       "serie": "",
@@ -6323,7 +6343,7 @@
       "no_arranca": false
     },
     {
-      "num": 5470,
+      "num": 5472,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_42_45_anden_conversan_y_mano_n08",
       "tipo": "Prueba",
       "serie": "",
@@ -6341,7 +6361,7 @@
       "no_arranca": false
     },
     {
-      "num": 5471,
+      "num": 5473,
       "nombre": "WEB_1201_hipnosis4_show_gozo_frag_22_25_gozo_y_hasta_la_base_n08",
       "tipo": "Prueba",
       "serie": "",
@@ -6359,7 +6379,7 @@
       "no_arranca": false
     },
     {
-      "num": 5472,
+      "num": 5474,
       "nombre": "WEB_1202_mago16_frag_14_15_n09",
       "tipo": "Prueba",
       "serie": "",
@@ -6377,7 +6397,7 @@
       "no_arranca": false
     },
     {
-      "num": 5473,
+      "num": 5475,
       "nombre": "WEB_1227_bolas_i2v_autor2",
       "tipo": "Prueba",
       "serie": "",
@@ -6395,7 +6415,7 @@
       "no_arranca": false
     },
     {
-      "num": 5474,
+      "num": 5476,
       "nombre": "WEB_1206_secretaria12_frag_18_21_chorro_y_sin_primer_plano_n08",
       "tipo": "Prueba",
       "serie": "",
@@ -6413,7 +6433,7 @@
       "no_arranca": false
     },
     {
-      "num": 5475,
+      "num": 5477,
       "nombre": "WEB_1221_chasquido_metro6_frag_19_22_congelar_v9",
       "tipo": "Prueba",
       "serie": "",
@@ -6431,7 +6451,7 @@
       "no_arranca": false
     },
     {
-      "num": 5476,
+      "num": 5478,
       "nombre": "WEB_1227_chuspitas_tal_cual",
       "tipo": "Prueba",
       "serie": "",
@@ -6449,7 +6469,7 @@
       "no_arranca": false
     },
     {
-      "num": 5477,
+      "num": 5479,
       "nombre": "WEB_1227_chuspitas_sin_wet",
       "tipo": "Prueba",
       "serie": "",
@@ -6467,7 +6487,7 @@
       "no_arranca": false
     },
     {
-      "num": 5478,
+      "num": 5480,
       "nombre": "WEB_1227_chuspitas_musica",
       "tipo": "Prueba",
       "serie": "",
@@ -6485,7 +6505,7 @@
       "no_arranca": false
     },
     {
-      "num": 5479,
+      "num": 5481,
       "nombre": "MONTAR_1227_bolas_i2v",
       "tipo": "Montaje",
       "serie": "",
@@ -6503,7 +6523,7 @@
       "no_arranca": false
     },
     {
-      "num": 5480,
+      "num": 5482,
       "nombre": "WEB_1227_tijeras_autor_r",
       "tipo": "Prueba",
       "serie": "",
@@ -6521,7 +6541,7 @@
       "no_arranca": false
     },
     {
-      "num": 5481,
+      "num": 5483,
       "nombre": "WEB_1227_tijeras_ctl_r",
       "tipo": "Prueba",
       "serie": "",
@@ -6539,7 +6559,7 @@
       "no_arranca": false
     },
     {
-      "num": 5482,
+      "num": 5484,
       "nombre": "WEB_1226_cadena_sentados4",
       "tipo": "Prueba",
       "serie": "",
@@ -6557,7 +6577,7 @@
       "no_arranca": false
     },
     {
-      "num": 5483,
+      "num": 5485,
       "nombre": "WEB_1221_chasquido_metro6_frag_19_22_congelar_v8",
       "tipo": "Prueba",
       "serie": "",
@@ -6575,7 +6595,7 @@
       "no_arranca": false
     },
     {
-      "num": 5484,
+      "num": 5486,
       "nombre": "WEB_1227_arranque_metro_ctl",
       "tipo": "Prueba",
       "serie": "",
@@ -6593,7 +6613,7 @@
       "no_arranca": false
     },
     {
-      "num": 5485,
+      "num": 5487,
       "nombre": "WEB_1227_arranque_metro_ancla",
       "tipo": "Prueba",
       "serie": "",
@@ -6611,7 +6631,7 @@
       "no_arranca": false
     },
     {
-      "num": 5486,
+      "num": 5488,
       "nombre": "WEB_1227_arranque_mall_ctl",
       "tipo": "Prueba",
       "serie": "",
@@ -6629,7 +6649,7 @@
       "no_arranca": false
     },
     {
-      "num": 5487,
+      "num": 5489,
       "nombre": "WEB_1227_arranque_mall_ancla",
       "tipo": "Prueba",
       "serie": "",
@@ -6647,7 +6667,7 @@
       "no_arranca": false
     },
     {
-      "num": 5488,
+      "num": 5490,
       "nombre": "MONTAR_1227_arranque",
       "tipo": "Montaje",
       "serie": "",
@@ -6665,7 +6685,7 @@
       "no_arranca": false
     },
     {
-      "num": 5489,
+      "num": 5491,
       "nombre": "WEB_1227_darky_azafata_pov_v8_frag_3_4_de_pie_sin_corte",
       "tipo": "Puntual",
       "serie": "",
@@ -6683,7 +6703,7 @@
       "no_arranca": false
     },
     {
-      "num": 5490,
+      "num": 5492,
       "nombre": "WEB_1227_darky_azafata_pov_v8_frag_11_12_cara_final",
       "tipo": "Puntual",
       "serie": "",
@@ -6701,7 +6721,7 @@
       "no_arranca": false
     },
     {
-      "num": 5491,
+      "num": 5493,
       "nombre": "WEB_1201_hipnosis4_show_gozo_frag_22_25_gozo_y_hasta_la_base_n07",
       "tipo": "Prueba",
       "serie": "",
@@ -6719,7 +6739,7 @@
       "no_arranca": false
     },
     {
-      "num": 5492,
+      "num": 5494,
       "nombre": "WEB_1206_secretaria12_frag_18_21_chorro_y_sin_primer_plano_n07",
       "tipo": "Prueba",
       "serie": "",
@@ -6737,7 +6757,7 @@
       "no_arranca": false
     },
     {
-      "num": 5493,
+      "num": 5495,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_42_45_anden_conversan_y_mano_n07",
       "tipo": "Prueba",
       "serie": "",
@@ -6755,7 +6775,7 @@
       "no_arranca": false
     },
     {
-      "num": 5494,
+      "num": 5496,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_56_58_guardia_pantalones_y_nalgas_n04",
       "tipo": "Prueba",
       "serie": "",
@@ -6773,7 +6793,7 @@
       "no_arranca": false
     },
     {
-      "num": 5495,
+      "num": 5497,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_74_75_giro_lento_n07",
       "tipo": "Prueba",
       "serie": "",
@@ -6791,7 +6811,7 @@
       "no_arranca": false
     },
     {
-      "num": 5496,
+      "num": 5498,
       "nombre": "WEB_1128_chasquido_metro6_guardia_jin_darky_v2",
       "tipo": "Prueba",
       "serie": "",
@@ -6809,7 +6829,7 @@
       "no_arranca": false
     },
     {
-      "num": 5497,
+      "num": 5499,
       "nombre": "WEB_1201_aeropuerto9_hitachi_c3_frag_40_42_hitachi_05_en_el_3_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -6827,7 +6847,7 @@
       "no_arranca": false
     },
     {
-      "num": 5498,
+      "num": 5500,
       "nombre": "WEB_1206_auto8_frag_1_3_bjv3_postura_una_vez_n10",
       "tipo": "Prueba",
       "serie": "",
@@ -6845,7 +6865,7 @@
       "no_arranca": false
     },
     {
-      "num": 5499,
+      "num": 5501,
       "nombre": "WEB_1203_hipnosis3_epilogo2_frag_3_5_chasquido_de_lado_y_bjv3_n05",
       "tipo": "Prueba",
       "serie": "",
@@ -6863,7 +6883,7 @@
       "no_arranca": false
     },
     {
-      "num": 5500,
+      "num": 5502,
       "nombre": "WEB_1206_cena_jin_sun_v10_frag_16_16_cara_en_su_regazo_n10",
       "tipo": "Prueba",
       "serie": "",
@@ -6881,7 +6901,7 @@
       "no_arranca": false
     },
     {
-      "num": 5501,
+      "num": 5503,
       "nombre": "WEB_1206_jin_departamento_pov_v3_frag_12_17_masca_y_mirada_cerca_n11",
       "tipo": "Prueba",
       "serie": "",
@@ -6899,7 +6919,7 @@
       "no_arranca": false
     },
     {
-      "num": 5502,
+      "num": 5504,
       "nombre": "WEB_1206_secretaria12_frag_10_10_cara_de_lado_n09",
       "tipo": "Prueba",
       "serie": "",
@@ -6917,7 +6937,7 @@
       "no_arranca": false
     },
     {
-      "num": 5503,
+      "num": 5505,
       "nombre": "WEB_1203_noche_fiesta7_frag_16_17_manos_que_se_mueven_n04",
       "tipo": "Prueba",
       "serie": "",
@@ -6935,7 +6955,7 @@
       "no_arranca": false
     },
     {
-      "num": 5504,
+      "num": 5506,
       "nombre": "WEB_1206_cris_darky_manoseo5_frag_22_27_n03",
       "tipo": "Prueba",
       "serie": "",
@@ -6953,7 +6973,7 @@
       "no_arranca": false
     },
     {
-      "num": 5505,
+      "num": 5507,
       "nombre": "WEB_1221_nalgadas_perrito3",
       "tipo": "Prueba",
       "serie": "",
@@ -6971,7 +6991,7 @@
       "no_arranca": false
     },
     {
-      "num": 5506,
+      "num": 5508,
       "nombre": "WEB_1221_nalgadas_boca_abajo3",
       "tipo": "Prueba",
       "serie": "",
@@ -6989,7 +7009,7 @@
       "no_arranca": false
     },
     {
-      "num": 5507,
+      "num": 5509,
       "nombre": "WEB_1221_nalgadas_regazo_sentado2",
       "tipo": "Prueba",
       "serie": "",
@@ -7007,7 +7027,7 @@
       "no_arranca": false
     },
     {
-      "num": 5508,
+      "num": 5510,
       "nombre": "WEB_1226_105039_i2v_nalgadai2vsp2",
       "tipo": "Prueba",
       "serie": "",
@@ -7025,7 +7045,7 @@
       "no_arranca": false
     },
     {
-      "num": 5509,
+      "num": 5511,
       "nombre": "WEB_1227_paja_rusa_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -7043,7 +7063,7 @@
       "no_arranca": false
     },
     {
-      "num": 5510,
+      "num": 5512,
       "nombre": "WEB_1227_paja_rusa_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -7061,7 +7081,7 @@
       "no_arranca": false
     },
     {
-      "num": 5511,
+      "num": 5513,
       "nombre": "WEB_1227_edificio_deseos_p1",
       "tipo": "Puntual",
       "serie": "",
@@ -7079,7 +7099,7 @@
       "no_arranca": false
     },
     {
-      "num": 5512,
+      "num": 5514,
       "nombre": "WEB_1227_edificio_deseos_p2",
       "tipo": "Puntual",
       "serie": "",
@@ -7097,7 +7117,7 @@
       "no_arranca": false
     },
     {
-      "num": 5513,
+      "num": 5515,
       "nombre": "WEB_1227_edificio_deseos_p3",
       "tipo": "Puntual",
       "serie": "",
@@ -7115,7 +7135,7 @@
       "no_arranca": false
     },
     {
-      "num": 5514,
+      "num": 5516,
       "nombre": "WEB_1228_freeze_receta_146044150",
       "tipo": "Prueba",
       "serie": "",
@@ -7133,7 +7153,7 @@
       "no_arranca": false
     },
     {
-      "num": 5515,
+      "num": 5517,
       "nombre": "WEB_1228_freeze_original_i2v",
       "tipo": "Prueba",
       "serie": "",
@@ -7151,7 +7171,7 @@
       "no_arranca": false
     },
     {
-      "num": 5516,
+      "num": 5518,
       "nombre": "WEB_1228_freeze_banco_i2v",
       "tipo": "Prueba",
       "serie": "",
@@ -7169,7 +7189,7 @@
       "no_arranca": false
     },
     {
-      "num": 5517,
+      "num": 5519,
       "nombre": "WEB_1228_freeze_original_i2v2",
       "tipo": "Prueba",
       "serie": "",
@@ -7187,7 +7207,7 @@
       "no_arranca": false
     },
     {
-      "num": 5518,
+      "num": 5520,
       "nombre": "WEB_1228_freeze_original_i2v3",
       "tipo": "Prueba",
       "serie": "",
@@ -7205,7 +7225,7 @@
       "no_arranca": false
     },
     {
-      "num": 5519,
+      "num": 5521,
       "nombre": "WEB_1228_freeze_darky_foto",
       "tipo": "Prueba",
       "serie": "",
@@ -7223,7 +7243,7 @@
       "no_arranca": false
     },
     {
-      "num": 5521,
+      "num": 5523,
       "nombre": "WEB_1228_freeze_darky_i2v",
       "tipo": "Prueba",
       "serie": "",
@@ -7241,7 +7261,7 @@
       "no_arranca": false
     },
     {
-      "num": 5522,
+      "num": 5524,
       "nombre": "WEB_1228_freeze_bukkake",
       "tipo": "Prueba",
       "serie": "",
@@ -7259,7 +7279,7 @@
       "no_arranca": false
     },
     {
-      "num": 5523,
+      "num": 5525,
       "nombre": "WEB_1228_icy_nalgada_ctl",
       "tipo": "Prueba",
       "serie": "",
@@ -7277,7 +7297,7 @@
       "no_arranca": false
     },
     {
-      "num": 5524,
+      "num": 5526,
       "nombre": "WEB_1228_icy_nalgada_spank",
       "tipo": "Prueba",
       "serie": "",
@@ -7295,7 +7315,7 @@
       "no_arranca": false
     },
     {
-      "num": 5525,
+      "num": 5527,
       "nombre": "WEB_1228_icy_nalgada_icy",
       "tipo": "Prueba",
       "serie": "",
@@ -7313,7 +7333,7 @@
       "no_arranca": false
     },
     {
-      "num": 5526,
+      "num": 5528,
       "nombre": "WEB_1229_icy_boom_darky",
       "tipo": "Prueba",
       "serie": "",
@@ -7331,7 +7351,7 @@
       "no_arranca": false
     },
     {
-      "num": 5527,
+      "num": 5529,
       "nombre": "WEB_1201_aeropuerto9_hitachi_c3_frag_40_42_hitachi_05_en_el_3_n05a",
       "tipo": "Prueba",
       "serie": "",
@@ -7349,7 +7369,7 @@
       "no_arranca": false
     },
     {
-      "num": 5528,
+      "num": 5530,
       "nombre": "WEB_1201_aeropuerto9_hitachi_c3_frag_40_42_hitachi_05_en_el_3_n05b",
       "tipo": "Prueba",
       "serie": "",
@@ -7367,7 +7387,7 @@
       "no_arranca": false
     },
     {
-      "num": 5532,
+      "num": 5534,
       "nombre": "WEB_1228_freeze_darky_i2v2",
       "tipo": "Prueba",
       "serie": "",
@@ -7385,7 +7405,7 @@
       "no_arranca": false
     },
     {
-      "num": 5536,
+      "num": 5538,
       "nombre": "WEB_1228_tf_empujon2",
       "tipo": "Prueba",
       "serie": "",
@@ -7403,7 +7423,7 @@
       "no_arranca": false
     },
     {
-      "num": 5537,
+      "num": 5539,
       "nombre": "MONTAR_1228_icy_nalgada",
       "tipo": "Montaje",
       "serie": "",
@@ -7421,7 +7441,7 @@
       "no_arranca": false
     },
     {
-      "num": 5538,
+      "num": 5540,
       "nombre": "WEB_1228_icy_receta_a_sola",
       "tipo": "Prueba",
       "serie": "",
@@ -7439,7 +7459,7 @@
       "no_arranca": false
     },
     {
-      "num": 5539,
+      "num": 5541,
       "nombre": "WEB_1228_icy_receta_b_mesa",
       "tipo": "Prueba",
       "serie": "",
@@ -7457,7 +7477,7 @@
       "no_arranca": false
     },
     {
-      "num": 5540,
+      "num": 5542,
       "nombre": "WEB_1228_icy_receta_c_club",
       "tipo": "Prueba",
       "serie": "",
@@ -7475,7 +7495,7 @@
       "no_arranca": false
     },
     {
-      "num": 5541,
+      "num": 5543,
       "nombre": "WEB_1228_icy_receta_d_cama_atada",
       "tipo": "Prueba",
       "serie": "",
@@ -7493,7 +7513,7 @@
       "no_arranca": false
     },
     {
-      "num": 5542,
+      "num": 5544,
       "nombre": "WEB_1228_icy_receta_a_todos",
       "tipo": "Prueba",
       "serie": "",
@@ -7511,7 +7531,7 @@
       "no_arranca": false
     },
     {
-      "num": 5543,
+      "num": 5545,
       "nombre": "WEB_1228_icy_receta_c_todos",
       "tipo": "Prueba",
       "serie": "",
@@ -7529,7 +7549,7 @@
       "no_arranca": false
     },
     {
-      "num": 5544,
+      "num": 5546,
       "nombre": "MONTAR_1228_icy_todos",
       "tipo": "Montaje",
       "serie": "",
@@ -7547,7 +7567,7 @@
       "no_arranca": false
     },
     {
-      "num": 5545,
+      "num": 5547,
       "nombre": "WEB_1228_icy_nalgada_spank3",
       "tipo": "Prueba",
       "serie": "",
@@ -7565,7 +7585,7 @@
       "no_arranca": false
     },
     {
-      "num": 5546,
+      "num": 5548,
       "nombre": "WEB_1228_icy_nalgada_icy3",
       "tipo": "Prueba",
       "serie": "",
@@ -7583,7 +7603,7 @@
       "no_arranca": false
     },
     {
-      "num": 5547,
+      "num": 5549,
       "nombre": "WEB_1228_icy_receta_a_ligero2",
       "tipo": "Prueba",
       "serie": "",
@@ -7601,7 +7621,7 @@
       "no_arranca": false
     },
     {
-      "num": 5548,
+      "num": 5550,
       "nombre": "WEB_1228_icy_receta_c_ligero",
       "tipo": "Prueba",
       "serie": "",
@@ -7619,7 +7639,7 @@
       "no_arranca": false
     },
     {
-      "num": 5549,
+      "num": 5551,
       "nombre": "WEB_1228_icy_receta_d_ligero",
       "tipo": "Prueba",
       "serie": "",
@@ -7637,7 +7657,7 @@
       "no_arranca": false
     },
     {
-      "num": 5550,
+      "num": 5552,
       "nombre": "WEB_1228_icy_receta_b_mesa3",
       "tipo": "Prueba",
       "serie": "",
@@ -7655,7 +7675,7 @@
       "no_arranca": false
     },
     {
-      "num": 5551,
+      "num": 5553,
       "nombre": "WEB_1228_freeze_pov_darky2",
       "tipo": "Prueba",
       "serie": "",
@@ -7673,7 +7693,7 @@
       "no_arranca": false
     },
     {
-      "num": 5552,
+      "num": 5554,
       "nombre": "WEB_1228_freeze_original_i2v5",
       "tipo": "Prueba",
       "serie": "",
@@ -7691,7 +7711,7 @@
       "no_arranca": false
     },
     {
-      "num": 5553,
+      "num": 5555,
       "nombre": "WEB_1228_dt_aburrida_suave",
       "tipo": "Prueba",
       "serie": "",
@@ -7709,7 +7729,7 @@
       "no_arranca": false
     },
     {
-      "num": 5554,
+      "num": 5556,
       "nombre": "WEB_1228_dt_correa_suave",
       "tipo": "Prueba",
       "serie": "",
@@ -7727,7 +7747,7 @@
       "no_arranca": false
     },
     {
-      "num": 5555,
+      "num": 5557,
       "nombre": "WEB_1228_freeze_bukkake_darky",
       "tipo": "Prueba",
       "serie": "",
@@ -7745,7 +7765,7 @@
       "no_arranca": false
     },
     {
-      "num": 5556,
+      "num": 5558,
       "nombre": "WEB_1228_tf_lengua",
       "tipo": "Prueba",
       "serie": "",
@@ -7763,7 +7783,7 @@
       "no_arranca": false
     },
     {
-      "num": 5557,
+      "num": 5559,
       "nombre": "WEB_1228_tf_cruce",
       "tipo": "Prueba",
       "serie": "",
@@ -7781,7 +7801,7 @@
       "no_arranca": false
     },
     {
-      "num": 5558,
+      "num": 5560,
       "nombre": "WEB_1228_tf_muneca",
       "tipo": "Prueba",
       "serie": "",
@@ -7799,7 +7819,7 @@
       "no_arranca": false
     },
     {
-      "num": 5559,
+      "num": 5561,
       "nombre": "WEB_1228_tf_nave",
       "tipo": "Prueba",
       "serie": "",
@@ -7817,7 +7837,7 @@
       "no_arranca": false
     },
     {
-      "num": 5560,
+      "num": 5562,
       "nombre": "WEB_1228_tf_te",
       "tipo": "Prueba",
       "serie": "",
@@ -7835,7 +7855,7 @@
       "no_arranca": false
     },
     {
-      "num": 5561,
+      "num": 5563,
       "nombre": "WEB_1228_tf_empujon",
       "tipo": "Prueba",
       "serie": "",
@@ -7853,7 +7873,7 @@
       "no_arranca": false
     },
     {
-      "num": 5562,
+      "num": 5564,
       "nombre": "WEB_1228_tf_cama",
       "tipo": "Prueba",
       "serie": "",
@@ -7871,7 +7891,7 @@
       "no_arranca": false
     },
     {
-      "num": 5563,
+      "num": 5565,
       "nombre": "WEB_1228_freeze_pov_darky",
       "tipo": "Prueba",
       "serie": "",
@@ -7889,7 +7909,7 @@
       "no_arranca": false
     },
     {
-      "num": 5564,
+      "num": 5566,
       "nombre": "WEB_1228_freeze_original_i2v4",
       "tipo": "Prueba",
       "serie": "",
@@ -7907,7 +7927,7 @@
       "no_arranca": false
     },
     {
-      "num": 5565,
+      "num": 5567,
       "nombre": "WEB_1228_icy_nalgada_spank2",
       "tipo": "Prueba",
       "serie": "",
@@ -7925,7 +7945,7 @@
       "no_arranca": false
     },
     {
-      "num": 5566,
+      "num": 5568,
       "nombre": "WEB_1228_icy_nalgada_icy2",
       "tipo": "Prueba",
       "serie": "",
@@ -7943,7 +7963,7 @@
       "no_arranca": false
     },
     {
-      "num": 5567,
+      "num": 5569,
       "nombre": "WEB_1228_icy_receta_a_ligero",
       "tipo": "Prueba",
       "serie": "",
@@ -7961,7 +7981,7 @@
       "no_arranca": false
     },
     {
-      "num": 5568,
+      "num": 5570,
       "nombre": "WEB_1228_icy_receta_b_mesa2",
       "tipo": "Prueba",
       "serie": "",
@@ -7979,7 +7999,7 @@
       "no_arranca": false
     },
     {
-      "num": 5569,
+      "num": 5571,
       "nombre": "WEB_1228_dt_aburrida_autor",
       "tipo": "Prueba",
       "serie": "",
@@ -7997,7 +8017,7 @@
       "no_arranca": false
     },
     {
-      "num": 5570,
+      "num": 5572,
       "nombre": "WEB_1228_dt_correa_autor",
       "tipo": "Prueba",
       "serie": "",
@@ -8015,7 +8035,7 @@
       "no_arranca": false
     },
     {
-      "num": 5571,
+      "num": 5573,
       "nombre": "WEB_1228_freeze_bukkake_autor",
       "tipo": "Prueba",
       "serie": "",
@@ -8033,7 +8053,7 @@
       "no_arranca": false
     },
     {
-      "num": 5572,
+      "num": 5574,
       "nombre": "WEB_1201_aeropuerto9_hitachi_c3_frag_40_42_hitachi_05_en_el_3_n04",
       "tipo": "Prueba",
       "serie": "",
@@ -8051,7 +8071,7 @@
       "no_arranca": false
     },
     {
-      "num": 5573,
+      "num": 5575,
       "nombre": "WEB_1206_cena_jin_sun_v10_frag_16_16_cara_en_su_regazo_n11",
       "tipo": "Prueba",
       "serie": "",
@@ -8069,7 +8089,7 @@
       "no_arranca": false
     },
     {
-      "num": 5574,
+      "num": 5576,
       "nombre": "WEB_1206_jin_departamento_pov_v3_frag_12_17_masca_y_mirada_cerca_n12",
       "tipo": "Prueba",
       "serie": "",
@@ -8087,7 +8107,7 @@
       "no_arranca": false
     },
     {
-      "num": 5575,
+      "num": 5577,
       "nombre": "WEB_1206_secretaria12_frag_10_10_cara_de_lado_n10",
       "tipo": "Prueba",
       "serie": "",
@@ -8105,7 +8125,7 @@
       "no_arranca": false
     },
     {
-      "num": 5576,
+      "num": 5578,
       "nombre": "WEB_1206_cris_darky_manoseo5_frag_22_27_n04",
       "tipo": "Prueba",
       "serie": "",
@@ -8123,7 +8143,7 @@
       "no_arranca": false
     },
     {
-      "num": 5577,
+      "num": 5579,
       "nombre": "WEB_1227_darky_azafata_pov_v8_frag_3_4_de_pie_sin_corte_n02",
       "tipo": "Prueba",
       "serie": "",
@@ -8141,7 +8161,7 @@
       "no_arranca": false
     },
     {
-      "num": 5578,
+      "num": 5580,
       "nombre": "WEB_1227_darky_azafata_pov_v8_frag_11_12_cara_final_n02",
       "tipo": "Prueba",
       "serie": "",
@@ -8159,7 +8179,7 @@
       "no_arranca": false
     },
     {
-      "num": 5579,
+      "num": 5581,
       "nombre": "WEB_1128_chasquido_metro6_notas_frag_42_45_anden_conversan_y_mano_n10",
       "tipo": "Prueba",
       "serie": "",
@@ -8177,7 +8197,7 @@
       "no_arranca": false
     },
     {
-      "num": 5580,
+      "num": 5582,
       "nombre": "WEB_1228_bolas_i2v_plora",
       "tipo": "Prueba",
       "serie": "",
@@ -8195,7 +8215,7 @@
       "no_arranca": false
     },
     {
-      "num": 5581,
+      "num": 5583,
       "nombre": "WEB_1228_tijeras_autor2",
       "tipo": "Prueba",
       "serie": "",
@@ -8213,7 +8233,7 @@
       "no_arranca": false
     },
     {
-      "num": 5582,
+      "num": 5584,
       "nombre": "WEB_1221_fotoi2v_mm_cuatro4",
       "tipo": "Prueba",
       "serie": "",
@@ -8231,7 +8251,7 @@
       "no_arranca": false
     },
     {
-      "num": 5583,
+      "num": 5585,
       "nombre": "MONTAR_1228_notas",
       "tipo": "Montaje",
       "serie": "",
@@ -8249,7 +8269,7 @@
       "no_arranca": false
     },
     {
-      "num": 5584,
+      "num": 5586,
       "nombre": "WEB_1227_edificio_deseos_p4",
       "tipo": "Puntual",
       "serie": "",
@@ -8267,7 +8287,7 @@
       "no_arranca": false
     },
     {
-      "num": 5585,
+      "num": 5587,
       "nombre": "WEB_1227_paja_rusa_v2",
       "tipo": "Puntual",
       "serie": "",
@@ -8275,7 +8295,7 @@
       "n_esl": 19,
       "generados": 0,
       "horas": 2.4066666666666667,
-      "eta_txt": "Termina: Jue 31/12 11:59",
+      "eta_txt": "Termina: Jue 31/12 12:25",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8283,7 +8303,7 @@
       "nombre_bonito": "Paja rusa v2",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 28
+      "orden_real": 30
     }
   ],
   "espera": [
