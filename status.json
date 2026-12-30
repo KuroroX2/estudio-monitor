@@ -1,19 +1,19 @@
 {
-  "timestamp": "2026-12-30 04:18:54",
+  "timestamp": "2026-12-30 04:29:25",
   "corriendo": {
     "nombre": "LLM_1230_METRO_VAGA",
     "hora": "04:18",
     "eslabon_actual": 0,
     "eslabon_total": null,
-    "horas_rest": 0.6507103330555555,
+    "horas_rest": 0.47535742666666664,
     "suelto": true,
     "clip_info": {
       "num_esl": null,
       "tot_esl": null,
-      "elapsed": 33,
+      "elapsed": 422,
       "paso_num": 1,
-      "paso_str": "Cargando modelos en VRAM (~40s)",
-      "pct": 0.1,
+      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
+      "pct": 0.15,
       "trozos": null
     }
   },
@@ -21,13 +21,13 @@
   "global": {
     "pendientes_trabajos": 38,
     "pendientes_clips": 290,
-    "hechos7_trabajos": 419,
-    "hechos7_clips": 868,
-    "hechos7_horas": 113.82999999999998,
+    "hechos7_trabajos": 418,
+    "hechos7_clips": 864,
+    "hechos7_horas": 113.32333333333332,
     "eslabones_hechos": 14558,
     "eslabones_totales": 14848,
     "horas_hechas": 1920.1883333334672,
-    "horas_restantes": 42.050710333055555,
+    "horas_restantes": 41.87535742666667,
     "fecha_fin_estimada": "Jue 31/12 22:21"
   },
   "items": [
@@ -1865,24 +1865,6 @@
       "es_reintento": false,
       "nombre_bonito": "Montaje: 1223c loras",
       "fin_ts": "2026-12-23 11:43",
-      "no_arranca": false
-    },
-    {
-      "num": 2991,
-      "nombre": "WEB_1206_mago17_frag_74_77_camarin_sun_moon_n05",
-      "tipo": "Prueba",
-      "serie": "",
-      "episodio": null,
-      "n_esl": 4,
-      "generados": 4,
-      "horas": 0.5066666666666666,
-      "eta_txt": "Terminó: Mié 23/12 04:24",
-      "es_activa": false,
-      "es_hecha": true,
-      "es_fallo": false,
-      "es_reintento": false,
-      "nombre_bonito": "Mago17 · trozo 74 77 camarin sun moon n05",
-      "fin_ts": "2026-12-23 04:24",
       "no_arranca": false
     },
     {
