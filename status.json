@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-30 01:57:06",
+  "timestamp": "2026-12-30 02:07:29",
   "corriendo": {
     "nombre": "LLM_1230_METRO_TEXTO",
     "hora": "01:34",
     "eslabon_actual": 0,
     "eslabon_total": null,
-    "horas_rest": 0.2808258602777778,
+    "horas_rest": 0.10762581722222216,
     "suelto": true,
     "clip_info": {
       "num_esl": null,
       "tot_esl": null,
-      "elapsed": 1321,
+      "elapsed": 1944,
       "paso_num": 1,
       "paso_str": "Generando (ComfyUI aun no reporta el paso)",
       "pct": 0.15,
@@ -21,13 +21,13 @@
   "global": {
     "pendientes_trabajos": 39,
     "pendientes_clips": 290,
-    "hechos7_trabajos": 425,
-    "hechos7_clips": 878,
-    "hechos7_horas": 114.59666666666665,
+    "hechos7_trabajos": 424,
+    "hechos7_clips": 877,
+    "hechos7_horas": 114.46999999999998,
     "eslabones_hechos": 14558,
     "eslabones_totales": 14848,
     "horas_hechas": 1919.5216666668002,
-    "horas_restantes": 42.34749252694445,
+    "horas_restantes": 42.17429248388889,
     "fecha_fin_estimada": "Jue 31/12 20:17"
   },
   "items": [
@@ -1721,24 +1721,6 @@
       "es_reintento": false,
       "nombre_bonito": "Montaje: Zigma camina v30",
       "fin_ts": "2026-12-23 02:11",
-      "no_arranca": false
-    },
-    {
-      "num": 2976,
-      "nombre": "WEB_1206_cena_jin_sun_v10_frag_16_16_cara_en_su_regazo_n05a",
-      "tipo": "Prueba",
-      "serie": "",
-      "episodio": null,
-      "n_esl": 1,
-      "generados": 1,
-      "horas": 0.12666666666666665,
-      "eta_txt": "Terminó: Mié 23/12 01:58",
-      "es_activa": false,
-      "es_hecha": true,
-      "es_fallo": false,
-      "es_reintento": false,
-      "nombre_bonito": "Cena jin sun v10 · trozo 16 16 cara en su regazo n05a",
-      "fin_ts": "2026-12-23 01:58",
       "no_arranca": false
     },
     {
