@@ -1,33 +1,33 @@
 {
-  "timestamp": "2026-12-31 13:29:25",
+  "timestamp": "2026-12-31 13:37:04",
   "corriendo": {
     "nombre": "WEB_1206_secretaria12_frag_10_10_cara_de_lado_n12",
     "hora": "13:28",
     "eslabon_actual": 1,
     "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 1,
       "tot_esl": 1,
-      "elapsed": 75,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 13,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 56,
-    "pendientes_clips": 334,
+    "pendientes_clips": 333,
     "hechos7_trabajos": 405,
     "hechos7_clips": 824,
     "hechos7_horas": 114.35666666666665,
-    "eslabones_hechos": 14709,
+    "eslabones_hechos": 14710,
     "eslabones_totales": 15043,
-    "horas_hechas": 1945.9816666668019,
-    "horas_restantes": 42.85666666666667,
+    "horas_hechas": 1946.1083333334686,
+    "horas_restantes": 42.73,
     "fecha_fin_estimada": "Sáb 02/01 08:20"
   },
   "items": [
@@ -3710,7 +3710,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
       "eta_txt": "Termina: Jue 31/12 13:37",
       "es_activa": true,
