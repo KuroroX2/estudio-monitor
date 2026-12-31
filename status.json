@@ -1,16 +1,16 @@
 {
-  "timestamp": "2026-12-31 01:32:12",
+  "timestamp": "2026-12-31 01:42:17",
   "corriendo": {
     "nombre": "WEB_1228_freeze_original_i2v7",
     "hora": "01:31",
-    "eslabon_actual": 1,
+    "eslabon_actual": 2,
     "eslabon_total": 2,
-    "horas_rest": 0.2533333333333333,
+    "horas_rest": 0.12666666666666665,
     "suelto": true,
     "clip_info": {
-      "num_esl": 1,
+      "num_esl": 2,
       "tot_esl": 2,
-      "elapsed": 40,
+      "elapsed": 139,
       "paso_num": 1,
       "paso_str": "Generando (ComfyUI aun no reporta el paso)",
       "pct": 0.15,
@@ -19,16 +19,16 @@
   },
   "dias_hechas": 7,
   "global": {
-    "pendientes_trabajos": 56,
-    "pendientes_clips": 304,
-    "hechos7_trabajos": 386,
-    "hechos7_clips": 823,
-    "hechos7_horas": 114.32999999999998,
-    "eslabones_hechos": 14640,
+    "pendientes_trabajos": 57,
+    "pendientes_clips": 303,
+    "hechos7_trabajos": 385,
+    "hechos7_clips": 822,
+    "hechos7_horas": 114.20333333333332,
+    "eslabones_hechos": 14641,
     "eslabones_totales": 14944,
-    "horas_hechas": 1937.2083333334688,
-    "horas_restantes": 38.50666666666667,
-    "fecha_fin_estimada": "Vie 01/01 16:02"
+    "horas_hechas": 1937.3350000001353,
+    "horas_restantes": 38.38,
+    "fecha_fin_estimada": "Vie 01/01 16:05"
   },
   "items": [
     {
@@ -1649,24 +1649,6 @@
       "es_reintento": false,
       "nombre_bonito": "Mascota darky sim callejon boca",
       "fin_ts": "2026-12-30 05:03",
-      "no_arranca": false
-    },
-    {
-      "num": 3050,
-      "nombre": "WEB_1221_sitcom17_toma2",
-      "tipo": "Prueba",
-      "serie": "",
-      "episodio": null,
-      "n_esl": 1,
-      "generados": 1,
-      "horas": 0.12666666666666665,
-      "eta_txt": "Terminó: Jue 24/12 01:37",
-      "es_activa": false,
-      "es_hecha": true,
-      "es_fallo": false,
-      "es_reintento": false,
-      "nombre_bonito": "Sitcom17 toma2",
-      "fin_ts": "2026-12-24 01:37",
       "no_arranca": false
     },
     {
@@ -3854,9 +3836,9 @@
       "serie": "",
       "episodio": null,
       "n_esl": 2,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 31/12 01:47",
+      "eta_txt": "Termina: Jue 31/12 01:49",
       "es_activa": true,
       "es_hecha": false,
       "es_fallo": false,
@@ -3875,7 +3857,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 31/12 01:55",
+      "eta_txt": "Termina: Jue 31/12 01:57",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3894,7 +3876,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 31/12 02:10",
+      "eta_txt": "Termina: Jue 31/12 02:12",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3913,7 +3895,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 31/12 02:25",
+      "eta_txt": "Termina: Jue 31/12 02:27",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3932,7 +3914,7 @@
       "n_esl": 5,
       "generados": 0,
       "horas": 0.6333333333333333,
-      "eta_txt": "Termina: Jue 31/12 03:03",
+      "eta_txt": "Termina: Jue 31/12 03:05",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3951,7 +3933,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 31/12 03:11",
+      "eta_txt": "Termina: Jue 31/12 03:13",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3970,7 +3952,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 31/12 03:18",
+      "eta_txt": "Termina: Jue 31/12 03:21",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3989,7 +3971,7 @@
       "n_esl": 8,
       "generados": 0,
       "horas": 1.0133333333333332,
-      "eta_txt": "Termina: Jue 31/12 04:19",
+      "eta_txt": "Termina: Jue 31/12 04:21",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4080,7 +4062,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 31/12 04:27",
+      "eta_txt": "Termina: Jue 31/12 04:29",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4099,7 +4081,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 31/12 04:42",
+      "eta_txt": "Termina: Jue 31/12 04:44",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4118,7 +4100,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 31/12 04:57",
+      "eta_txt": "Termina: Jue 31/12 04:59",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4137,7 +4119,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 31/12 05:12",
+      "eta_txt": "Termina: Jue 31/12 05:15",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4156,7 +4138,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Jue 31/12 05:43",
+      "eta_txt": "Termina: Jue 31/12 05:45",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4175,7 +4157,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 31/12 06:05",
+      "eta_txt": "Termina: Jue 31/12 06:08",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4194,7 +4176,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Jue 31/12 06:36",
+      "eta_txt": "Termina: Jue 31/12 06:38",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4213,7 +4195,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 31/12 06:43",
+      "eta_txt": "Termina: Jue 31/12 06:46",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4232,7 +4214,7 @@
       "n_esl": 14,
       "generados": 0,
       "horas": 1.7733333333333332,
-      "eta_txt": "Termina: Jue 31/12 08:30",
+      "eta_txt": "Termina: Jue 31/12 08:32",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4240,7 +4222,7 @@
       "nombre_bonito": "Jin darky psiquico v5",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 33
+      "orden_real": 34
     },
     {
       "num": 3220,
@@ -4251,7 +4233,7 @@
       "n_esl": 14,
       "generados": 0,
       "horas": 1.7733333333333332,
-      "eta_txt": "Termina: Jue 31/12 10:16",
+      "eta_txt": "Termina: Jue 31/12 10:19",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4259,7 +4241,7 @@
       "nombre_bonito": "Tele7",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 34
+      "orden_real": 35
     },
     {
       "num": 3221,
@@ -4270,7 +4252,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 31/12 10:39",
+      "eta_txt": "Termina: Jue 31/12 10:41",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4278,7 +4260,7 @@
       "nombre_bonito": "Noche fiesta7 (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 35
+      "orden_real": 36
     },
     {
       "num": 3222,
@@ -4289,7 +4271,7 @@
       "n_esl": 9,
       "generados": 0,
       "horas": 1.14,
-      "eta_txt": "Termina: Jue 31/12 11:47",
+      "eta_txt": "Termina: Jue 31/12 11:50",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4297,7 +4279,7 @@
       "nombre_bonito": "Noche fiesta7 (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 36
+      "orden_real": 37
     },
     {
       "num": 3223,
@@ -4308,7 +4290,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 31/12 12:10",
+      "eta_txt": "Termina: Jue 31/12 12:13",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4316,7 +4298,7 @@
       "nombre_bonito": "Noche fiesta7 (parte 3)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 37
+      "orden_real": 38
     },
     {
       "num": 3224,
@@ -4327,7 +4309,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 31/12 12:33",
+      "eta_txt": "Termina: Jue 31/12 12:35",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4335,7 +4317,7 @@
       "nombre_bonito": "Noche fiesta7 (parte 4)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 38
+      "orden_real": 39
     },
     {
       "num": 3225,
@@ -4346,7 +4328,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 31/12 12:48",
+      "eta_txt": "Termina: Jue 31/12 12:51",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4354,7 +4336,7 @@
       "nombre_bonito": "Noche fiesta7 (parte 5)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 39
+      "orden_real": 40
     },
     {
       "num": 3226,
@@ -4365,7 +4347,7 @@
       "n_esl": 10,
       "generados": 0,
       "horas": 1.2666666666666666,
-      "eta_txt": "Termina: Jue 31/12 14:04",
+      "eta_txt": "Termina: Jue 31/12 14:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4373,7 +4355,7 @@
       "nombre_bonito": "Noche fiesta7 (parte 6)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 40
+      "orden_real": 41
     },
     {
       "num": 3227,
@@ -4384,7 +4366,7 @@
       "n_esl": 10,
       "generados": 0,
       "horas": 1.2666666666666666,
-      "eta_txt": "Termina: Jue 31/12 15:20",
+      "eta_txt": "Termina: Jue 31/12 15:23",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4392,7 +4374,7 @@
       "nombre_bonito": "Sun darky6 (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 41
+      "orden_real": 42
     },
     {
       "num": 3228,
@@ -4403,7 +4385,7 @@
       "n_esl": 12,
       "generados": 0,
       "horas": 1.5199999999999998,
-      "eta_txt": "Termina: Jue 31/12 16:51",
+      "eta_txt": "Termina: Jue 31/12 16:54",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4411,7 +4393,7 @@
       "nombre_bonito": "Sun darky6 (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 42
+      "orden_real": 43
     },
     {
       "num": 3229,
@@ -4422,7 +4404,7 @@
       "n_esl": 8,
       "generados": 0,
       "horas": 1.0133333333333332,
-      "eta_txt": "Termina: Jue 31/12 17:52",
+      "eta_txt": "Termina: Jue 31/12 17:55",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4430,7 +4412,7 @@
       "nombre_bonito": "Rockstar11 (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 43
+      "orden_real": 44
     },
     {
       "num": 3230,
@@ -4441,7 +4423,7 @@
       "n_esl": 14,
       "generados": 0,
       "horas": 1.7733333333333332,
-      "eta_txt": "Termina: Jue 31/12 19:39",
+      "eta_txt": "Termina: Jue 31/12 19:41",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4449,7 +4431,7 @@
       "nombre_bonito": "Rockstar11 (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 44
+      "orden_real": 45
     },
     {
       "num": 3231,
@@ -4460,7 +4442,7 @@
       "n_esl": 13,
       "generados": 0,
       "horas": 1.6466666666666667,
-      "eta_txt": "Termina: Jue 31/12 21:17",
+      "eta_txt": "Termina: Jue 31/12 21:20",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4468,7 +4450,7 @@
       "nombre_bonito": "Aeropuerto10 (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 45
+      "orden_real": 46
     },
     {
       "num": 3232,
@@ -4479,7 +4461,7 @@
       "n_esl": 20,
       "generados": 0,
       "horas": 2.533333333333333,
-      "eta_txt": "Termina: Jue 31/12 23:49",
+      "eta_txt": "Termina: Jue 31/12 23:52",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4487,7 +4469,7 @@
       "nombre_bonito": "Aeropuerto10 (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 46
+      "orden_real": 47
     },
     {
       "num": 3233,
@@ -4498,7 +4480,7 @@
       "n_esl": 18,
       "generados": 0,
       "horas": 2.28,
-      "eta_txt": "Termina: Vie 01/01 02:06",
+      "eta_txt": "Termina: Vie 01/01 02:09",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4506,7 +4488,7 @@
       "nombre_bonito": "Aeropuerto10 (parte 3)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 47
+      "orden_real": 48
     },
     {
       "num": 3234,
@@ -4517,7 +4499,7 @@
       "n_esl": 6,
       "generados": 0,
       "horas": 0.7599999999999999,
-      "eta_txt": "Termina: Vie 01/01 02:52",
+      "eta_txt": "Termina: Vie 01/01 02:54",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4525,7 +4507,7 @@
       "nombre_bonito": "Aeropuerto10 (parte 4)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 48
+      "orden_real": 49
     },
     {
       "num": 3235,
@@ -4536,7 +4518,7 @@
       "n_esl": 13,
       "generados": 0,
       "horas": 1.6466666666666667,
-      "eta_txt": "Termina: Vie 01/01 04:31",
+      "eta_txt": "Termina: Vie 01/01 04:33",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4544,7 +4526,7 @@
       "nombre_bonito": "Fembot8 (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 49
+      "orden_real": 50
     },
     {
       "num": 3236,
@@ -4555,7 +4537,7 @@
       "n_esl": 8,
       "generados": 0,
       "horas": 1.0133333333333332,
-      "eta_txt": "Termina: Vie 01/01 05:31",
+      "eta_txt": "Termina: Vie 01/01 05:34",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4563,7 +4545,7 @@
       "nombre_bonito": "Fembot8 (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 50
+      "orden_real": 51
     },
     {
       "num": 3237,
@@ -4574,7 +4556,7 @@
       "n_esl": 19,
       "generados": 0,
       "horas": 2.4066666666666667,
-      "eta_txt": "Termina: Vie 01/01 07:56",
+      "eta_txt": "Termina: Vie 01/01 07:58",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4582,7 +4564,7 @@
       "nombre_bonito": "Fembot8 (parte 3)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 51
+      "orden_real": 52
     },
     {
       "num": 3238,
@@ -4593,7 +4575,7 @@
       "n_esl": 7,
       "generados": 0,
       "horas": 0.8866666666666666,
-      "eta_txt": "Termina: Vie 01/01 08:49",
+      "eta_txt": "Termina: Vie 01/01 08:51",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4601,7 +4583,7 @@
       "nombre_bonito": "Fembot8 (parte 4)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 52
+      "orden_real": 53
     },
     {
       "num": 3239,
@@ -4612,7 +4594,7 @@
       "n_esl": 14,
       "generados": 0,
       "horas": 1.7733333333333332,
-      "eta_txt": "Termina: Vie 01/01 10:35",
+      "eta_txt": "Termina: Vie 01/01 10:38",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4620,7 +4602,7 @@
       "nombre_bonito": "Fembot8 (parte 5)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 53
+      "orden_real": 54
     },
     {
       "num": 3240,
@@ -4631,7 +4613,7 @@
       "n_esl": 7,
       "generados": 0,
       "horas": 0.8866666666666666,
-      "eta_txt": "Termina: Vie 01/01 11:29",
+      "eta_txt": "Termina: Vie 01/01 11:31",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4639,7 +4621,7 @@
       "nombre_bonito": "Pillada espejo (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 54
+      "orden_real": 55
     },
     {
       "num": 3241,
@@ -4650,7 +4632,7 @@
       "n_esl": 17,
       "generados": 0,
       "horas": 2.1533333333333333,
-      "eta_txt": "Termina: Vie 01/01 13:38",
+      "eta_txt": "Termina: Vie 01/01 13:40",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4658,7 +4640,7 @@
       "nombre_bonito": "Pillada espejo (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 55
+      "orden_real": 56
     },
     {
       "num": 5444,
@@ -7729,7 +7711,7 @@
       "n_esl": 19,
       "generados": 0,
       "horas": 2.4066666666666667,
-      "eta_txt": "Termina: Vie 01/01 16:02",
+      "eta_txt": "Termina: Vie 01/01 16:05",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7737,7 +7719,7 @@
       "nombre_bonito": "Paja rusa v2",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 56
+      "orden_real": 57
     },
     {
       "num": 5635,
@@ -7748,7 +7730,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 06:43",
+      "eta_txt": "Termina: Jue 31/12 06:46",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7767,7 +7749,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 06:43",
+      "eta_txt": "Termina: Jue 31/12 06:46",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7786,7 +7768,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 06:43",
+      "eta_txt": "Termina: Jue 31/12 06:46",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7805,7 +7787,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 06:43",
+      "eta_txt": "Termina: Jue 31/12 06:46",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7824,7 +7806,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 06:43",
+      "eta_txt": "Termina: Jue 31/12 06:46",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7843,7 +7825,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 06:43",
+      "eta_txt": "Termina: Jue 31/12 06:46",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7862,7 +7844,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 06:43",
+      "eta_txt": "Termina: Jue 31/12 06:46",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7881,7 +7863,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 06:43",
+      "eta_txt": "Termina: Jue 31/12 06:46",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7900,7 +7882,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 06:43",
+      "eta_txt": "Termina: Jue 31/12 06:46",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7919,7 +7901,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 06:43",
+      "eta_txt": "Termina: Jue 31/12 06:46",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7938,7 +7920,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 06:43",
+      "eta_txt": "Termina: Jue 31/12 06:46",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7957,7 +7939,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 06:43",
+      "eta_txt": "Termina: Jue 31/12 06:46",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7976,7 +7958,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 06:43",
+      "eta_txt": "Termina: Jue 31/12 06:46",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7995,7 +7977,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 06:43",
+      "eta_txt": "Termina: Jue 31/12 06:46",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8014,7 +7996,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 06:43",
+      "eta_txt": "Termina: Jue 31/12 06:46",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8033,7 +8015,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 06:43",
+      "eta_txt": "Termina: Jue 31/12 06:46",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -8042,6 +8024,25 @@
       "no_arranca": false,
       "seccion": "prueba",
       "orden_real": 32
+    },
+    {
+      "num": 5651,
+      "nombre": "VISION_1231_freeze_original_sin_acel",
+      "tipo": "Prueba",
+      "serie": "",
+      "episodio": null,
+      "n_esl": 0,
+      "generados": 0,
+      "horas": 0.0,
+      "eta_txt": "Termina: Jue 31/12 06:46",
+      "es_activa": false,
+      "es_hecha": false,
+      "es_fallo": false,
+      "es_reintento": null,
+      "nombre_bonito": "VISION 1231 freeze original sin acel",
+      "no_arranca": false,
+      "seccion": "prueba",
+      "orden_real": 33
     }
   ],
   "espera": [
