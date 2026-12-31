@@ -1,34 +1,26 @@
 {
-  "timestamp": "2026-12-31 04:47:21",
+  "timestamp": "2026-12-31 04:51:07",
   "corriendo": {
-    "nombre": "WEB_1230_servidor_anonuevo",
-    "hora": "03:37",
+    "nombre": "WEB_1206_secretaria12_frag_10_10_cara_de_lado_n11",
+    "hora": "04:49",
     "eslabon_actual": 8,
-    "eslabon_total": 8,
+    "eslabon_total": 1,
     "horas_rest": 0.0,
     "suelto": false,
-    "clip_info": {
-      "num_esl": 8,
-      "tot_esl": 8,
-      "elapsed": 93,
-      "paso_num": 6,
-      "paso_str": "Terminando: montaje y entrega",
-      "pct": 1.0,
-      "trozos": null
-    }
+    "clip_info": null
   },
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 56,
-    "pendientes_clips": 282,
-    "hechos7_trabajos": 373,
-    "hechos7_clips": 816,
-    "hechos7_horas": 113.34333333333332,
-    "eslabones_hechos": 14662,
+    "pendientes_clips": 281,
+    "hechos7_trabajos": 374,
+    "hechos7_clips": 824,
+    "hechos7_horas": 114.35666666666665,
+    "eslabones_hechos": 14670,
     "eslabones_totales": 14944,
-    "horas_hechas": 1939.9950000001354,
-    "horas_restantes": 35.72,
-    "fecha_fin_estimada": "Vie 01/01 16:30"
+    "horas_hechas": 1941.0083333334687,
+    "horas_restantes": 35.593333333333334,
+    "fecha_fin_estimada": "Vie 01/01 16:26"
   },
   "items": [
     {
@@ -3622,15 +3614,14 @@
       "n_esl": 8,
       "generados": 8,
       "horas": 1.0133333333333332,
-      "eta_txt": "Termina: Jue 31/12 04:47",
-      "es_activa": true,
-      "es_hecha": false,
+      "eta_txt": "Terminó: Jue 31/12 04:49",
+      "es_activa": false,
+      "es_hecha": true,
       "es_fallo": false,
-      "es_reintento": null,
+      "es_reintento": false,
       "nombre_bonito": "Servidor anonuevo",
-      "no_arranca": false,
-      "seccion": "prioridad",
-      "orden_real": 1
+      "fin_ts": "2026-12-31 04:49",
+      "no_arranca": false
     },
     {
       "num": 3207,
@@ -3711,17 +3702,17 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 8,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 31/12 04:54",
-      "es_activa": false,
+      "eta_txt": "Termina: Jue 31/12 04:51",
+      "es_activa": true,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "nombre_bonito": "Secretaria12 · trozo 10 10 cara de lado n11",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 2
+      "orden_real": 1
     },
     {
       "num": 3212,
@@ -3732,7 +3723,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 31/12 05:10",
+      "eta_txt": "Termina: Jue 31/12 05:06",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3740,7 +3731,7 @@
       "nombre_bonito": "Darky azafata pov v8 · trozo 11 12 cara final n03",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 3
+      "orden_real": 2
     },
     {
       "num": 3213,
@@ -3751,7 +3742,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 31/12 05:25",
+      "eta_txt": "Termina: Jue 31/12 05:21",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3759,7 +3750,7 @@
       "nombre_bonito": "Darky azafata pov v8 · trozo 3 4 de pie sin corte n03",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 4
+      "orden_real": 3
     },
     {
       "num": 3214,
@@ -3770,7 +3761,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 31/12 05:40",
+      "eta_txt": "Termina: Jue 31/12 05:36",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3778,7 +3769,7 @@
       "nombre_bonito": "Hipnosis3 epilogo2 · trozo 1 2 callejon una sola",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 5
+      "orden_real": 4
     },
     {
       "num": 3215,
@@ -3789,7 +3780,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Jue 31/12 06:10",
+      "eta_txt": "Termina: Jue 31/12 06:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3797,7 +3788,7 @@
       "nombre_bonito": "Darky servicio matutino pov2 · trozo 1 4 una cama y plug",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 6
+      "orden_real": 5
     },
     {
       "num": 3216,
@@ -3808,7 +3799,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 31/12 06:33",
+      "eta_txt": "Termina: Jue 31/12 06:29",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3816,7 +3807,7 @@
       "nombre_bonito": "Aeropuerto9 hitachi c3 · trozo 40 42 hitachi 05 en el 3 n06",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 7
+      "orden_real": 6
     },
     {
       "num": 3217,
@@ -3827,7 +3818,7 @@
       "n_esl": 4,
       "generados": 0,
       "horas": 0.5066666666666666,
-      "eta_txt": "Termina: Jue 31/12 07:04",
+      "eta_txt": "Termina: Jue 31/12 07:00",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3835,7 +3826,7 @@
       "nombre_bonito": "Icy boom darky2",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 8
+      "orden_real": 7
     },
     {
       "num": 3218,
@@ -3846,7 +3837,7 @@
       "n_esl": 1,
       "generados": 0,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3854,7 +3845,7 @@
       "nombre_bonito": "Tf empujon3",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 9
+      "orden_real": 8
     },
     {
       "num": 3219,
@@ -3865,7 +3856,7 @@
       "n_esl": 14,
       "generados": 0,
       "horas": 1.7733333333333332,
-      "eta_txt": "Termina: Jue 31/12 08:58",
+      "eta_txt": "Termina: Jue 31/12 08:54",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3884,7 +3875,7 @@
       "n_esl": 14,
       "generados": 0,
       "horas": 1.7733333333333332,
-      "eta_txt": "Termina: Jue 31/12 10:44",
+      "eta_txt": "Termina: Jue 31/12 10:40",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3903,7 +3894,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 31/12 11:07",
+      "eta_txt": "Termina: Jue 31/12 11:03",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3922,7 +3913,7 @@
       "n_esl": 9,
       "generados": 0,
       "horas": 1.14,
-      "eta_txt": "Termina: Jue 31/12 12:15",
+      "eta_txt": "Termina: Jue 31/12 12:11",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3941,7 +3932,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 31/12 12:38",
+      "eta_txt": "Termina: Jue 31/12 12:34",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3960,7 +3951,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Jue 31/12 13:01",
+      "eta_txt": "Termina: Jue 31/12 12:57",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3979,7 +3970,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Jue 31/12 13:16",
+      "eta_txt": "Termina: Jue 31/12 13:12",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3998,7 +3989,7 @@
       "n_esl": 10,
       "generados": 0,
       "horas": 1.2666666666666666,
-      "eta_txt": "Termina: Jue 31/12 14:32",
+      "eta_txt": "Termina: Jue 31/12 14:28",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4017,7 +4008,7 @@
       "n_esl": 10,
       "generados": 0,
       "horas": 1.2666666666666666,
-      "eta_txt": "Termina: Jue 31/12 15:48",
+      "eta_txt": "Termina: Jue 31/12 15:44",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4036,7 +4027,7 @@
       "n_esl": 12,
       "generados": 0,
       "horas": 1.5199999999999998,
-      "eta_txt": "Termina: Jue 31/12 17:19",
+      "eta_txt": "Termina: Jue 31/12 17:15",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4055,7 +4046,7 @@
       "n_esl": 8,
       "generados": 0,
       "horas": 1.0133333333333332,
-      "eta_txt": "Termina: Jue 31/12 18:20",
+      "eta_txt": "Termina: Jue 31/12 18:16",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4074,7 +4065,7 @@
       "n_esl": 14,
       "generados": 0,
       "horas": 1.7733333333333332,
-      "eta_txt": "Termina: Jue 31/12 20:06",
+      "eta_txt": "Termina: Jue 31/12 20:03",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4093,7 +4084,7 @@
       "n_esl": 13,
       "generados": 0,
       "horas": 1.6466666666666667,
-      "eta_txt": "Termina: Jue 31/12 21:45",
+      "eta_txt": "Termina: Jue 31/12 21:41",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4112,7 +4103,7 @@
       "n_esl": 20,
       "generados": 0,
       "horas": 2.533333333333333,
-      "eta_txt": "Termina: Vie 01/01 00:17",
+      "eta_txt": "Termina: Vie 01/01 00:13",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4131,7 +4122,7 @@
       "n_esl": 18,
       "generados": 0,
       "horas": 2.28,
-      "eta_txt": "Termina: Vie 01/01 02:34",
+      "eta_txt": "Termina: Vie 01/01 02:30",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4150,7 +4141,7 @@
       "n_esl": 6,
       "generados": 0,
       "horas": 0.7599999999999999,
-      "eta_txt": "Termina: Vie 01/01 03:20",
+      "eta_txt": "Termina: Vie 01/01 03:16",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4169,7 +4160,7 @@
       "n_esl": 13,
       "generados": 0,
       "horas": 1.6466666666666667,
-      "eta_txt": "Termina: Vie 01/01 04:58",
+      "eta_txt": "Termina: Vie 01/01 04:55",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4188,7 +4179,7 @@
       "n_esl": 8,
       "generados": 0,
       "horas": 1.0133333333333332,
-      "eta_txt": "Termina: Vie 01/01 05:59",
+      "eta_txt": "Termina: Vie 01/01 05:55",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4207,7 +4198,7 @@
       "n_esl": 19,
       "generados": 0,
       "horas": 2.4066666666666667,
-      "eta_txt": "Termina: Vie 01/01 08:24",
+      "eta_txt": "Termina: Vie 01/01 08:20",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4226,7 +4217,7 @@
       "n_esl": 7,
       "generados": 0,
       "horas": 0.8866666666666666,
-      "eta_txt": "Termina: Vie 01/01 09:17",
+      "eta_txt": "Termina: Vie 01/01 09:13",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4245,7 +4236,7 @@
       "n_esl": 14,
       "generados": 0,
       "horas": 1.7733333333333332,
-      "eta_txt": "Termina: Vie 01/01 11:03",
+      "eta_txt": "Termina: Vie 01/01 10:59",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4264,7 +4255,7 @@
       "n_esl": 7,
       "generados": 0,
       "horas": 0.8866666666666666,
-      "eta_txt": "Termina: Vie 01/01 11:56",
+      "eta_txt": "Termina: Vie 01/01 11:53",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4283,7 +4274,7 @@
       "n_esl": 17,
       "generados": 0,
       "horas": 2.1533333333333333,
-      "eta_txt": "Termina: Vie 01/01 14:06",
+      "eta_txt": "Termina: Vie 01/01 14:02",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7362,7 +7353,7 @@
       "n_esl": 19,
       "generados": 0,
       "horas": 2.4066666666666667,
-      "eta_txt": "Termina: Vie 01/01 16:30",
+      "eta_txt": "Termina: Vie 01/01 16:26",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7381,7 +7372,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7389,7 +7380,7 @@
       "nombre_bonito": "VISION 1230 local frag42 v3 gguf supergemma26",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 10
+      "orden_real": 9
     },
     {
       "num": 5636,
@@ -7400,7 +7391,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7408,7 +7399,7 @@
       "nombre_bonito": "VISION 1230 local calle v8 gguf supergemma26",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 11
+      "orden_real": 10
     },
     {
       "num": 5637,
@@ -7419,7 +7410,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7427,7 +7418,7 @@
       "nombre_bonito": "VISION 1230 local metro3 v7 gguf supergemma26",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 12
+      "orden_real": 11
     },
     {
       "num": 5638,
@@ -7438,7 +7429,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7446,7 +7437,7 @@
       "nombre_bonito": "VISION 1230 darky calle desnuda",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 13
+      "orden_real": 12
     },
     {
       "num": 5639,
@@ -7457,7 +7448,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7465,7 +7456,7 @@
       "nombre_bonito": "VISION 1230 semilla igual b",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 14
+      "orden_real": 13
     },
     {
       "num": 5640,
@@ -7476,7 +7467,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7484,7 +7475,7 @@
       "nombre_bonito": "VISION 1230 semilla igual a",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 15
+      "orden_real": 14
     },
     {
       "num": 5641,
@@ -7495,7 +7486,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7503,7 +7494,7 @@
       "nombre_bonito": "VISION 1128 chasquido metro6 notas · trozo 42 45 anden conversan y man",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 16
+      "orden_real": 15
     },
     {
       "num": 5642,
@@ -7514,7 +7505,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7522,7 +7513,7 @@
       "nombre_bonito": "VISION 1206 darky servicio matutino pov2",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 17
+      "orden_real": 16
     },
     {
       "num": 5643,
@@ -7533,7 +7524,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7541,7 +7532,7 @@
       "nombre_bonito": "VISION 1230 local servidor supergemma26 gguf supergemma26",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 18
+      "orden_real": 17
     },
     {
       "num": 5644,
@@ -7552,7 +7543,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7560,7 +7551,7 @@
       "nombre_bonito": "VISION 1206 jin departamento pov v3 · trozo 12 17 masca y mirada cerca",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 19
+      "orden_real": 18
     },
     {
       "num": 5645,
@@ -7571,7 +7562,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7579,7 +7570,7 @@
       "nombre_bonito": "VISION 1230 local servidor gemma12 gguf gemma12",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 20
+      "orden_real": 19
     },
     {
       "num": 5646,
@@ -7590,7 +7581,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7598,7 +7589,7 @@
       "nombre_bonito": "VISION 1230 mesa madre n3",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 21
+      "orden_real": 20
     },
     {
       "num": 5647,
@@ -7609,7 +7600,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7617,7 +7608,7 @@
       "nombre_bonito": "VISION 1230 mesa madre n2",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 22
+      "orden_real": 21
     },
     {
       "num": 5648,
@@ -7628,7 +7619,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7636,7 +7627,7 @@
       "nombre_bonito": "VISION 1230 mesa madre n1",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 23
+      "orden_real": 22
     },
     {
       "num": 5649,
@@ -7647,7 +7638,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7655,7 +7646,7 @@
       "nombre_bonito": "VISION 1230 mesa madre n4",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 24
+      "orden_real": 23
     },
     {
       "num": 5650,
@@ -7666,7 +7657,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7674,7 +7665,7 @@
       "nombre_bonito": "VISION 1228 freeze darky i2v3",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 25
+      "orden_real": 24
     },
     {
       "num": 5651,
@@ -7685,7 +7676,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7693,7 +7684,7 @@
       "nombre_bonito": "VISION 1231 freeze original sin acel",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 26
+      "orden_real": 25
     },
     {
       "num": 5652,
@@ -7704,7 +7695,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7712,7 +7703,7 @@
       "nombre_bonito": "VISION 1228 freeze pov darky4",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 27
+      "orden_real": 26
     },
     {
       "num": 5653,
@@ -7723,7 +7714,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7731,7 +7722,7 @@
       "nombre_bonito": "VISION 1228 freeze bukkake darky3",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 28
+      "orden_real": 27
     },
     {
       "num": 5654,
@@ -7742,7 +7733,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7750,7 +7741,7 @@
       "nombre_bonito": "VISION 1228 dt aburrida suave3",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 29
+      "orden_real": 28
     },
     {
       "num": 5655,
@@ -7761,7 +7752,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7769,7 +7760,7 @@
       "nombre_bonito": "VISION 1206 jin venoso5",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 30
+      "orden_real": 29
     },
     {
       "num": 5656,
@@ -7780,7 +7771,7 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -7788,7 +7779,7 @@
       "nombre_bonito": "VISION 1228 icy receta c ligero3",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 31
+      "orden_real": 30
     },
     {
       "num": 5657,
@@ -7799,12 +7790,31 @@
       "n_esl": 0,
       "generados": 0,
       "horas": 0.0,
-      "eta_txt": "Termina: Jue 31/12 07:11",
+      "eta_txt": "Termina: Jue 31/12 07:07",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "nombre_bonito": "VISION 1228 icy nalgada icy5",
+      "no_arranca": false,
+      "seccion": "prueba",
+      "orden_real": 31
+    },
+    {
+      "num": 5658,
+      "nombre": "VISION_1230_servidor_anonuevo",
+      "tipo": "Prueba",
+      "serie": "",
+      "episodio": null,
+      "n_esl": 0,
+      "generados": 0,
+      "horas": 0.0,
+      "eta_txt": "Termina: Jue 31/12 07:07",
+      "es_activa": false,
+      "es_hecha": false,
+      "es_fallo": false,
+      "es_reintento": null,
+      "nombre_bonito": "VISION 1230 servidor anonuevo",
       "no_arranca": false,
       "seccion": "prueba",
       "orden_real": 32
