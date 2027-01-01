@@ -825,8 +825,11 @@
           }
         }
       } else {
-        document.getElementById('hero-job-name').textContent = 'Cola en espera';
-        document.getElementById('hero-started-at').textContent = 'Sin generación activa';
+        const en = data.entre;
+        document.getElementById('hero-job-name').textContent = en ? 'Entre trabajos' : 'Cola en espera';
+        document.getElementById('hero-started-at').textContent = en
+          ? `Terminó ${bonito(en.ultimo)} a las ${en.hora}` + (en.siguiente ? ` · sigue ${bonito(en.siguiente)}` : '')
+          : 'Sin generación activa';
         document.getElementById('hero-progress-numbers').textContent = '0 / 0';
         document.getElementById('hero-progress-fill').style.width = '0%';
         document.getElementById('hero-eta').textContent = '--';
