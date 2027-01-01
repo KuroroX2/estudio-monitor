@@ -1,34 +1,26 @@
 {
-  "timestamp": "2026-12-31 21:27:31",
+  "timestamp": "2026-12-31 21:32:24",
   "corriendo": {
-    "nombre": "WEB_1231_mesa_i2v_F1",
-    "hora": "21:23",
+    "nombre": "MONTAR_1231_mesa_i2v",
+    "hora": "21:32",
     "eslabon_actual": 1,
-    "eslabon_total": 1,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
-    "clip_info": {
-      "num_esl": 1,
-      "tot_esl": 1,
-      "elapsed": 240,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
-      "trozos": null
-    }
+    "eslabon_total": null,
+    "horas_rest": 0.08333333333333333,
+    "suelto": false,
+    "clip_info": null
   },
   "entre": null,
   "dias_hechas": 7,
   "global": {
-    "pendientes_trabajos": 50,
-    "pendientes_clips": 296,
-    "hechos7_trabajos": 422,
-    "hechos7_clips": 816,
-    "hechos7_horas": 114.72666666666666,
-    "eslabones_hechos": 14756,
+    "pendientes_trabajos": 49,
+    "pendientes_clips": 295,
+    "hechos7_trabajos": 423,
+    "hechos7_clips": 817,
+    "hechos7_horas": 114.85333333333332,
+    "eslabones_hechos": 14758,
     "eslabones_totales": 15052,
-    "horas_hechas": 1953.3183333334682,
-    "horas_restantes": 37.61,
+    "horas_hechas": 1953.445000000135,
+    "horas_restantes": 37.53333333333333,
     "fecha_fin_estimada": "Sáb 02/01 11:04"
   },
   "items": [
@@ -3855,17 +3847,16 @@
       "serie": "",
       "episodio": null,
       "n_esl": 1,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.12666666666666665,
-      "eta_txt": "Termina: Jue 31/12 21:35",
-      "es_activa": true,
-      "es_hecha": false,
+      "eta_txt": "Terminó: Jue 31/12 21:31",
+      "es_activa": false,
+      "es_hecha": true,
       "es_fallo": false,
-      "es_reintento": null,
+      "es_reintento": false,
       "nombre_bonito": "Mesa i2v F1",
-      "no_arranca": false,
-      "seccion": "prioridad",
-      "orden_real": 1
+      "fin_ts": "2026-12-31 21:31",
+      "no_arranca": false
     },
     {
       "num": 3257,
@@ -3874,17 +3865,17 @@
       "serie": "",
       "episodio": null,
       "n_esl": 0,
-      "generados": 0,
+      "generados": 1,
       "horas": 0.03333333333333333,
       "eta_txt": "Termina: Jue 31/12 21:37",
-      "es_activa": false,
+      "es_activa": true,
       "es_hecha": false,
       "es_fallo": false,
       "es_reintento": null,
       "nombre_bonito": "Montaje: Mesa i2v",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 2
+      "orden_real": 1
     },
     {
       "num": 3258,
@@ -3903,7 +3894,7 @@
       "nombre_bonito": "Bukkake rep sinsemen",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 3
+      "orden_real": 2
     },
     {
       "num": 3259,
@@ -3922,7 +3913,7 @@
       "nombre_bonito": "Bukkake rep streal04",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 4
+      "orden_real": 3
     },
     {
       "num": 3260,
@@ -3941,7 +3932,7 @@
       "nombre_bonito": "Montaje: Bukkake rep2",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 5
+      "orden_real": 4
     },
     {
       "num": 3261,
@@ -3960,7 +3951,7 @@
       "nombre_bonito": "Montaje: Freeze escalera2",
       "no_arranca": false,
       "seccion": "prioridad",
-      "orden_real": 6
+      "orden_real": 5
     },
     {
       "num": 3262,
@@ -3971,7 +3962,7 @@
       "n_esl": 14,
       "generados": 0,
       "horas": 1.7733333333333332,
-      "eta_txt": "Termina: Jue 31/12 23:58",
+      "eta_txt": "Termina: Jue 31/12 23:59",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3979,7 +3970,7 @@
       "nombre_bonito": "Tele7",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 24
+      "orden_real": 23
     },
     {
       "num": 3263,
@@ -3990,7 +3981,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Vie 01/01 00:21",
+      "eta_txt": "Termina: Vie 01/01 00:22",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -3998,7 +3989,7 @@
       "nombre_bonito": "Noche fiesta7 (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 25
+      "orden_real": 24
     },
     {
       "num": 3264,
@@ -4017,7 +4008,7 @@
       "nombre_bonito": "Noche fiesta7 (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 26
+      "orden_real": 25
     },
     {
       "num": 3265,
@@ -4028,7 +4019,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Vie 01/01 01:52",
+      "eta_txt": "Termina: Vie 01/01 01:53",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4036,7 +4027,7 @@
       "nombre_bonito": "Noche fiesta7 (parte 3)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 27
+      "orden_real": 26
     },
     {
       "num": 3266,
@@ -4047,7 +4038,7 @@
       "n_esl": 3,
       "generados": 0,
       "horas": 0.37999999999999995,
-      "eta_txt": "Termina: Vie 01/01 02:15",
+      "eta_txt": "Termina: Vie 01/01 02:16",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4055,7 +4046,7 @@
       "nombre_bonito": "Noche fiesta7 (parte 4)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 28
+      "orden_real": 27
     },
     {
       "num": 3267,
@@ -4066,7 +4057,7 @@
       "n_esl": 2,
       "generados": 0,
       "horas": 0.2533333333333333,
-      "eta_txt": "Termina: Vie 01/01 02:30",
+      "eta_txt": "Termina: Vie 01/01 02:31",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4074,7 +4065,7 @@
       "nombre_bonito": "Noche fiesta7 (parte 5)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 29
+      "orden_real": 28
     },
     {
       "num": 3268,
@@ -4085,7 +4076,7 @@
       "n_esl": 10,
       "generados": 0,
       "horas": 1.2666666666666666,
-      "eta_txt": "Termina: Vie 01/01 03:46",
+      "eta_txt": "Termina: Vie 01/01 03:47",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4093,7 +4084,7 @@
       "nombre_bonito": "Noche fiesta7 (parte 6)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 30
+      "orden_real": 29
     },
     {
       "num": 3269,
@@ -4104,7 +4095,7 @@
       "n_esl": 10,
       "generados": 0,
       "horas": 1.2666666666666666,
-      "eta_txt": "Termina: Vie 01/01 05:02",
+      "eta_txt": "Termina: Vie 01/01 05:03",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4112,7 +4103,7 @@
       "nombre_bonito": "Sun darky6 (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 31
+      "orden_real": 30
     },
     {
       "num": 3270,
@@ -4131,7 +4122,7 @@
       "nombre_bonito": "Sun darky6 (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 32
+      "orden_real": 31
     },
     {
       "num": 3271,
@@ -4142,7 +4133,7 @@
       "n_esl": 8,
       "generados": 0,
       "horas": 1.0133333333333332,
-      "eta_txt": "Termina: Vie 01/01 07:34",
+      "eta_txt": "Termina: Vie 01/01 07:35",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4150,7 +4141,7 @@
       "nombre_bonito": "Rockstar11 (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 33
+      "orden_real": 32
     },
     {
       "num": 3272,
@@ -4169,7 +4160,7 @@
       "nombre_bonito": "Rockstar11 (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 34
+      "orden_real": 33
     },
     {
       "num": 3273,
@@ -4188,7 +4179,7 @@
       "nombre_bonito": "Aeropuerto10 (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 35
+      "orden_real": 34
     },
     {
       "num": 3274,
@@ -4207,7 +4198,7 @@
       "nombre_bonito": "Aeropuerto10 (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 36
+      "orden_real": 35
     },
     {
       "num": 3275,
@@ -4218,7 +4209,7 @@
       "n_esl": 18,
       "generados": 0,
       "horas": 2.28,
-      "eta_txt": "Termina: Vie 01/01 15:48",
+      "eta_txt": "Termina: Vie 01/01 15:49",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4226,7 +4217,7 @@
       "nombre_bonito": "Aeropuerto10 (parte 3)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 37
+      "orden_real": 36
     },
     {
       "num": 3276,
@@ -4245,7 +4236,7 @@
       "nombre_bonito": "Aeropuerto10 (parte 4)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 38
+      "orden_real": 37
     },
     {
       "num": 3277,
@@ -4264,7 +4255,7 @@
       "nombre_bonito": "Fembot8 (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 39
+      "orden_real": 38
     },
     {
       "num": 3278,
@@ -4283,7 +4274,7 @@
       "nombre_bonito": "Fembot8 (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 40
+      "orden_real": 39
     },
     {
       "num": 3279,
@@ -4302,7 +4293,7 @@
       "nombre_bonito": "Fembot8 (parte 3)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 41
+      "orden_real": 40
     },
     {
       "num": 3280,
@@ -4313,7 +4304,7 @@
       "n_esl": 7,
       "generados": 0,
       "horas": 0.8866666666666666,
-      "eta_txt": "Termina: Vie 01/01 22:31",
+      "eta_txt": "Termina: Vie 01/01 22:32",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4321,7 +4312,7 @@
       "nombre_bonito": "Fembot8 (parte 4)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 42
+      "orden_real": 41
     },
     {
       "num": 3281,
@@ -4340,7 +4331,7 @@
       "nombre_bonito": "Fembot8 (parte 5)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 43
+      "orden_real": 42
     },
     {
       "num": 3282,
@@ -4359,7 +4350,7 @@
       "nombre_bonito": "Pillada espejo (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 44
+      "orden_real": 43
     },
     {
       "num": 3283,
@@ -4378,7 +4369,7 @@
       "nombre_bonito": "Pillada espejo (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 45
+      "orden_real": 44
     },
     {
       "num": 3284,
@@ -4389,7 +4380,7 @@
       "n_esl": 9,
       "generados": 0,
       "horas": 1.14,
-      "eta_txt": "Termina: Sáb 02/01 04:28",
+      "eta_txt": "Termina: Sáb 02/01 04:29",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4397,7 +4388,7 @@
       "nombre_bonito": "La mas puta v2 (parte 1)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 46
+      "orden_real": 45
     },
     {
       "num": 3285,
@@ -4416,7 +4407,7 @@
       "nombre_bonito": "La mas puta v2 (parte 2)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 47
+      "orden_real": 46
     },
     {
       "num": 3286,
@@ -4427,7 +4418,7 @@
       "n_esl": 8,
       "generados": 0,
       "horas": 1.0133333333333332,
-      "eta_txt": "Termina: Sáb 02/01 07:00",
+      "eta_txt": "Termina: Sáb 02/01 07:01",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4435,7 +4426,7 @@
       "nombre_bonito": "La mas puta v2 (parte 3)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 48
+      "orden_real": 47
     },
     {
       "num": 3287,
@@ -4446,7 +4437,7 @@
       "n_esl": 13,
       "generados": 0,
       "horas": 1.6466666666666667,
-      "eta_txt": "Termina: Sáb 02/01 08:39",
+      "eta_txt": "Termina: Sáb 02/01 08:40",
       "es_activa": false,
       "es_hecha": false,
       "es_fallo": false,
@@ -4454,7 +4445,7 @@
       "nombre_bonito": "La mas puta v2 (parte 4)",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 49
+      "orden_real": 48
     },
     {
       "num": 5490,
@@ -7533,7 +7524,7 @@
       "nombre_bonito": "Paja rusa v2",
       "no_arranca": false,
       "seccion": "pelicula",
-      "orden_real": 50
+      "orden_real": 49
     },
     {
       "num": 5682,
@@ -8272,7 +8263,7 @@
       "nombre_bonito": "VISION 1228 dt aburrida suave4",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 7
+      "orden_real": 6
     },
     {
       "num": 5723,
@@ -8291,7 +8282,7 @@
       "nombre_bonito": "VISION 1228 freeze bukkake darky4",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 8
+      "orden_real": 7
     },
     {
       "num": 5724,
@@ -8310,7 +8301,7 @@
       "nombre_bonito": "VISION 1228 freeze pov darky6",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 9
+      "orden_real": 8
     },
     {
       "num": 5725,
@@ -8329,7 +8320,7 @@
       "nombre_bonito": "VISION 1229 icy boom sun",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 10
+      "orden_real": 9
     },
     {
       "num": 5726,
@@ -8348,7 +8339,7 @@
       "nombre_bonito": "VISION 1231 bukkake rep epic",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 11
+      "orden_real": 10
     },
     {
       "num": 5727,
@@ -8367,7 +8358,7 @@
       "nombre_bonito": "VISION 1231 bukkake rep final",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 12
+      "orden_real": 11
     },
     {
       "num": 5728,
@@ -8386,7 +8377,7 @@
       "nombre_bonito": "VISION 1231 bukkake rep c101",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 13
+      "orden_real": 12
     },
     {
       "num": 5729,
@@ -8405,7 +8396,7 @@
       "nombre_bonito": "VISION 1231 bukkake rep streal",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 14
+      "orden_real": 13
     },
     {
       "num": 5730,
@@ -8424,7 +8415,7 @@
       "nombre_bonito": "VISION 1231 bukkake rep hm4",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 15
+      "orden_real": 14
     },
     {
       "num": 5731,
@@ -8443,7 +8434,7 @@
       "nombre_bonito": "VISION 1227 darky azafata pov v8 · trozo 3 4 de pie sin corte n04",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 16
+      "orden_real": 15
     },
     {
       "num": 5732,
@@ -8462,7 +8453,7 @@
       "nombre_bonito": "VISION 1228 icy receta c ligero4",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 17
+      "orden_real": 16
     },
     {
       "num": 5733,
@@ -8481,7 +8472,7 @@
       "nombre_bonito": "VISION 1228 freeze pov darky5",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 18
+      "orden_real": 17
     },
     {
       "num": 5734,
@@ -8500,7 +8491,7 @@
       "nombre_bonito": "VISION 1231 freeze f3 v2 mystic",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 19
+      "orden_real": 18
     },
     {
       "num": 5735,
@@ -8519,7 +8510,7 @@
       "nombre_bonito": "VISION 1231 freeze f2 frase",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 20
+      "orden_real": 19
     },
     {
       "num": 5736,
@@ -8538,7 +8529,7 @@
       "nombre_bonito": "VISION 1231 freeze f4 quietud",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 21
+      "orden_real": 20
     },
     {
       "num": 5737,
@@ -8557,7 +8548,7 @@
       "nombre_bonito": "VISION 1231 mesa i2v C2",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 22
+      "orden_real": 21
     },
     {
       "num": 5738,
@@ -8576,7 +8567,7 @@
       "nombre_bonito": "VISION 1231 mesa i2v B1",
       "no_arranca": false,
       "seccion": "prueba",
-      "orden_real": 23
+      "orden_real": 22
     }
   ],
   "espera": [
