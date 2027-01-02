@@ -1,19 +1,19 @@
 {
-  "timestamp": "2027-01-02 02:30:02",
+  "timestamp": "2027-01-02 02:37:42",
   "corriendo": {
     "nombre": "WEB_0101_salon_congelado_mini_p3",
     "hora": "01:33",
     "eslabon_actual": 2,
     "eslabon_total": 2,
-    "horas_rest": 0.12666666666666665,
-    "suelto": true,
+    "horas_rest": 0.0,
+    "suelto": false,
     "clip_info": {
       "num_esl": 2,
       "tot_esl": 2,
-      "elapsed": 124,
-      "paso_num": 1,
-      "paso_str": "Generando (ComfyUI aun no reporta el paso)",
-      "pct": 0.15,
+      "elapsed": 27,
+      "paso_num": 6,
+      "paso_str": "Interpolando a 120 fps (CPU, no GPU)",
+      "pct": 1.0,
       "trozos": null
     }
   },
@@ -21,14 +21,14 @@
   "dias_hechas": 7,
   "global": {
     "pendientes_trabajos": 31,
-    "pendientes_clips": 309,
+    "pendientes_clips": 308,
     "hechos7_trabajos": 423,
     "hechos7_clips": 816,
     "hechos7_horas": 115.57666666666665,
-    "eslabones_hechos": 14881,
+    "eslabones_hechos": 14882,
     "eslabones_totales": 15190,
-    "horas_hechas": 1970.1516666668026,
-    "horas_restantes": 39.14,
+    "horas_hechas": 1970.2783333334692,
+    "horas_restantes": 39.013333333333335,
     "fecha_fin_estimada": "Dom 03/01 17:38"
   },
   "items": [
@@ -4064,7 +4064,7 @@
       "serie": "",
       "episodio": null,
       "n_esl": 2,
-      "generados": 1,
+      "generados": 2,
       "horas": 0.2533333333333333,
       "eta_txt": "Termina: Sáb 02/01 02:37",
       "es_activa": true,
